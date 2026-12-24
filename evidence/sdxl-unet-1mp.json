@@ -1,0 +1,100 @@
+{
+  "runs": [
+    {
+      "mode": "FP16",
+      "seed": 26001,
+      "unet_calls": 18,
+      "job_seconds": 10.38,
+      "sampler_seconds": 9.598,
+      "pixel_sha256": "6f8be08273c6503e887f67fe6bedcf7a0994fcd1ba7dcabf5876e5d617c90c1e"
+    },
+    {
+      "mode": "FP16",
+      "seed": 26002,
+      "unet_calls": 18,
+      "job_seconds": 10.363,
+      "sampler_seconds": 9.571,
+      "pixel_sha256": "e76ab43e5fc9c33b9129f75dd0ff2118f7bd66623d22502345f6237e77beabe1"
+    },
+    {
+      "mode": "FP16",
+      "seed": 26003,
+      "unet_calls": 18,
+      "job_seconds": 10.431,
+      "sampler_seconds": 9.631,
+      "pixel_sha256": "5923fb67112a919c940ec68e72a2b2c93f0cda45e85be0e859548e80ecc98190"
+    },
+    {
+      "mode": "FP16",
+      "seed": 26004,
+      "unet_calls": 18,
+      "job_seconds": 10.527,
+      "sampler_seconds": 9.725,
+      "pixel_sha256": "d13a112fdac6c5cf3c8b7f349efb01839ad60f8979b2ede8028241ad48a7b828"
+    },
+    {
+      "mode": "INT8",
+      "seed": 26001,
+      "unet_calls": 18,
+      "job_seconds": 11.222,
+      "sampler_seconds": 10.472,
+      "pixel_sha256": "087db3215df741bdadc20f5bf599b7db0674d17c1f932ec71789129b647dfbde"
+    },
+    {
+      "mode": "INT8",
+      "seed": 26002,
+      "unet_calls": 18,
+      "job_seconds": 11.102,
+      "sampler_seconds": 10.371,
+      "pixel_sha256": "46852df2ed1bfa55a627fa9185c48917a6397b3497a4a81aa8ed5fb220912966"
+    },
+    {
+      "mode": "INT8",
+      "seed": 26003,
+      "unet_calls": 18,
+      "job_seconds": 11.277,
+      "sampler_seconds": 10.533,
+      "pixel_sha256": "6f5af5d599f229539655608623a6bcc33dc1adbba355b37823e90c899db6f9dd"
+    },
+    {
+      "mode": "INT8",
+      "seed": 26004,
+      "unet_calls": 18,
+      "job_seconds": 11.425,
+      "sampler_seconds": 10.67,
+      "pixel_sha256": "0164474dc8812989ee4feba5bfb721f58c79c56744f2ea694da37f2a2be94251"
+    },
+    {
+      "mode": "W4A4",
+      "seed": 26001,
+      "unet_calls": 18,
+      "job_seconds": 10.593,
+      "sampler_seconds": 9.838,
+      "pixel_sha256": "c6b26e30654ed2d254d3fd45a108889acd104e73f42e18317c7839c5f2c3a855"
+    },
+    {
+      "mode": "W4A4",
+      "seed": 26002,
+      "unet_calls": 18,
+      "job_seconds": 10.641,
+      "sampler_seconds": 9.89,
+      "pixel_sha256": "eb6908866da3de46ca4c71aea07b8c0700659f69180034f7929475daa95baeb4"
+    },
+    {
+      "mode": "W4A4",
+      "seed": 26003,
+      "unet_calls": 18,
+      "job_seconds": 10.438,
+      "sampler_seconds": 9.689,
+      "pixel_sha256": "492ce91e0a0a157ac24d117c6d4f41e1207c94378cea54fc67b5a39cac17aa9d"
+    },
+    {
+      "mode": "W4A4",
+      "seed": 26004,
+      "unet_calls": 18,
+      "job_seconds": 10.737,
+      "sampler_seconds": 9.964,
+      "pixel_sha256": "21b9e8f79da44d871baa4985525bdda056ec59d89a35e2e4bacf8726452469fa"
+    }
+  ]
+}

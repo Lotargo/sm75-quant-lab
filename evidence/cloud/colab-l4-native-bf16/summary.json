@@ -1,0 +1,22 @@
+{
+  "errors": {},
+  "cases": {
+    "bf16-native-stock-1mp": {
+      "times": [
+        110.9396,
+        20.5169,
+        20.3735,
+        20.2048
+      ],
+      "first_s": 110.9396,
+      "warm_median_s": 20.3735,
+      "rgb_sha256": [
+        "1e349aa1b47c6b7c7c0a3b4d91c0852a7d3a864976b7f5b8ce40353fcdd20496",
+        "8c98cad77049097d538fefd047e4c647c60c453e3e9fefe9f4949c77504b720e",
+        "600b8dbae5b62f8b30c8b5ed03dddaf154340ad264a1fbe92ec5be202ed0cc8b",
+        "365352ad7291a7356d84c305dbd69cda5d7acb945c3d3041c6d9a2307ed2a6fe"
+      ]
+    }
+  },
+  "kernel_pairs": {}
+}

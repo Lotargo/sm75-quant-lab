@@ -1,0 +1,1538 @@
+[
+  {
+    "layer": "blocks.0.attn.gate.weight",
+    "old": 868.374755859375,
+    "direct": 809.0023193359375,
+    "norm": 30931.98828125
+  },
+  {
+    "layer": "blocks.0.attn.wk.weight",
+    "old": 509.76263427734375,
+    "direct": 483.6054992675781,
+    "norm": 17759.890625
+  },
+  {
+    "layer": "blocks.0.attn.wo.weight",
+    "old": 1260.465087890625,
+    "direct": 1198.015869140625,
+    "norm": 33916.0703125
+  },
+  {
+    "layer": "blocks.0.attn.wq.weight",
+    "old": 733.1949462890625,
+    "direct": 685.606689453125,
+    "norm": 25193.529296875
+  },
+  {
+    "layer": "blocks.0.attn.wv.weight",
+    "old": 329.5803527832031,
+    "direct": 310.6068115234375,
+    "norm": 11529.3916015625
+  },
+  {
+    "layer": "blocks.0.mlp.down.weight",
+    "old": 2892.539794921875,
+    "direct": 2719.888671875,
+    "norm": 91424.296875
+  },
+  {
+    "layer": "blocks.0.mlp.gate.weight",
+    "old": 1379.3974609375,
+    "direct": 1287.681640625,
+    "norm": 48655.76171875
+  },
+  {
+    "layer": "blocks.0.mlp.up.weight",
+    "old": 1569.1353759765625,
+    "direct": 1477.552734375,
+    "norm": 55916.9921875
+  },
+  {
+    "layer": "blocks.1.attn.gate.weight",
+    "old": 1407.20361328125,
+    "direct": 1306.20068359375,
+    "norm": 49770.546875
+  },
+  {
+    "layer": "blocks.1.attn.wk.weight",
+    "old": 412.23187255859375,
+    "direct": 384.29583740234375,
+    "norm": 14673.8935546875
+  },
+  {
+    "layer": "blocks.1.attn.wo.weight",
+    "old": 3176.873291015625,
+    "direct": 3000.431396484375,
+    "norm": 92938.546875
+  },
+  {
+    "layer": "blocks.1.attn.wq.weight",
+    "old": 865.9276123046875,
+    "direct": 805.8662719726562,
+    "norm": 30688.630859375
+  },
+  {
+    "layer": "blocks.1.attn.wv.weight",
+    "old": 593.9869384765625,
+    "direct": 557.561279296875,
+    "norm": 21244.96484375
+  },
+  {
+    "layer": "blocks.1.mlp.down.weight",
+    "old": 6094.3154296875,
+    "direct": 5729.99267578125,
+    "norm": 196068.59375
+  },
+  {
+    "layer": "blocks.1.mlp.gate.weight",
+    "old": 4822.5634765625,
+    "direct": 4467.0244140625,
+    "norm": 171634.453125
+  },
+  {
+    "layer": "blocks.1.mlp.up.weight",
+    "old": 4241.7841796875,
+    "direct": 3936.851318359375,
+    "norm": 150820.28125
+  },
+  {
+    "layer": "blocks.10.attn.gate.weight",
+    "old": 2193.464599609375,
+    "direct": 2049.92431640625,
+    "norm": 78319.953125
+  },
+  {
+    "layer": "blocks.10.attn.wk.weight",
+    "old": 915.1416625976562,
+    "direct": 852.531005859375,
+    "norm": 32817.4765625
+  },
+  {
+    "layer": "blocks.10.attn.wo.weight",
+    "old": 3618.01806640625,
+    "direct": 3404.57275390625,
+    "norm": 118840.265625
+  },
+  {
+    "layer": "blocks.10.attn.wq.weight",
+    "old": 2339.07861328125,
+    "direct": 2171.15087890625,
+    "norm": 83366.65625
+  },
+  {
+    "layer": "blocks.10.attn.wv.weight",
+    "old": 1070.390380859375,
+    "direct": 1003.791259765625,
+    "norm": 38642.6796875
+  },
+  {
+    "layer": "blocks.10.mlp.down.weight",
+    "old": 8465.255859375,
+    "direct": 7990.123046875,
+    "norm": 272770.53125
+  },
+  {
+    "layer": "blocks.10.mlp.gate.weight",
+    "old": 6363.7861328125,
+    "direct": 5901.701171875,
+    "norm": 226340.5
+  },
+  {
+    "layer": "blocks.10.mlp.up.weight",
+    "old": 6346.5703125,
+    "direct": 5916.24609375,
+    "norm": 226961.125
+  },
+  {
+    "layer": "blocks.11.attn.gate.weight",
+    "old": 2282.482666015625,
+    "direct": 2122.510498046875,
+    "norm": 81356.671875
+  },
+  {
+    "layer": "blocks.11.attn.wk.weight",
+    "old": 798.0364379882812,
+    "direct": 750.6861572265625,
+    "norm": 28567.3359375
+  },
+  {
+    "layer": "blocks.11.attn.wo.weight",
+    "old": 3180.177001953125,
+    "direct": 3012.6767578125,
+    "norm": 102444.28125
+  },
+  {
+    "layer": "blocks.11.attn.wq.weight",
+    "old": 2101.327880859375,
+    "direct": 1964.86328125,
+    "norm": 75231.15625
+  },
+  {
+    "layer": "blocks.11.attn.wv.weight",
+    "old": 1006.8690185546875,
+    "direct": 947.4620361328125,
+    "norm": 36387.5
+  },
+  {
+    "layer": "blocks.11.mlp.down.weight",
+    "old": 8308.58203125,
+    "direct": 7816.2451171875,
+    "norm": 266563.6875
+  },
+  {
+    "layer": "blocks.11.mlp.gate.weight",
+    "old": 7333.638671875,
+    "direct": 6834.525390625,
+    "norm": 261948.59375
+  },
+  {
+    "layer": "blocks.11.mlp.up.weight",
+    "old": 7066.11328125,
+    "direct": 6617.1220703125,
+    "norm": 253634.65625
+  },
+  {
+    "layer": "blocks.12.attn.gate.weight",
+    "old": 2005.6925048828125,
+    "direct": 1873.077392578125,
+    "norm": 71501.34375
+  },
+  {
+    "layer": "blocks.12.attn.wk.weight",
+    "old": 726.7431640625,
+    "direct": 679.6238403320312,
+    "norm": 25990.44921875
+  },
+  {
+    "layer": "blocks.12.attn.wo.weight",
+    "old": 3523.759521484375,
+    "direct": 3356.9970703125,
+    "norm": 106152.7109375
+  },
+  {
+    "layer": "blocks.12.attn.wq.weight",
+    "old": 1872.7415771484375,
+    "direct": 1739.7626953125,
+    "norm": 66534.3359375
+  },
+  {
+    "layer": "blocks.12.attn.wv.weight",
+    "old": 1075.513671875,
+    "direct": 1012.994384765625,
+    "norm": 38882.5234375
+  },
+  {
+    "layer": "blocks.12.mlp.down.weight",
+    "old": 7535.6171875,
+    "direct": 7116.9765625,
+    "norm": 243256.0625
+  },
+  {
+    "layer": "blocks.12.mlp.gate.weight",
+    "old": 6628.41064453125,
+    "direct": 6197.18798828125,
+    "norm": 237212.53125
+  },
+  {
+    "layer": "blocks.12.mlp.up.weight",
+    "old": 6532.5302734375,
+    "direct": 6099.0458984375,
+    "norm": 233866.90625
+  },
+  {
+    "layer": "blocks.13.attn.gate.weight",
+    "old": 1997.09716796875,
+    "direct": 1863.812255859375,
+    "norm": 71321.671875
+  },
+  {
+    "layer": "blocks.13.attn.wk.weight",
+    "old": 804.3563842773438,
+    "direct": 746.984130859375,
+    "norm": 28496.10546875
+  },
+  {
+    "layer": "blocks.13.attn.wo.weight",
+    "old": 3315.112060546875,
+    "direct": 3156.765380859375,
+    "norm": 101456.6875
+  },
+  {
+    "layer": "blocks.13.attn.wq.weight",
+    "old": 2137.3701171875,
+    "direct": 1982.1033935546875,
+    "norm": 75680.65625
+  },
+  {
+    "layer": "blocks.13.attn.wv.weight",
+    "old": 1072.8974609375,
+    "direct": 1013.9157104492188,
+    "norm": 38618.25
+  },
+  {
+    "layer": "blocks.13.mlp.down.weight",
+    "old": 7095.54296875,
+    "direct": 6693.96044921875,
+    "norm": 228804.875
+  },
+  {
+    "layer": "blocks.13.mlp.gate.weight",
+    "old": 6273.5537109375,
+    "direct": 5826.2763671875,
+    "norm": 223449.734375
+  },
+  {
+    "layer": "blocks.13.mlp.up.weight",
+    "old": 6315.169921875,
+    "direct": 5887.6591796875,
+    "norm": 225814.25
+  },
+  {
+    "layer": "blocks.14.attn.gate.weight",
+    "old": 1819.856689453125,
+    "direct": 1691.8968505859375,
+    "norm": 64908.59765625
+  },
+  {
+    "layer": "blocks.14.attn.wk.weight",
+    "old": 732.4713745117188,
+    "direct": 682.8444213867188,
+    "norm": 26265.40234375
+  },
+  {
+    "layer": "blocks.14.attn.wo.weight",
+    "old": 3645.13330078125,
+    "direct": 3487.10302734375,
+    "norm": 104928.15625
+  },
+  {
+    "layer": "blocks.14.attn.wq.weight",
+    "old": 1951.773193359375,
+    "direct": 1813.6539306640625,
+    "norm": 69215.984375
+  },
+  {
+    "layer": "blocks.14.attn.wv.weight",
+    "old": 1118.549560546875,
+    "direct": 1057.709228515625,
+    "norm": 40250.578125
+  },
+  {
+    "layer": "blocks.14.mlp.down.weight",
+    "old": 6556.02392578125,
+    "direct": 6177.9716796875,
+    "norm": 211729.09375
+  },
+  {
+    "layer": "blocks.14.mlp.gate.weight",
+    "old": 5640.35009765625,
+    "direct": 5249.8349609375,
+    "norm": 201028.78125
+  },
+  {
+    "layer": "blocks.14.mlp.up.weight",
+    "old": 5828.970703125,
+    "direct": 5438.669921875,
+    "norm": 208146.921875
+  },
+  {
+    "layer": "blocks.15.attn.gate.weight",
+    "old": 1632.7783203125,
+    "direct": 1523.8018798828125,
+    "norm": 58485.59375
+  },
+  {
+    "layer": "blocks.15.attn.wk.weight",
+    "old": 742.0455932617188,
+    "direct": 695.8111572265625,
+    "norm": 26722.576171875
+  },
+  {
+    "layer": "blocks.15.attn.wo.weight",
+    "old": 3317.2724609375,
+    "direct": 3166.34228515625,
+    "norm": 100944.0
+  },
+  {
+    "layer": "blocks.15.attn.wq.weight",
+    "old": 1935.286865234375,
+    "direct": 1816.335205078125,
+    "norm": 69221.421875
+  },
+  {
+    "layer": "blocks.15.attn.wv.weight",
+    "old": 1114.5074462890625,
+    "direct": 1059.646240234375,
+    "norm": 40350.953125
+  },
+  {
+    "layer": "blocks.15.mlp.down.weight",
+    "old": 6307.6787109375,
+    "direct": 5962.43359375,
+    "norm": 204834.09375
+  },
+  {
+    "layer": "blocks.15.mlp.gate.weight",
+    "old": 5353.6171875,
+    "direct": 4993.4716796875,
+    "norm": 191242.125
+  },
+  {
+    "layer": "blocks.15.mlp.up.weight",
+    "old": 5646.751953125,
+    "direct": 5302.5146484375,
+    "norm": 202834.65625
+  },
+  {
+    "layer": "blocks.16.attn.gate.weight",
+    "old": 1572.63427734375,
+    "direct": 1464.475830078125,
+    "norm": 56094.32421875
+  },
+  {
+    "layer": "blocks.16.attn.wk.weight",
+    "old": 697.23486328125,
+    "direct": 655.950927734375,
+    "norm": 25000.548828125
+  },
+  {
+    "layer": "blocks.16.attn.wo.weight",
+    "old": 3615.53857421875,
+    "direct": 3469.1181640625,
+    "norm": 104051.2890625
+  },
+  {
+    "layer": "blocks.16.attn.wq.weight",
+    "old": 1715.71044921875,
+    "direct": 1598.916748046875,
+    "norm": 60761.3828125
+  },
+  {
+    "layer": "blocks.16.attn.wv.weight",
+    "old": 1153.5191650390625,
+    "direct": 1088.37060546875,
+    "norm": 41482.21875
+  },
+  {
+    "layer": "blocks.16.mlp.down.weight",
+    "old": 5835.9951171875,
+    "direct": 5495.6689453125,
+    "norm": 188476.5625
+  },
+  {
+    "layer": "blocks.16.mlp.gate.weight",
+    "old": 5022.6142578125,
+    "direct": 4663.96484375,
+    "norm": 179218.8125
+  },
+  {
+    "layer": "blocks.16.mlp.up.weight",
+    "old": 5429.357421875,
+    "direct": 5066.98828125,
+    "norm": 193869.921875
+  },
+  {
+    "layer": "blocks.17.attn.gate.weight",
+    "old": 1595.201416015625,
+    "direct": 1482.702392578125,
+    "norm": 56926.94140625
+  },
+  {
+    "layer": "blocks.17.attn.wk.weight",
+    "old": 762.166015625,
+    "direct": 717.947998046875,
+    "norm": 27128.89453125
+  },
+  {
+    "layer": "blocks.17.attn.wo.weight",
+    "old": 3174.454345703125,
+    "direct": 3025.25830078125,
+    "norm": 97601.046875
+  },
+  {
+    "layer": "blocks.17.attn.wq.weight",
+    "old": 1849.62255859375,
+    "direct": 1726.2176513671875,
+    "norm": 66022.5
+  },
+  {
+    "layer": "blocks.17.attn.wv.weight",
+    "old": 1142.486083984375,
+    "direct": 1083.3955078125,
+    "norm": 41095.67578125
+  },
+  {
+    "layer": "blocks.17.mlp.down.weight",
+    "old": 6045.7177734375,
+    "direct": 5692.953125,
+    "norm": 193711.984375
+  },
+  {
+    "layer": "blocks.17.mlp.gate.weight",
+    "old": 5206.6982421875,
+    "direct": 4846.4091796875,
+    "norm": 185660.140625
+  },
+  {
+    "layer": "blocks.17.mlp.up.weight",
+    "old": 5661.6025390625,
+    "direct": 5310.94921875,
+    "norm": 203891.1875
+  },
+  {
+    "layer": "blocks.18.attn.gate.weight",
+    "old": 1613.069580078125,
+    "direct": 1501.9515380859375,
+    "norm": 57409.0078125
+  },
+  {
+    "layer": "blocks.18.attn.wk.weight",
+    "old": 805.5556640625,
+    "direct": 753.6802978515625,
+    "norm": 28884.77734375
+  },
+  {
+    "layer": "blocks.18.attn.wo.weight",
+    "old": 3322.3740234375,
+    "direct": 3166.908203125,
+    "norm": 103534.7578125
+  },
+  {
+    "layer": "blocks.18.attn.wq.weight",
+    "old": 2103.0341796875,
+    "direct": 1967.04833984375,
+    "norm": 75491.109375
+  },
+  {
+    "layer": "blocks.18.attn.wv.weight",
+    "old": 1161.63916015625,
+    "direct": 1099.5784912109375,
+    "norm": 42028.8203125
+  },
+  {
+    "layer": "blocks.18.mlp.down.weight",
+    "old": 5991.7998046875,
+    "direct": 5656.5244140625,
+    "norm": 193677.765625
+  },
+  {
+    "layer": "blocks.18.mlp.gate.weight",
+    "old": 5003.27587890625,
+    "direct": 4630.412109375,
+    "norm": 177360.5625
+  },
+  {
+    "layer": "blocks.18.mlp.up.weight",
+    "old": 5560.54248046875,
+    "direct": 5201.6689453125,
+    "norm": 198994.0625
+  },
+  {
+    "layer": "blocks.19.attn.gate.weight",
+    "old": 1408.9228515625,
+    "direct": 1306.54345703125,
+    "norm": 50021.40625
+  },
+  {
+    "layer": "blocks.19.attn.wk.weight",
+    "old": 729.2888793945312,
+    "direct": 687.6101684570312,
+    "norm": 26150.5
+  },
+  {
+    "layer": "blocks.19.attn.wo.weight",
+    "old": 3721.8291015625,
+    "direct": 3569.306396484375,
+    "norm": 103784.75
+  },
+  {
+    "layer": "blocks.19.attn.wq.weight",
+    "old": 1807.617431640625,
+    "direct": 1689.997314453125,
+    "norm": 64182.5078125
+  },
+  {
+    "layer": "blocks.19.attn.wv.weight",
+    "old": 1241.598876953125,
+    "direct": 1181.79931640625,
+    "norm": 44727.30078125
+  },
+  {
+    "layer": "blocks.19.mlp.down.weight",
+    "old": 5730.5517578125,
+    "direct": 5407.38525390625,
+    "norm": 184471.59375
+  },
+  {
+    "layer": "blocks.19.mlp.gate.weight",
+    "old": 4877.00048828125,
+    "direct": 4531.779296875,
+    "norm": 173278.53125
+  },
+  {
+    "layer": "blocks.19.mlp.up.weight",
+    "old": 5552.10498046875,
+    "direct": 5215.0107421875,
+    "norm": 199255.515625
+  },
+  {
+    "layer": "blocks.2.attn.gate.weight",
+    "old": 1950.5576171875,
+    "direct": 1807.6116943359375,
+    "norm": 69057.953125
+  },
+  {
+    "layer": "blocks.2.attn.wk.weight",
+    "old": 756.2109375,
+    "direct": 704.6944580078125,
+    "norm": 26817.533203125
+  },
+  {
+    "layer": "blocks.2.attn.wo.weight",
+    "old": 3016.917236328125,
+    "direct": 2842.85693359375,
+    "norm": 94669.2421875
+  },
+  {
+    "layer": "blocks.2.attn.wq.weight",
+    "old": 1883.559814453125,
+    "direct": 1751.9849853515625,
+    "norm": 66881.015625
+  },
+  {
+    "layer": "blocks.2.attn.wv.weight",
+    "old": 811.1065063476562,
+    "direct": 759.1865234375,
+    "norm": 29023.6171875
+  },
+  {
+    "layer": "blocks.2.mlp.down.weight",
+    "old": 6356.78857421875,
+    "direct": 5987.8662109375,
+    "norm": 205258.1875
+  },
+  {
+    "layer": "blocks.2.mlp.gate.weight",
+    "old": 5253.71435546875,
+    "direct": 4882.33740234375,
+    "norm": 187060.453125
+  },
+  {
+    "layer": "blocks.2.mlp.up.weight",
+    "old": 4574.7275390625,
+    "direct": 4259.16748046875,
+    "norm": 163225.375
+  },
+  {
+    "layer": "blocks.20.attn.gate.weight",
+    "old": 1392.58837890625,
+    "direct": 1288.29931640625,
+    "norm": 49235.515625
+  },
+  {
+    "layer": "blocks.20.attn.wk.weight",
+    "old": 740.5074462890625,
+    "direct": 697.3545532226562,
+    "norm": 26536.47265625
+  },
+  {
+    "layer": "blocks.20.attn.wo.weight",
+    "old": 2965.263671875,
+    "direct": 2823.179931640625,
+    "norm": 94638.109375
+  },
+  {
+    "layer": "blocks.20.attn.wq.weight",
+    "old": 1939.094970703125,
+    "direct": 1804.910888671875,
+    "norm": 68941.0546875
+  },
+  {
+    "layer": "blocks.20.attn.wv.weight",
+    "old": 1120.343017578125,
+    "direct": 1060.7587890625,
+    "norm": 40682.265625
+  },
+  {
+    "layer": "blocks.20.mlp.down.weight",
+    "old": 5308.626953125,
+    "direct": 5014.1953125,
+    "norm": 172083.0625
+  },
+  {
+    "layer": "blocks.20.mlp.gate.weight",
+    "old": 4598.37841796875,
+    "direct": 4268.943359375,
+    "norm": 163461.40625
+  },
+  {
+    "layer": "blocks.20.mlp.up.weight",
+    "old": 5291.154296875,
+    "direct": 4963.88232421875,
+    "norm": 189800.96875
+  },
+  {
+    "layer": "blocks.21.attn.gate.weight",
+    "old": 1495.330322265625,
+    "direct": 1383.184326171875,
+    "norm": 52752.46875
+  },
+  {
+    "layer": "blocks.21.attn.wk.weight",
+    "old": 726.2484130859375,
+    "direct": 679.9508056640625,
+    "norm": 25835.68359375
+  },
+  {
+    "layer": "blocks.21.attn.wo.weight",
+    "old": 2765.102783203125,
+    "direct": 2639.707275390625,
+    "norm": 85229.90625
+  },
+  {
+    "layer": "blocks.21.attn.wq.weight",
+    "old": 1807.070068359375,
+    "direct": 1681.2071533203125,
+    "norm": 63826.43359375
+  },
+  {
+    "layer": "blocks.21.attn.wv.weight",
+    "old": 1115.4716796875,
+    "direct": 1056.406005859375,
+    "norm": 40541.8984375
+  },
+  {
+    "layer": "blocks.21.mlp.down.weight",
+    "old": 5127.08984375,
+    "direct": 4860.02392578125,
+    "norm": 166140.515625
+  },
+  {
+    "layer": "blocks.21.mlp.gate.weight",
+    "old": 4372.6142578125,
+    "direct": 4069.733642578125,
+    "norm": 155964.03125
+  },
+  {
+    "layer": "blocks.21.mlp.up.weight",
+    "old": 5134.6962890625,
+    "direct": 4820.6025390625,
+    "norm": 184520.484375
+  },
+  {
+    "layer": "blocks.22.attn.gate.weight",
+    "old": 1139.3099365234375,
+    "direct": 1054.102783203125,
+    "norm": 40399.75
+  },
+  {
+    "layer": "blocks.22.attn.wk.weight",
+    "old": 598.662109375,
+    "direct": 560.4658813476562,
+    "norm": 21200.87109375
+  },
+  {
+    "layer": "blocks.22.attn.wo.weight",
+    "old": 3468.42724609375,
+    "direct": 3345.340576171875,
+    "norm": 84600.75
+  },
+  {
+    "layer": "blocks.22.attn.wq.weight",
+    "old": 1344.66943359375,
+    "direct": 1256.885498046875,
+    "norm": 47904.90625
+  },
+  {
+    "layer": "blocks.22.attn.wv.weight",
+    "old": 1089.8448486328125,
+    "direct": 1035.6654052734375,
+    "norm": 39592.6796875
+  },
+  {
+    "layer": "blocks.22.mlp.down.weight",
+    "old": 4709.0341796875,
+    "direct": 4468.66845703125,
+    "norm": 152902.375
+  },
+  {
+    "layer": "blocks.22.mlp.gate.weight",
+    "old": 3960.02001953125,
+    "direct": 3684.80322265625,
+    "norm": 140806.96875
+  },
+  {
+    "layer": "blocks.22.mlp.up.weight",
+    "old": 4732.97509765625,
+    "direct": 4472.888671875,
+    "norm": 170974.921875
+  },
+  {
+    "layer": "blocks.23.attn.gate.weight",
+    "old": 1037.382568359375,
+    "direct": 964.9957275390625,
+    "norm": 36832.8515625
+  },
+  {
+    "layer": "blocks.23.attn.wk.weight",
+    "old": 638.7625732421875,
+    "direct": 602.2485961914062,
+    "norm": 22967.236328125
+  },
+  {
+    "layer": "blocks.23.attn.wo.weight",
+    "old": 2881.434326171875,
+    "direct": 2775.48828125,
+    "norm": 78714.28125
+  },
+  {
+    "layer": "blocks.23.attn.wq.weight",
+    "old": 1491.537353515625,
+    "direct": 1391.10009765625,
+    "norm": 52898.6171875
+  },
+  {
+    "layer": "blocks.23.attn.wv.weight",
+    "old": 1131.464599609375,
+    "direct": 1081.9666748046875,
+    "norm": 40694.0546875
+  },
+  {
+    "layer": "blocks.23.mlp.down.weight",
+    "old": 4177.2900390625,
+    "direct": 3948.1376953125,
+    "norm": 134614.25
+  },
+  {
+    "layer": "blocks.23.mlp.gate.weight",
+    "old": 3829.400146484375,
+    "direct": 3564.038818359375,
+    "norm": 136534.875
+  },
+  {
+    "layer": "blocks.23.mlp.up.weight",
+    "old": 4547.666015625,
+    "direct": 4266.6298828125,
+    "norm": 162997.96875
+  },
+  {
+    "layer": "blocks.24.attn.gate.weight",
+    "old": 976.9786376953125,
+    "direct": 910.0850830078125,
+    "norm": 34830.16015625
+  },
+  {
+    "layer": "blocks.24.attn.wk.weight",
+    "old": 570.9749755859375,
+    "direct": 535.6690673828125,
+    "norm": 20411.1640625
+  },
+  {
+    "layer": "blocks.24.attn.wo.weight",
+    "old": 3034.617919921875,
+    "direct": 2923.91015625,
+    "norm": 78377.265625
+  },
+  {
+    "layer": "blocks.24.attn.wq.weight",
+    "old": 1325.02197265625,
+    "direct": 1237.965087890625,
+    "norm": 47093.984375
+  },
+  {
+    "layer": "blocks.24.attn.wv.weight",
+    "old": 1130.961669921875,
+    "direct": 1079.974365234375,
+    "norm": 41346.6875
+  },
+  {
+    "layer": "blocks.24.mlp.down.weight",
+    "old": 3827.037109375,
+    "direct": 3641.8544921875,
+    "norm": 124534.15625
+  },
+  {
+    "layer": "blocks.24.mlp.gate.weight",
+    "old": 3620.88232421875,
+    "direct": 3374.02099609375,
+    "norm": 129104.78125
+  },
+  {
+    "layer": "blocks.24.mlp.up.weight",
+    "old": 4386.36572265625,
+    "direct": 4127.2109375,
+    "norm": 157614.953125
+  },
+  {
+    "layer": "blocks.25.attn.gate.weight",
+    "old": 651.6605224609375,
+    "direct": 603.8305053710938,
+    "norm": 23091.0546875
+  },
+  {
+    "layer": "blocks.25.attn.wk.weight",
+    "old": 432.24798583984375,
+    "direct": 407.1073303222656,
+    "norm": 15428.7275390625
+  },
+  {
+    "layer": "blocks.25.attn.wo.weight",
+    "old": 3094.17529296875,
+    "direct": 3009.84375,
+    "norm": 69348.0859375
+  },
+  {
+    "layer": "blocks.25.attn.wq.weight",
+    "old": 859.6217651367188,
+    "direct": 800.910400390625,
+    "norm": 30378.1640625
+  },
+  {
+    "layer": "blocks.25.attn.wv.weight",
+    "old": 1040.8460693359375,
+    "direct": 991.3892822265625,
+    "norm": 37790.1796875
+  },
+  {
+    "layer": "blocks.25.mlp.down.weight",
+    "old": 3199.692138671875,
+    "direct": 3038.525390625,
+    "norm": 103810.953125
+  },
+  {
+    "layer": "blocks.25.mlp.gate.weight",
+    "old": 3282.4658203125,
+    "direct": 3058.57568359375,
+    "norm": 116863.65625
+  },
+  {
+    "layer": "blocks.25.mlp.up.weight",
+    "old": 3994.784912109375,
+    "direct": 3774.037109375,
+    "norm": 144056.53125
+  },
+  {
+    "layer": "blocks.26.attn.gate.weight",
+    "old": 466.37603759765625,
+    "direct": 433.6935729980469,
+    "norm": 16583.923828125
+  },
+  {
+    "layer": "blocks.26.attn.wk.weight",
+    "old": 347.873779296875,
+    "direct": 326.9376220703125,
+    "norm": 12239.4033203125
+  },
+  {
+    "layer": "blocks.26.attn.wo.weight",
+    "old": 2251.6796875,
+    "direct": 2199.4482421875,
+    "norm": 35925.1875
+  },
+  {
+    "layer": "blocks.26.attn.wq.weight",
+    "old": 659.384765625,
+    "direct": 614.6658325195312,
+    "norm": 23314.193359375
+  },
+  {
+    "layer": "blocks.26.attn.wv.weight",
+    "old": 628.6580810546875,
+    "direct": 600.010009765625,
+    "norm": 22799.43359375
+  },
+  {
+    "layer": "blocks.26.mlp.down.weight",
+    "old": 2139.010498046875,
+    "direct": 2033.1357421875,
+    "norm": 69088.5390625
+  },
+  {
+    "layer": "blocks.26.mlp.gate.weight",
+    "old": 2802.856689453125,
+    "direct": 2605.798583984375,
+    "norm": 99797.4140625
+  },
+  {
+    "layer": "blocks.26.mlp.up.weight",
+    "old": 3507.123046875,
+    "direct": 3297.726318359375,
+    "norm": 126083.625
+  },
+  {
+    "layer": "blocks.27.attn.gate.weight",
+    "old": 327.469970703125,
+    "direct": 303.2933349609375,
+    "norm": 11521.2998046875
+  },
+  {
+    "layer": "blocks.27.attn.wk.weight",
+    "old": 202.715576171875,
+    "direct": 191.66183471679688,
+    "norm": 7230.33837890625
+  },
+  {
+    "layer": "blocks.27.attn.wo.weight",
+    "old": 2266.77001953125,
+    "direct": 2217.81591796875,
+    "norm": 31913.69921875
+  },
+  {
+    "layer": "blocks.27.attn.wq.weight",
+    "old": 292.47308349609375,
+    "direct": 272.02862548828125,
+    "norm": 10194.0615234375
+  },
+  {
+    "layer": "blocks.27.attn.wv.weight",
+    "old": 635.1197509765625,
+    "direct": 608.6630249023438,
+    "norm": 22277.44140625
+  },
+  {
+    "layer": "blocks.27.mlp.down.weight",
+    "old": 469.61041259765625,
+    "direct": 447.6278076171875,
+    "norm": 14015.763671875
+  },
+  {
+    "layer": "blocks.27.mlp.gate.weight",
+    "old": 1703.59033203125,
+    "direct": 1581.518310546875,
+    "norm": 60265.109375
+  },
+  {
+    "layer": "blocks.27.mlp.up.weight",
+    "old": 2225.2919921875,
+    "direct": 2092.88134765625,
+    "norm": 79586.0625
+  },
+  {
+    "layer": "blocks.3.attn.gate.weight",
+    "old": 2116.839599609375,
+    "direct": 1966.2384033203125,
+    "norm": 75449.4375
+  },
+  {
+    "layer": "blocks.3.attn.wk.weight",
+    "old": 708.9949340820312,
+    "direct": 662.9360961914062,
+    "norm": 25409.47265625
+  },
+  {
+    "layer": "blocks.3.attn.wo.weight",
+    "old": 3091.397216796875,
+    "direct": 2911.74072265625,
+    "norm": 100501.90625
+  },
+  {
+    "layer": "blocks.3.attn.wq.weight",
+    "old": 1837.7861328125,
+    "direct": 1707.39990234375,
+    "norm": 65279.8828125
+  },
+  {
+    "layer": "blocks.3.attn.wv.weight",
+    "old": 854.3060913085938,
+    "direct": 798.311279296875,
+    "norm": 30592.46875
+  },
+  {
+    "layer": "blocks.3.mlp.down.weight",
+    "old": 6787.408203125,
+    "direct": 6359.5966796875,
+    "norm": 218040.09375
+  },
+  {
+    "layer": "blocks.3.mlp.gate.weight",
+    "old": 5747.25048828125,
+    "direct": 5340.8994140625,
+    "norm": 204903.359375
+  },
+  {
+    "layer": "blocks.3.mlp.up.weight",
+    "old": 5050.77001953125,
+    "direct": 4705.5771484375,
+    "norm": 180145.21875
+  },
+  {
+    "layer": "blocks.4.attn.gate.weight",
+    "old": 2162.79052734375,
+    "direct": 2006.8404541015625,
+    "norm": 76669.5
+  },
+  {
+    "layer": "blocks.4.attn.wk.weight",
+    "old": 757.490234375,
+    "direct": 704.4330444335938,
+    "norm": 26724.79296875
+  },
+  {
+    "layer": "blocks.4.attn.wo.weight",
+    "old": 3204.72509765625,
+    "direct": 3017.12890625,
+    "norm": 104327.578125
+  },
+  {
+    "layer": "blocks.4.attn.wq.weight",
+    "old": 1952.037109375,
+    "direct": 1810.685791015625,
+    "norm": 69091.1640625
+  },
+  {
+    "layer": "blocks.4.attn.wv.weight",
+    "old": 891.223388671875,
+    "direct": 835.1721801757812,
+    "norm": 31874.95703125
+  },
+  {
+    "layer": "blocks.4.mlp.down.weight",
+    "old": 7127.31494140625,
+    "direct": 6670.3837890625,
+    "norm": 228218.65625
+  },
+  {
+    "layer": "blocks.4.mlp.gate.weight",
+    "old": 6094.93359375,
+    "direct": 5668.18408203125,
+    "norm": 217250.15625
+  },
+  {
+    "layer": "blocks.4.mlp.up.weight",
+    "old": 5363.92724609375,
+    "direct": 4993.3955078125,
+    "norm": 191482.96875
+  },
+  {
+    "layer": "blocks.5.attn.gate.weight",
+    "old": 2342.79248046875,
+    "direct": 2184.4658203125,
+    "norm": 83419.28125
+  },
+  {
+    "layer": "blocks.5.attn.wk.weight",
+    "old": 806.6132202148438,
+    "direct": 753.88671875,
+    "norm": 28833.388671875
+  },
+  {
+    "layer": "blocks.5.attn.wo.weight",
+    "old": 3264.30615234375,
+    "direct": 3071.237548828125,
+    "norm": 106731.6953125
+  },
+  {
+    "layer": "blocks.5.attn.wq.weight",
+    "old": 2163.6044921875,
+    "direct": 2008.55615234375,
+    "norm": 76736.2421875
+  },
+  {
+    "layer": "blocks.5.attn.wv.weight",
+    "old": 930.8441162109375,
+    "direct": 868.70263671875,
+    "norm": 33313.8984375
+  },
+  {
+    "layer": "blocks.5.mlp.down.weight",
+    "old": 7385.63525390625,
+    "direct": 6920.0751953125,
+    "norm": 236726.421875
+  },
+  {
+    "layer": "blocks.5.mlp.gate.weight",
+    "old": 6426.0556640625,
+    "direct": 5992.2763671875,
+    "norm": 229626.796875
+  },
+  {
+    "layer": "blocks.5.mlp.up.weight",
+    "old": 5708.810546875,
+    "direct": 5318.4345703125,
+    "norm": 204087.875
+  },
+  {
+    "layer": "blocks.6.attn.gate.weight",
+    "old": 2335.106689453125,
+    "direct": 2171.53759765625,
+    "norm": 83065.3671875
+  },
+  {
+    "layer": "blocks.6.attn.wk.weight",
+    "old": 821.4971923828125,
+    "direct": 766.645751953125,
+    "norm": 29551.28515625
+  },
+  {
+    "layer": "blocks.6.attn.wo.weight",
+    "old": 3364.755859375,
+    "direct": 3156.009521484375,
+    "norm": 111095.125
+  },
+  {
+    "layer": "blocks.6.attn.wq.weight",
+    "old": 2170.28369140625,
+    "direct": 2018.55712890625,
+    "norm": 77015.34375
+  },
+  {
+    "layer": "blocks.6.attn.wv.weight",
+    "old": 987.941650390625,
+    "direct": 919.4923706054688,
+    "norm": 35142.48046875
+  },
+  {
+    "layer": "blocks.6.mlp.down.weight",
+    "old": 7604.59765625,
+    "direct": 7125.84521484375,
+    "norm": 242772.46875
+  },
+  {
+    "layer": "blocks.6.mlp.gate.weight",
+    "old": 6605.490234375,
+    "direct": 6134.44140625,
+    "norm": 234830.8125
+  },
+  {
+    "layer": "blocks.6.mlp.up.weight",
+    "old": 5938.0556640625,
+    "direct": 5530.0908203125,
+    "norm": 211986.1875
+  },
+  {
+    "layer": "blocks.7.attn.gate.weight",
+    "old": 2434.312255859375,
+    "direct": 2258.8056640625,
+    "norm": 86579.6640625
+  },
+  {
+    "layer": "blocks.7.attn.wk.weight",
+    "old": 881.6527709960938,
+    "direct": 821.2548828125,
+    "norm": 31503.005859375
+  },
+  {
+    "layer": "blocks.7.attn.wo.weight",
+    "old": 3450.685791015625,
+    "direct": 3227.7001953125,
+    "norm": 116636.828125
+  },
+  {
+    "layer": "blocks.7.attn.wq.weight",
+    "old": 2348.38427734375,
+    "direct": 2185.134033203125,
+    "norm": 83731.359375
+  },
+  {
+    "layer": "blocks.7.attn.wv.weight",
+    "old": 1032.87353515625,
+    "direct": 968.6524658203125,
+    "norm": 36561.30078125
+  },
+  {
+    "layer": "blocks.7.mlp.down.weight",
+    "old": 7829.375,
+    "direct": 7354.1474609375,
+    "norm": 252533.515625
+  },
+  {
+    "layer": "blocks.7.mlp.gate.weight",
+    "old": 6920.42236328125,
+    "direct": 6420.103515625,
+    "norm": 246254.796875
+  },
+  {
+    "layer": "blocks.7.mlp.up.weight",
+    "old": 6329.76318359375,
+    "direct": 5891.59765625,
+    "norm": 225495.78125
+  },
+  {
+    "layer": "blocks.8.attn.gate.weight",
+    "old": 2500.73681640625,
+    "direct": 2320.474365234375,
+    "norm": 89170.0546875
+  },
+  {
+    "layer": "blocks.8.attn.wk.weight",
+    "old": 928.4866333007812,
+    "direct": 864.2237548828125,
+    "norm": 32930.40625
+  },
+  {
+    "layer": "blocks.8.attn.wo.weight",
+    "old": 3649.48291015625,
+    "direct": 3413.559326171875,
+    "norm": 122187.8125
+  },
+  {
+    "layer": "blocks.8.attn.wq.weight",
+    "old": 2519.107421875,
+    "direct": 2339.84130859375,
+    "norm": 89544.2421875
+  },
+  {
+    "layer": "blocks.8.attn.wv.weight",
+    "old": 1077.124755859375,
+    "direct": 1008.8705444335938,
+    "norm": 38754.390625
+  },
+  {
+    "layer": "blocks.8.mlp.down.weight",
+    "old": 8281.859375,
+    "direct": 7756.89892578125,
+    "norm": 265917.75
+  },
+  {
+    "layer": "blocks.8.mlp.gate.weight",
+    "old": 7287.7841796875,
+    "direct": 6761.41015625,
+    "norm": 259159.421875
+  },
+  {
+    "layer": "blocks.8.mlp.up.weight",
+    "old": 6733.77197265625,
+    "direct": 6252.6259765625,
+    "norm": 239951.90625
+  },
+  {
+    "layer": "blocks.9.attn.gate.weight",
+    "old": 2518.0400390625,
+    "direct": 2339.29248046875,
+    "norm": 89659.7890625
+  },
+  {
+    "layer": "blocks.9.attn.wk.weight",
+    "old": 952.0850219726562,
+    "direct": 887.3001708984375,
+    "norm": 34070.34375
+  },
+  {
+    "layer": "blocks.9.attn.wo.weight",
+    "old": 3777.5771484375,
+    "direct": 3554.00927734375,
+    "norm": 126805.5
+  },
+  {
+    "layer": "blocks.9.attn.wq.weight",
+    "old": 2605.045166015625,
+    "direct": 2420.734619140625,
+    "norm": 92651.5390625
+  },
+  {
+    "layer": "blocks.9.attn.wv.weight",
+    "old": 1121.175048828125,
+    "direct": 1049.64208984375,
+    "norm": 40379.515625
+  },
+  {
+    "layer": "blocks.9.mlp.down.weight",
+    "old": 8580.552734375,
+    "direct": 8055.67822265625,
+    "norm": 275826.5625
+  },
+  {
+    "layer": "blocks.9.mlp.gate.weight",
+    "old": 7416.33935546875,
+    "direct": 6859.65625,
+    "norm": 263283.625
+  },
+  {
+    "layer": "blocks.9.mlp.up.weight",
+    "old": 7034.31787109375,
+    "direct": 6522.3232421875,
+    "norm": 250630.90625
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.0.attn.gate.weight",
+    "old": 666.6178588867188,
+    "direct": 616.1568603515625,
+    "norm": 26259.578125
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.0.attn.wk.weight",
+    "old": 357.8143615722656,
+    "direct": 330.1268310546875,
+    "norm": 13983.8994140625
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.0.attn.wo.weight",
+    "old": 698.48486328125,
+    "direct": 648.7510986328125,
+    "norm": 28109.18359375
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.0.attn.wq.weight",
+    "old": 319.154052734375,
+    "direct": 295.6528625488281,
+    "norm": 12154.4716796875
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.0.attn.wv.weight",
+    "old": 738.6175537109375,
+    "direct": 683.8284912109375,
+    "norm": 27756.875
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.0.mlp.down.weight",
+    "old": 2056.0009765625,
+    "direct": 1917.689697265625,
+    "norm": 72671.75
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.0.mlp.gate.weight",
+    "old": 1938.1619873046875,
+    "direct": 1796.818603515625,
+    "norm": 77229.3671875
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.0.mlp.up.weight",
+    "old": 1923.27978515625,
+    "direct": 1786.548095703125,
+    "norm": 76138.765625
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.1.attn.gate.weight",
+    "old": 455.98358154296875,
+    "direct": 421.82366943359375,
+    "norm": 17314.326171875
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.1.attn.wk.weight",
+    "old": 279.2660217285156,
+    "direct": 259.11376953125,
+    "norm": 10013.09765625
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.1.attn.wo.weight",
+    "old": 528.13916015625,
+    "direct": 492.12152099609375,
+    "norm": 20316.072265625
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.1.attn.wq.weight",
+    "old": 281.3769226074219,
+    "direct": 262.0107421875,
+    "norm": 9328.2822265625
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.1.attn.wv.weight",
+    "old": 536.45361328125,
+    "direct": 495.6776123046875,
+    "norm": 20247.2109375
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.1.mlp.down.weight",
+    "old": 1653.930419921875,
+    "direct": 1537.868896484375,
+    "norm": 58224.1796875
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.1.mlp.gate.weight",
+    "old": 1510.8126220703125,
+    "direct": 1398.40869140625,
+    "norm": 59015.6328125
+  },
+  {
+    "layer": "txtfusion.layerwise_blocks.1.mlp.up.weight",
+    "old": 1484.416748046875,
+    "direct": 1373.166748046875,
+    "norm": 58382.9765625
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.0.attn.gate.weight",
+    "old": 779.68408203125,
+    "direct": 723.1815185546875,
+    "norm": 30545.955078125
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.0.attn.wk.weight",
+    "old": 681.2566528320312,
+    "direct": 632.676513671875,
+    "norm": 25759.828125
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.0.attn.wo.weight",
+    "old": 857.155517578125,
+    "direct": 795.3411865234375,
+    "norm": 33578.1953125
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.0.attn.wq.weight",
+    "old": 667.2734985351562,
+    "direct": 624.3707275390625,
+    "norm": 24575.951171875
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.0.attn.wv.weight",
+    "old": 874.1219482421875,
+    "direct": 809.0300903320312,
+    "norm": 34531.0859375
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.0.mlp.down.weight",
+    "old": 1841.8623046875,
+    "direct": 1722.033203125,
+    "norm": 65146.90625
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.0.mlp.gate.weight",
+    "old": 1773.514404296875,
+    "direct": 1641.123291015625,
+    "norm": 70278.6484375
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.0.mlp.up.weight",
+    "old": 1691.9830322265625,
+    "direct": 1563.09814453125,
+    "norm": 66682.09375
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.1.attn.gate.weight",
+    "old": 760.4515380859375,
+    "direct": 702.2943115234375,
+    "norm": 29793.63671875
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.1.attn.wk.weight",
+    "old": 672.798583984375,
+    "direct": 627.968505859375,
+    "norm": 24995.78515625
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.1.attn.wo.weight",
+    "old": 899.0931396484375,
+    "direct": 839.2523193359375,
+    "norm": 33971.4609375
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.1.attn.wq.weight",
+    "old": 655.2833862304688,
+    "direct": 612.8193969726562,
+    "norm": 24853.3046875
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.1.attn.wv.weight",
+    "old": 883.393310546875,
+    "direct": 817.4119873046875,
+    "norm": 34674.84375
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.1.mlp.down.weight",
+    "old": 1583.65869140625,
+    "direct": 1483.7568359375,
+    "norm": 56292.6875
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.1.mlp.gate.weight",
+    "old": 1624.0343017578125,
+    "direct": 1512.181640625,
+    "norm": 64690.97265625
+  },
+  {
+    "layer": "txtfusion.refiner_blocks.1.mlp.up.weight",
+    "old": 1514.5740966796875,
+    "direct": 1401.651123046875,
+    "norm": 60235.46484375
+  }
+]

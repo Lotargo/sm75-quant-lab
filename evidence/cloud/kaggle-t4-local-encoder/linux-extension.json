@@ -1,0 +1,10 @@
+{
+  "commit": "e00a07c94c7cdf8477e3ba1b6de1e223f0a9b067",
+  "cutlass": "da5e086dab31d63815acafdac9a9c5893b1c69e2",
+  "libraries": {
+    "grouped": "120b990821c183ebd5eba38248a9aa8bb2648783976d32f9c2a1b24d43e0afbd",
+    "edge": "3e2a5259ebe5c91509278b774b6a427acc292b3954b6a1c79fa25ed63df461fb",
+    "blocks": "2c1bb86e2e99f0f489556f2dcf8004a0a85b4c2070fba6035610c79839512821"
+  },
+  "synthetic_exact": 39
+}

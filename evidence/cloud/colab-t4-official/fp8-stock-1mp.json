@@ -1,0 +1,530 @@
+{
+  "graph_sha256": "dde5713e4d66d8508fa547bcb0ce4f2be9fe7fdc8594b52940c44a1cd774ab14",
+  "seeds": [
+    27000,
+    27001,
+    27002,
+    27003
+  ],
+  "runs": [
+    {
+      "seed": 27000,
+      "job_seconds": 107.3869,
+      "events": [
+        {
+          "seconds": 0.004182,
+          "event": "execution_start",
+          "node": null,
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 0.006541,
+          "event": "execution_cached",
+          "node": null,
+          "cached": [],
+          "value": null
+        },
+        {
+          "seconds": 0.006885,
+          "event": "executing",
+          "node": "3",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 0.163311,
+          "event": "executing",
+          "node": "6",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 0.16944,
+          "event": "executing",
+          "node": "2",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 0.97162,
+          "event": "executing",
+          "node": "5",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 5.515583,
+          "event": "executing",
+          "node": "4",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 6.128444,
+          "event": "executing",
+          "node": "1",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 7.892696,
+          "event": "executing",
+          "node": "7",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 55.204489,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 1
+        },
+        {
+          "seconds": 57.940512,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 2
+        },
+        {
+          "seconds": 65.378233,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 3
+        },
+        {
+          "seconds": 74.327795,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 4
+        },
+        {
+          "seconds": 81.839268,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 5
+        },
+        {
+          "seconds": 88.850121,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 6
+        },
+        {
+          "seconds": 95.608179,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 7
+        },
+        {
+          "seconds": 102.193874,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 8
+        },
+        {
+          "seconds": 106.347058,
+          "event": "executing",
+          "node": "8",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 107.173003,
+          "event": "executing",
+          "node": "9",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 107.391066,
+          "event": "execution_success",
+          "node": null,
+          "cached": null,
+          "value": null
+        }
+      ],
+      "outputs": [
+        {
+          "node": "9",
+          "width": 896,
+          "height": 1152,
+          "rgb_sha256": [
+            "80fc1e028159262bf156616d7acbed1b4b1025052acf29d498e6d12ba81c5ecf"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 27001,
+      "job_seconds": 56.6054,
+      "events": [
+        {
+          "seconds": 0.004853,
+          "event": "execution_start",
+          "node": null,
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 0.00487,
+          "event": "execution_cached",
+          "node": null,
+          "cached": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "value": null
+        },
+        {
+          "seconds": 0.004937,
+          "event": "executing",
+          "node": "7",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 2.515701,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 1
+        },
+        {
+          "seconds": 9.07158,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 2
+        },
+        {
+          "seconds": 15.714126,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 3
+        },
+        {
+          "seconds": 22.51013,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 4
+        },
+        {
+          "seconds": 29.500653,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 5
+        },
+        {
+          "seconds": 36.81953,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 6
+        },
+        {
+          "seconds": 44.189001,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 7
+        },
+        {
+          "seconds": 51.348679,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 8
+        },
+        {
+          "seconds": 55.754899,
+          "event": "executing",
+          "node": "8",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 56.392523,
+          "event": "executing",
+          "node": "9",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 56.610302,
+          "event": "execution_success",
+          "node": null,
+          "cached": null,
+          "value": null
+        }
+      ],
+      "outputs": [
+        {
+          "node": "9",
+          "width": 896,
+          "height": 1152,
+          "rgb_sha256": [
+            "a03456fe9d1a2d0372a5b885f9a0f68bf6cca35985b022b2a67fc2c8da09776d"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 27002,
+      "job_seconds": 55.6541,
+      "events": [
+        {
+          "seconds": 0.004581,
+          "event": "execution_start",
+          "node": null,
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 0.004599,
+          "event": "execution_cached",
+          "node": null,
+          "cached": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "value": null
+        },
+        {
+          "seconds": 0.004671,
+          "event": "executing",
+          "node": "7",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 2.637497,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 1
+        },
+        {
+          "seconds": 9.450665,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 2
+        },
+        {
+          "seconds": 16.227894,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 3
+        },
+        {
+          "seconds": 23.006333,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 4
+        },
+        {
+          "seconds": 29.810113,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 5
+        },
+        {
+          "seconds": 36.617788,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 6
+        },
+        {
+          "seconds": 43.471971,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 7
+        },
+        {
+          "seconds": 50.407544,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 8
+        },
+        {
+          "seconds": 54.796446,
+          "event": "executing",
+          "node": "8",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 55.440053,
+          "event": "executing",
+          "node": "9",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 55.658676,
+          "event": "execution_success",
+          "node": null,
+          "cached": null,
+          "value": null
+        }
+      ],
+      "outputs": [
+        {
+          "node": "9",
+          "width": 896,
+          "height": 1152,
+          "rgb_sha256": [
+            "6a022ee32e1770f6776cf4b4c64d00bde7cd2e3c71a397cda259466ac3419ea1"
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 27003,
+      "job_seconds": 56.0415,
+      "events": [
+        {
+          "seconds": 0.004498,
+          "event": "execution_start",
+          "node": null,
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 0.004545,
+          "event": "execution_cached",
+          "node": null,
+          "cached": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "value": null
+        },
+        {
+          "seconds": 0.004632,
+          "event": "executing",
+          "node": "7",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 2.675669,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 1
+        },
+        {
+          "seconds": 9.680799,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 2
+        },
+        {
+          "seconds": 16.651466,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 3
+        },
+        {
+          "seconds": 23.554159,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 4
+        },
+        {
+          "seconds": 30.435729,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 5
+        },
+        {
+          "seconds": 37.273927,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 6
+        },
+        {
+          "seconds": 44.100631,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 7
+        },
+        {
+          "seconds": 50.91141,
+          "event": "progress",
+          "node": "7",
+          "cached": null,
+          "value": 8
+        },
+        {
+          "seconds": 55.197846,
+          "event": "executing",
+          "node": "8",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 55.831194,
+          "event": "executing",
+          "node": "9",
+          "cached": null,
+          "value": null
+        },
+        {
+          "seconds": 56.045976,
+          "event": "execution_success",
+          "node": null,
+          "cached": null,
+          "value": null
+        }
+      ],
+      "outputs": [
+        {
+          "node": "9",
+          "width": 896,
+          "height": 1152,
+          "rgb_sha256": [
+            "aef7e18e97b9481e01e4cbcb4b360a8c8b5632ef058ad52ac19cc0aa2219d83f"
+          ]
+        }
+      ]
+    }
+  ]
+}

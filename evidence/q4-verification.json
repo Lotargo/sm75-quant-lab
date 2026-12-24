@@ -1,0 +1,17 @@
+{
+  "source": "Krea2Turbo18plusv4-FP16.safetensors",
+  "target": "Krea2Turbo18plusv4-Q4_CR_L.gguf",
+  "architecture": "krea2",
+  "source_tensors": 430,
+  "quantized_matrices": 256,
+  "gguf_tensors": 686,
+  "payload_bytes_checked": 7539153200,
+  "file_bytes": 7539252992,
+  "scale_range": [
+    0.0005784034729003906,
+    0.289306640625
+  ],
+  "mismatched_bytes_by_tensor": {},
+  "method": "CPU quantize_int4_cr_w4a4 (W4A8) per row block, compare all packed bytes, FP16 scales and FP32 passthrough values",
+  "elapsed_seconds": 276.9
+}

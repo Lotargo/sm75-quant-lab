@@ -1,0 +1,58 @@
+{
+  "errors": {},
+  "cases": {
+    "turbo-int8-stock-1mp": {
+      "times": [
+        22.0615,
+        13.4413,
+        13.5237,
+        13.4316
+      ],
+      "first_s": 22.0615,
+      "warm_median_s": 13.4413,
+      "rgb_sha256": [
+        "ea2da112edf7a94beff504e384ac6e56625ab53e8e0d09df77fee9c8bb04ae14",
+        "cc283763b481c263ede48702b4c3ec64addf584612eb21575f50b743f1a49c43",
+        "ba4378819a0b865b2aaec82c2467658426ef92e71889420383ff6074df31861b",
+        "8f9dd2c2e5d3e993a64f686c3f170cc053ee89554842d84a4a9d42e574a69392"
+      ]
+    },
+    "turbo-w4a4-stock-1mp": {
+      "times": [
+        16.906,
+        9.8215,
+        9.879,
+        9.9376
+      ],
+      "first_s": 16.906,
+      "warm_median_s": 9.879,
+      "rgb_sha256": [
+        "3af075b4c5ae16b8b34df25d2e1b92e6f01181c60f2c653488d99b7d848356dd",
+        "988a4d6ce6b05243a36d9d70db1d808ad1bb06c4dc903d1edb18752b8bae08f1",
+        "d8234a670a82abb33cbe842fdf987789de39c412bac12ab89bbfdde02ba9db97",
+        "cfa4b808ab2d99e5ce0a01a35ff42ba0246e6e40c4adede58518c9cd38d46cf5"
+      ]
+    },
+    "turbo-w4a4-stock-2mp": {
+      "times": [
+        23.493
+      ],
+      "first_s": 23.493,
+      "warm_median_s": null,
+      "rgb_sha256": [
+        "1dc43510bef29e1c2df82320391dfdadba42829bd28eda533a4a3589529ad3bb"
+      ]
+    },
+    "turbo-w4a4-stock-3mp": {
+      "times": [
+        39.3259
+      ],
+      "first_s": 39.3259,
+      "warm_median_s": null,
+      "rgb_sha256": [
+        "916867c70ecb7d40c520aaef66819d94317dc823e70ad576fdef6b9cc336d201"
+      ]
+    }
+  },
+  "kernel_pairs": {}
+}

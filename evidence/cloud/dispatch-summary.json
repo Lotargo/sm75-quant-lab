@@ -1,0 +1,287 @@
+{
+  "colab-t4-official": {
+    "int8-sm75": {
+      "source_log_sha256": "a7b35213d6fc1fa9657304e04fc473669b7ae5afb1cd7339eeeea6c06b2a1e1b",
+      "attention_ready": true,
+      "block_operations_ready": true,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 4,
+      "block_counter_entries": 5,
+      "mismatch_mentions": 0
+    },
+    "w4a4-sm75": {
+      "source_log_sha256": "74692ad731cc793d70e82488d9698ecb48da647f6b6a7ce227c9c076d5229f23",
+      "attention_ready": true,
+      "block_operations_ready": true,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 6,
+      "block_counter_entries": 7,
+      "mismatch_mentions": 0
+    }
+  },
+  "kaggle-t4-official": {
+    "int8-sm75": {
+      "source_log_sha256": "5efd19ed90f2135e81399525c3e46c77daa8c40fec53652e1e8b7076f2d90ec5",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 0,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    },
+    "w4a4-sm75": {
+      "source_log_sha256": "212a96cf9078eb9febf56dcf5bb928c355e6f42b7b25c45203493a31f14be4ff",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 0,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    }
+  },
+  "kaggle-t4-recheck": {
+    "int8-sm75": {
+      "source_log_sha256": "9b8afc7bcd9cd8babacddf0a25e4f3ae33084d62382867de9aa6d69ffd1cd045",
+      "attention_ready": true,
+      "block_operations_ready": true,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 4,
+      "block_counter_entries": 5,
+      "mismatch_mentions": 0
+    },
+    "w4a4-sm75": {
+      "source_log_sha256": "d9e9128251fded70688730864ac926513fa0a7b79baaa24cbed73a81a4dad8b8",
+      "attention_ready": true,
+      "block_operations_ready": true,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 6,
+      "block_counter_entries": 7,
+      "mismatch_mentions": 0
+    }
+  },
+  "colab-t4-wan": {
+    "wan-5b-fp8-sm75": {
+      "source_log_sha256": "a0e053e141f9292917161133e155c333fcb7e02fa92efe606748d8604f4667e0",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 2,
+      "wan_accelerated_counts": [
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "attention_counter_entries": 8,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    },
+    "wan-5b-int8-sm75": {
+      "source_log_sha256": "620066523e6a88be48fa5be2c52276c7f22bd488253ffe7890038b7e5f7939f8",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 2,
+      "wan_accelerated_counts": [
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "attention_counter_entries": 8,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    },
+    "wan-a14b-sm75": {
+      "source_log_sha256": "8a44249887707b290c2698b167b3863eec91a3d54fb11a122b34b78e013d466e",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 2,
+      "wan_accelerated_counts": [
+        40,
+        80,
+        40,
+        80,
+        120,
+        160,
+        120,
+        160
+      ],
+      "attention_counter_entries": 8,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    }
+  },
+  "colab-t4-v4": {
+    "turbo-int8-sm75": {
+      "source_log_sha256": "924a85619ebbbeac6af316e26108cc41427d65c06fa23a7f8ccc935dc5b82e46",
+      "attention_ready": true,
+      "block_operations_ready": true,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 4,
+      "block_counter_entries": 5,
+      "mismatch_mentions": 0
+    },
+    "turbo-w4a4-sm75": {
+      "source_log_sha256": "055069e7722b626b626f890be80eb18b7923ce8c54ffb344e0c85e6a461f67c7",
+      "attention_ready": true,
+      "block_operations_ready": true,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 6,
+      "block_counter_entries": 7,
+      "mismatch_mentions": 0
+    }
+  },
+  "kaggle-t4-v4-wan": {
+    "turbo-int8-sm75": {
+      "source_log_sha256": "98c75bf3697ceb852556e0384ab55ec5ffdf49560ea58639b85c0e22ff062a21",
+      "attention_ready": true,
+      "block_operations_ready": true,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 4,
+      "block_counter_entries": 5,
+      "mismatch_mentions": 0
+    },
+    "turbo-w4a4-sm75": {
+      "source_log_sha256": "31697dd9bf054a67978693cbdaf94a911ee60d3dd17816e6d962a9e72edae0a4",
+      "attention_ready": true,
+      "block_operations_ready": true,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 6,
+      "block_counter_entries": 7,
+      "mismatch_mentions": 0
+    },
+    "wan-5b-fp8-sm75": {
+      "source_log_sha256": "74e9cc4563df4fa94416c05e575f0072353d5587ebc43153a22d0e9ca67a157c",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 2,
+      "wan_accelerated_counts": [
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "attention_counter_entries": 8,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    },
+    "wan-5b-int8-sm75": {
+      "source_log_sha256": "fa9b169ed508c7bfbe5a616edfe12a40ee02cb6f1ddf2bd7f1c10fde1ccc9753",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 2,
+      "wan_accelerated_counts": [
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240
+      ],
+      "attention_counter_entries": 8,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    },
+    "wan-a14b-sm75": {
+      "source_log_sha256": "3ed9a90140265aa3204be3a562ce1dff2294f47c884918576fa1a85775eb1820",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 2,
+      "wan_accelerated_counts": [
+        40,
+        80,
+        40,
+        80,
+        120,
+        160,
+        120,
+        160
+      ],
+      "attention_counter_entries": 8,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    }
+  },
+  "kaggle-t4-local-encoder": {
+    "turbo-w4a4-sm75": {
+      "source_log_sha256": "7094886ea271ef030cc3efb355fe161f8e9b522df1a726a67a63f4f3ec105556",
+      "attention_ready": true,
+      "block_operations_ready": true,
+      "wan_bitwise_checks": 0,
+      "wan_accelerated_counts": [],
+      "attention_counter_entries": 4,
+      "block_counter_entries": 5,
+      "mismatch_mentions": 0
+    }
+  },
+  "kaggle-t4-wan-raw": {
+    "wan-5b-fp8-sm75": {
+      "source_log_sha256": "76ae829b434c2a405f2301d65f41f2d84949bbea8fbb19388c162b1b14385fc0",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 2,
+      "wan_accelerated_counts": [
+        30,
+        60,
+        90,
+        120
+      ],
+      "attention_counter_entries": 4,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    },
+    "wan-5b-int8-sm75": {
+      "source_log_sha256": "9aebccc18654d6c1b9bdb8b6133e6ad287125dd28b3073bb66e2145f03bdf302",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 2,
+      "wan_accelerated_counts": [
+        30,
+        60,
+        90,
+        120
+      ],
+      "attention_counter_entries": 4,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    },
+    "wan-a14b-sm75": {
+      "source_log_sha256": "d65398815e9f0336456460790fa2dcb564758b8e8022ff2e54ced03661b7e8e4",
+      "attention_ready": false,
+      "block_operations_ready": false,
+      "wan_bitwise_checks": 2,
+      "wan_accelerated_counts": [
+        40,
+        80,
+        40,
+        80
+      ],
+      "attention_counter_entries": 4,
+      "block_counter_entries": 0,
+      "mismatch_mentions": 0
+    }
+  }
+}

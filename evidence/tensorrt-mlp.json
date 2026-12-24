@@ -1,0 +1,108 @@
+{
+  "model": "moodyKrea2Mix_v40-INT8-ConvRot.safetensors",
+  "scope": "blocks.0.mlp (SwiGLU gate, up, down), actual Krea2 hidden-state captures",
+  "rows": 4074,
+  "dimensions": [
+    6144,
+    16384
+  ],
+  "build_seconds": 43.04339400003664,
+  "engine_bytes": 302713924,
+  "trt_version": "10.16.1.11",
+  "native_median_ms": 40.49180002766661,
+  "trt_median_ms": 38.51514999405481,
+  "holdout": [
+    {
+      "capture": "mlp-04.safetensors",
+      "native_ms": 38.91229996224865,
+      "trt_ms": 38.528300006873906,
+      "trt_vs_native": {
+        "relative_rmse": 0.02000906504690647,
+        "mae": 0.2944519817829132,
+        "max_abs": 11.3125,
+        "cosine": 0.9998009204864502
+      },
+      "trt_vs_capture": {
+        "relative_rmse": 0.02000906504690647,
+        "mae": 0.2944519817829132,
+        "max_abs": 11.3125,
+        "cosine": 0.9998009204864502
+      },
+      "native_vs_capture": {
+        "relative_rmse": 0.0,
+        "mae": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.0
+      }
+    },
+    {
+      "capture": "mlp-05.safetensors",
+      "native_ms": 40.52440001396462,
+      "trt_ms": 38.39100000914186,
+      "trt_vs_native": {
+        "relative_rmse": 0.02201876975595951,
+        "mae": 0.29401537775993347,
+        "max_abs": 13.25,
+        "cosine": 0.9997584223747253
+      },
+      "trt_vs_capture": {
+        "relative_rmse": 0.02201876975595951,
+        "mae": 0.29401537775993347,
+        "max_abs": 13.25,
+        "cosine": 0.9997584223747253
+      },
+      "native_vs_capture": {
+        "relative_rmse": 0.0,
+        "mae": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999999403953552
+      }
+    },
+    {
+      "capture": "mlp-06.safetensors",
+      "native_ms": 40.71169998496771,
+      "trt_ms": 38.51179999765009,
+      "trt_vs_native": {
+        "relative_rmse": 0.02390390820801258,
+        "mae": 0.2940096855163574,
+        "max_abs": 10.0625,
+        "cosine": 0.9997149705886841
+      },
+      "trt_vs_capture": {
+        "relative_rmse": 0.02390390820801258,
+        "mae": 0.2940096855163574,
+        "max_abs": 10.0625,
+        "cosine": 0.9997149705886841
+      },
+      "native_vs_capture": {
+        "relative_rmse": 0.0,
+        "mae": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.0
+      }
+    },
+    {
+      "capture": "mlp-07.safetensors",
+      "native_ms": 40.459200041368604,
+      "trt_ms": 38.51849999045953,
+      "trt_vs_native": {
+        "relative_rmse": 0.026701802387833595,
+        "mae": 0.29409003257751465,
+        "max_abs": 9.75,
+        "cosine": 0.9996440410614014
+      },
+      "trt_vs_capture": {
+        "relative_rmse": 0.026701802387833595,
+        "mae": 0.29409003257751465,
+        "max_abs": 9.75,
+        "cosine": 0.9996440410614014
+      },
+      "native_vs_capture": {
+        "relative_rmse": 0.0,
+        "mae": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.0
+      }
+    }
+  ]
+}

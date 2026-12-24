@@ -1,0 +1,10 @@
+{
+  "architecture": "krea2",
+  "mode": "w4a4",
+  "quantized_matrices": 256,
+  "size_bytes": 7542885040,
+  "payload_sha256": "876d57393dc5b4a797d9e0841fcfc85b49c8c1e51a5c1adc10f3794c6600e504",
+  "scaled_fp8_matrices": 224,
+  "installed_payload_sha256": "876d57393dc5b4a797d9e0841fcfc85b49c8c1e51a5c1adc10f3794c6600e504",
+  "payload_exact": true
+}

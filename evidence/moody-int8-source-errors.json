@@ -1,0 +1,10 @@
+{
+  "sampled_layers": 256,
+  "sampled_rows": 768,
+  "old_int8_relative_l2": 0.037474798178509634,
+  "direct_bf16_int8_relative_l2": 0.008998323991355223,
+  "layers_improved": 256,
+  "max_cpu_cuda_code_delta": 1,
+  "max_scale_relative_error": 1.167900943313592e-07,
+  "untouched_tensors_samples_equal": 174
+}

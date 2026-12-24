@@ -1,0 +1,17 @@
+{
+  "platform": "Linux x86_64",
+  "build_host": "NVIDIA L4 (SM89), cross-compile target SM75",
+  "runtime_gpu_dispatch_tested": false,
+  "torch": "2.13.0+cu130",
+  "cutlass_revision": "da5e086dab31d63815acafdac9a9c5893b1c69e2",
+  "libraries": {
+    "standalone/libblocks_sm75.so": "472ab2bfc8089096d9bbc68947952a93b8b95e753c950d800603df5539b2a1cf",
+    "standalone/libgrouped_sm75.so": "63861c64d8ed0b530411d8b38259f39db40d2fb07f984d6027db5283432952f1",
+    "standalone/libedge_sm75.so": "a8954cdcabb837384d55091b2d3b3620fd4afd1f21aad9805170bce9d657faf3",
+    "lab/nodes/ComfyUI-Krea2-SM75/libblocks_sm75.so": "7b07c41e17fff0b8b971ea66dbdc60fba97650ce83c8e9e2fe2929dddae504e5",
+    "lab/nodes/ComfyUI-Krea2-SM75/libgrouped_sm75.so": "d87d1d9bc5b98c31af90c48f1ab61fe17a9093974ba34421475a654ee46b8d66",
+    "lab/nodes/ComfyUI-Krea2-SM75/libedge_sm75.so": "c4cbe7d875abb92e911414afa3791bac98b0b70d60b942f8e82ca09201df1528",
+    "lab/nodes/ComfyUI-WAN-SM75/libwan_sm75.so": "8a509c1f851a20981585a157020bfea8870010be2201b3cf18297b778014d345"
+  },
+  "all_seven_shared_libraries_loaded": true
+}

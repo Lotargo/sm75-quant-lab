@@ -1,0 +1,14 @@
+{
+  "w4a4": {
+    "bytes": 7542884080,
+    "sha256": "bd006e2e7bbcb9230494906019a5890c4e0d6e71dace8ba1d7e788e2926c6f8e"
+  },
+  "int8": {
+    "bytes": 13792144688,
+    "sha256": "c1e3268bdace8ea4e3b05bf93a6d058efd02f5c09625f2563615bb22d75adfea"
+  },
+  "encoder": {
+    "bytes": 5246903200,
+    "sha256": "22461556e6d87e2b86c5595f040d62e6643fbd1201523fe9716e94c688ceb9df"
+  }
+}

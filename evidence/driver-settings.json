@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-10",
+  "nvidia_driver": "616.92",
+  "nvapi_sdk_commit": "51e5aae4bc40c3ccd3fb7d4dfd94256e7bfc496e",
+  "cuda_force_p2_write_probe": "NVAPI_INVALID_USER_PRIVILEGE (-137)",
+  "workflow_sha256": "57c19ecdc4557a96377c75fd0a2fd7b8fb3c58ab70245de217567934e601eb31",
+  "modes": {
+    "driver-default": {
+      "server": "0.47.3",
+      "pytorch": "2.13.0+cu130",
+      "device": "cuda:0 NVIDIA GeForce RTX 2070 Super : cudaMallocAsync",
+      "fast_fp16_accumulation": true,
+      "runs": [
+        {
+          "seed": 22000,
+          "prompt_id": "cd49a9c0-a9eb-42f1-9524-236654ce2dad",
+          "sampler_seconds": 33.021,
+          "sampler_started_ms": 1796897736202,
+          "sampler_ended_ms": 1796897769222,
+          "job_seconds": 38.067,
+          "cached_nodes": [],
+          "image": "driver-default-22000_00001_.png",
+          "warmup": true
+        },
+        {
+          "seed": 22001,
+          "prompt_id": "f93ba9d8-236f-4ae9-b326-49b0b05cad37",
+          "sampler_seconds": 29.248,
+          "sampler_started_ms": 1796897770399,
+          "sampler_ended_ms": 1796897799647,
+          "job_seconds": 29.864,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "image": "driver-default-22001_00001_.png",
+          "warmup": false
+        },
+        {
+          "seed": 22002,
+          "prompt_id": "a509fdf3-888a-406f-8dd6-6d552edfe790",
+          "sampler_seconds": 29.659,
+          "sampler_started_ms": 1796897800459,
+          "sampler_ended_ms": 1796897830119,
+          "job_seconds": 30.271,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "image": "driver-default-22002_00001_.png",
+          "warmup": false
+        },
+        {
+          "seed": 22003,
+          "prompt_id": "4453878f-914d-43f9-9d65-45ab39fc7041",
+          "sampler_seconds": 29.91,
+          "sampler_started_ms": 1796897830917,
+          "sampler_ended_ms": 1796897860827,
+          "job_seconds": 30.506,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "image": "driver-default-22003_00001_.png",
+          "warmup": false
+        }
+      ],
+      "telemetry": {
+        "samples": 342,
+        "pstates": {
+          "P2": 342
+        },
+        "median_sm_mhz": 1290.0,
+        "median_memory_mhz": 6801.0,
+        "median_gpu_utilization_percent": 100.0,
+        "median_gpu_power_watts": 109.02,
+        "median_temperature_c": 64.0,
+        "software_power_cap_active_samples": 342
+      },
+      "profile": {
+        "base_force_p2": "unset",
+        "base_preferred_pstate": "unset",
+        "lab_force_p2": "unset",
+        "lab_preferred_pstate": "unset"
+      }
+    },
+    "prefer-max": {
+      "server": "0.47.3",
+      "pytorch": "2.13.0+cu130",
+      "device": "cuda:0 NVIDIA GeForce RTX 2070 Super : cudaMallocAsync",
+      "fast_fp16_accumulation": true,
+      "runs": [
+        {
+          "seed": 22000,
+          "prompt_id": "a7648a8c-2c99-475f-8c13-545392475677",
+          "sampler_seconds": 33.849,
+          "sampler_started_ms": 1796897879673,
+          "sampler_ended_ms": 1796897913522,
+          "job_seconds": 38.678,
+          "cached_nodes": [],
+          "image": "prefer-max-22000_00001_.png",
+          "warmup": true
+        },
+        {
+          "seed": 22001,
+          "prompt_id": "73e6db83-c0c3-4cd3-afab-843ab6ed374a",
+          "sampler_seconds": 30.082,
+          "sampler_started_ms": 1796897914687,
+          "sampler_ended_ms": 1796897944769,
+          "job_seconds": 30.696,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "image": "prefer-max-22001_00001_.png",
+          "warmup": false
+        },
+        {
+          "seed": 22002,
+          "prompt_id": "9ad654ad-2091-4ef3-9fea-4ddc5f71f8e7",
+          "sampler_seconds": 30.208,
+          "sampler_started_ms": 1796897945569,
+          "sampler_ended_ms": 1796897975777,
+          "job_seconds": 30.829,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "image": "prefer-max-22002_00001_.png",
+          "warmup": false
+        },
+        {
+          "seed": 22003,
+          "prompt_id": "f56e26f7-571e-4bc9-831d-aa4485e8e9dd",
+          "sampler_seconds": 30.365,
+          "sampler_started_ms": 1796897976606,
+          "sampler_ended_ms": 1796898006971,
+          "job_seconds": 30.972,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "image": "prefer-max-22003_00001_.png",
+          "warmup": false
+        }
+      ],
+      "telemetry": {
+        "samples": 351,
+        "pstates": {
+          "P2": 351
+        },
+        "median_sm_mhz": 1215,
+        "median_memory_mhz": 6801,
+        "median_gpu_utilization_percent": 100,
+        "median_gpu_power_watts": 107.15,
+        "median_temperature_c": 69.0,
+        "software_power_cap_active_samples": 349
+      },
+      "profile": {
+        "base_force_p2": "unset",
+        "base_preferred_pstate": "unset",
+        "lab_force_p2": "unset",
+        "lab_preferred_pstate": "1"
+      }
+    },
+    "cuda-queues-32": {
+      "server": "0.47.3",
+      "pytorch": "2.13.0+cu130",
+      "device": "cuda:0 NVIDIA GeForce RTX 2070 Super : cudaMallocAsync",
+      "fast_fp16_accumulation": true,
+      "runs": [
+        {
+          "seed": 22000,
+          "prompt_id": "d89948ea-913a-45d1-a8ec-b00e71ffeba3",
+          "sampler_seconds": 34.24,
+          "sampler_started_ms": 1796898026558,
+          "sampler_ended_ms": 1796898060798,
+          "job_seconds": 39.145,
+          "cached_nodes": [],
+          "image": "cuda-queues-32-22000_00001_.png",
+          "warmup": true
+        },
+        {
+          "seed": 22001,
+          "prompt_id": "af96dffc-affa-4389-ab6e-f944175622ca",
+          "sampler_seconds": 30.345,
+          "sampler_started_ms": 1796898061962,
+          "sampler_ended_ms": 1796898092307,
+          "job_seconds": 30.943,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "image": "cuda-queues-32-22001_00001_.png",
+          "warmup": false
+        },
+        {
+          "seed": 22002,
+          "prompt_id": "6ee969c3-ab65-4cc7-94ef-0df00ba8935f",
+          "sampler_seconds": 30.481,
+          "sampler_started_ms": 1796898093107,
+          "sampler_ended_ms": 1796898123588,
+          "job_seconds": 31.081,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "image": "cuda-queues-32-22002_00001_.png",
+          "warmup": false
+        },
+        {
+          "seed": 22003,
+          "prompt_id": "430895b6-a622-444e-a315-77f8ea882b24",
+          "sampler_seconds": 30.558,
+          "sampler_started_ms": 1796898124378,
+          "sampler_ended_ms": 1796898154936,
+          "job_seconds": 31.17,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "image": "cuda-queues-32-22003_00001_.png",
+          "warmup": false
+        }
+      ],
+      "telemetry": {
+        "samples": 354,
+        "pstates": {
+          "P2": 354
+        },
+        "median_sm_mhz": 1215.0,
+        "median_memory_mhz": 6801.0,
+        "median_gpu_utilization_percent": 100.0,
+        "median_gpu_power_watts": 107.745,
+        "median_temperature_c": 71.0,
+        "software_power_cap_active_samples": 353
+      },
+      "profile": {
+        "base_force_p2": "unset",
+        "base_preferred_pstate": "unset",
+        "lab_force_p2": "unset",
+        "lab_preferred_pstate": "unset"
+      },
+      "cuda_device_max_connections": 32
+    }
+  },
+  "comparisons": {
+    "prefer-max": {
+      "sampler_seconds": {
+        "baseline": 29.659,
+        "candidate": 30.208,
+        "speed_ratio": 0.9818
+      },
+      "job_seconds": {
+        "baseline": 30.271,
+        "candidate": 30.829,
+        "speed_ratio": 0.9819
+      },
+      "image_comparison": [
+        {
+          "seed": 22001,
+          "mean_abs_rgb_difference": 0.0
+        },
+        {
+          "seed": 22002,
+          "mean_abs_rgb_difference": 0.0
+        },
+        {
+          "seed": 22003,
+          "mean_abs_rgb_difference": 0.0
+        }
+      ]
+    },
+    "cuda-queues-32": {
+      "sampler_seconds": {
+        "baseline": 29.659,
+        "candidate": 30.481,
+        "speed_ratio": 0.973
+      },
+      "job_seconds": {
+        "baseline": 30.271,
+        "candidate": 31.081,
+        "speed_ratio": 0.9739
+      },
+      "image_comparison": [
+        {
+          "seed": 22001,
+          "mean_abs_rgb_difference": 0.0
+        },
+        {
+          "seed": 22002,
+          "mean_abs_rgb_difference": 0.0
+        },
+        {
+          "seed": 22003,
+          "mean_abs_rgb_difference": 0.0
+        }
+      ]
+    }
+  },
+  "profile_restored": true
+}

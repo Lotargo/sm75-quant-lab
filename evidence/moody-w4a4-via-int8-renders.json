@@ -1,0 +1,168 @@
+{
+  "runs": [
+    {
+      "mode": "W4A4",
+      "stage": "cold",
+      "scene": "portrait",
+      "seed": 26000,
+      "steps": 8,
+      "warmup": true,
+      "job_seconds": 23.761,
+      "sampler_seconds": 17.398,
+      "cached_nodes": []
+    },
+    {
+      "mode": "W4A4",
+      "stage": "warm",
+      "scene": "portrait",
+      "seed": 26001,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 17.346,
+      "sampler_seconds": 16.746,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "W4A4",
+      "stage": "warm",
+      "scene": "portrait",
+      "seed": 26002,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 17.509,
+      "sampler_seconds": 16.891,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "W4A4",
+      "stage": "changed",
+      "scene": "station",
+      "seed": 26003,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 18.441,
+      "sampler_seconds": 16.245,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "W4A4",
+      "stage": "warm",
+      "scene": "station",
+      "seed": 26004,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 16.85,
+      "sampler_seconds": 16.194,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "INT8",
+      "stage": "cold",
+      "scene": "portrait",
+      "seed": 26000,
+      "steps": 8,
+      "warmup": true,
+      "job_seconds": 34.283,
+      "sampler_seconds": 29.678,
+      "cached_nodes": []
+    },
+    {
+      "mode": "INT8",
+      "stage": "warm",
+      "scene": "portrait",
+      "seed": 26001,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 24.821,
+      "sampler_seconds": 24.16,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "INT8",
+      "stage": "warm",
+      "scene": "portrait",
+      "seed": 26002,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 24.87,
+      "sampler_seconds": 24.23,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "INT8",
+      "stage": "changed",
+      "scene": "station",
+      "seed": 26003,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 27.761,
+      "sampler_seconds": 24.29,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "INT8",
+      "stage": "warm",
+      "scene": "station",
+      "seed": 26004,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 24.297,
+      "sampler_seconds": 23.659,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  ]
+}

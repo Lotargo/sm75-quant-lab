@@ -1,0 +1,42 @@
+[
+  {
+    "capture": "mlp-00.safetensors",
+    "via_int8": 0.04707317054271698,
+    "direct": 0.044478654861450195
+  },
+  {
+    "capture": "mlp-01.safetensors",
+    "via_int8": 0.04809107631444931,
+    "direct": 0.045687444508075714
+  },
+  {
+    "capture": "mlp-02.safetensors",
+    "via_int8": 0.050135500729084015,
+    "direct": 0.04793516919016838
+  },
+  {
+    "capture": "mlp-03.safetensors",
+    "via_int8": 0.05530627444386482,
+    "direct": 0.05329085513949394
+  },
+  {
+    "capture": "mlp-04.safetensors",
+    "via_int8": 0.046959035098552704,
+    "direct": 0.044369518756866455
+  },
+  {
+    "capture": "mlp-05.safetensors",
+    "via_int8": 0.04812266677618027,
+    "direct": 0.045723557472229004
+  },
+  {
+    "capture": "mlp-06.safetensors",
+    "via_int8": 0.05060424655675888,
+    "direct": 0.04839235916733742
+  },
+  {
+    "capture": "mlp-07.safetensors",
+    "via_int8": 0.05629003420472145,
+    "direct": 0.05428265035152435
+  }
+]

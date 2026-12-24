@@ -1,0 +1,109 @@
+{
+  "gpu": "RTX 2070 Super Mobile 8GB",
+  "modes": {
+    "FP16": {
+      "before": {
+        "file": "Krea2Turbo18plusv4-FP16.safetensors",
+        "cold_s": 61.229,
+        "warm_samples": 4,
+        "median_s": 43.6695,
+        "sampler_median_s": 43.0185,
+        "min_s": 42.519,
+        "max_s": 44.78,
+        "max_C": 71.0,
+        "peak_MiB": 7385.0
+      },
+      "after": {
+        "file": "Krea2Turbo18plusv4-FP16.safetensors",
+        "cold_s": 48.313,
+        "warm_samples": 4,
+        "median_s": 33.102,
+        "sampler_median_s": 32.4725,
+        "min_s": 32.838,
+        "max_s": 33.366,
+        "max_C": 71.0,
+        "peak_MiB": 7187.0
+      },
+      "time_reduction_pct": 24.19881152749631,
+      "throughput_ratio": 1.3192405292731557,
+      "pixel_identical": 5,
+      "paired_samples": 5
+    },
+    "INT8": {
+      "before": {
+        "file": "Krea2Turbo18plusv4-INT8-ConvRot.safetensors",
+        "cold_s": 36.052,
+        "warm_samples": 4,
+        "median_s": 24.0045,
+        "sampler_median_s": 23.3595,
+        "min_s": 23.912,
+        "max_s": 24.215,
+        "max_C": 68.0,
+        "peak_MiB": 7647.0
+      },
+      "after": {
+        "file": "Krea2Turbo18plusv4-INT8-ConvRot.safetensors",
+        "cold_s": 32.603,
+        "warm_samples": 4,
+        "median_s": 23.712,
+        "sampler_median_s": 23.131,
+        "min_s": 23.663,
+        "max_s": 23.755,
+        "max_C": 68.0,
+        "peak_MiB": 7313.0
+      },
+      "time_reduction_pct": 1.2185215272136452,
+      "throughput_ratio": 1.0123355263157896,
+      "pixel_identical": 5,
+      "paired_samples": 5
+    },
+    "W4A4": {
+      "before": {
+        "file": "Krea2Turbo18plusv4-W4A4-ConvRot-from-F32.safetensors",
+        "cold_s": 24.136,
+        "warm_samples": 4,
+        "median_s": 16.657,
+        "sampler_median_s": 16.056,
+        "min_s": 16.461,
+        "max_s": 16.866,
+        "max_C": 63.0,
+        "peak_MiB": 7622.0
+      },
+      "after": {
+        "file": "Krea2Turbo18plusv4-W4A4-ConvRot-from-F32.safetensors",
+        "cold_s": 24.379,
+        "warm_samples": 4,
+        "median_s": 16.213,
+        "sampler_median_s": 15.6435,
+        "min_s": 16.154,
+        "max_s": 16.287,
+        "max_C": 65.0,
+        "peak_MiB": 7621.0
+      },
+      "time_reduction_pct": 2.6655460166896794,
+      "throughput_ratio": 1.027385431443903,
+      "pixel_identical": 5,
+      "paired_samples": 5
+    }
+  },
+  "gemm": [
+    {
+      "matrix": 4096,
+      "legacy": 27.808,
+      "gsp_pre": 28.335,
+      "gsp_post": 38.945,
+      "gain_vs_gsp_pct": 37.444856184930295,
+      "fp16_accum_pre": 49.032,
+      "fp16_accum_post": 41.757
+    },
+    {
+      "matrix": 8192,
+      "legacy": 29.0,
+      "gsp_pre": 28.286,
+      "gsp_post": 39.776,
+      "gain_vs_gsp_pct": 40.62080181008274,
+      "fp16_accum_pre": 40.623,
+      "fp16_accum_post": 40.678
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "shape": [
+      1,
+      48,
+      96,
+      128
+    ],
+    "magnitude": 0.03,
+    "rmsnorm_exact": true
+  },
+  {
+    "shape": [
+      1,
+      48,
+      96,
+      128
+    ],
+    "magnitude": 1.0,
+    "rmsnorm_exact": true
+  },
+  {
+    "shape": [
+      1,
+      48,
+      96,
+      128
+    ],
+    "magnitude": 32.0,
+    "rmsnorm_exact": true
+  },
+  {
+    "shape": [
+      12,
+      42,
+      2560
+    ],
+    "magnitude": 0.03,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  },
+  {
+    "shape": [
+      12,
+      42,
+      2560
+    ],
+    "magnitude": 1.0,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  },
+  {
+    "shape": [
+      12,
+      42,
+      2560
+    ],
+    "magnitude": 32.0,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  },
+  {
+    "shape": [
+      1,
+      4074,
+      6144
+    ],
+    "magnitude": 0.03,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  },
+  {
+    "shape": [
+      1,
+      4074,
+      6144
+    ],
+    "magnitude": 1.0,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true,
+    "micro_ms": {
+      "rmsnorm_stock": 1.6410880088806152,
+      "rmsnorm_cuda": 0.4344319999217987,
+      "affine_stock": 2.4786239862442017,
+      "affine_cuda": 0.3840160071849823,
+      "residual_stock": 0.7767040133476257,
+      "residual_cuda": 0.44728000462055206
+    }
+  },
+  {
+    "shape": [
+      1,
+      4074,
+      6144
+    ],
+    "magnitude": 32.0,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  },
+  {
+    "shape": [
+      1,
+      8106,
+      6144
+    ],
+    "magnitude": 0.03,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  },
+  {
+    "shape": [
+      1,
+      8106,
+      6144
+    ],
+    "magnitude": 1.0,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  },
+  {
+    "shape": [
+      1,
+      8106,
+      6144
+    ],
+    "magnitude": 32.0,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  },
+  {
+    "shape": [
+      1,
+      12194,
+      6144
+    ],
+    "magnitude": 0.03,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  },
+  {
+    "shape": [
+      1,
+      12194,
+      6144
+    ],
+    "magnitude": 1.0,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  },
+  {
+    "shape": [
+      1,
+      12194,
+      6144
+    ],
+    "magnitude": 32.0,
+    "rmsnorm_exact": true,
+    "rms_affine_exact": true,
+    "residual_exact": true
+  }
+]

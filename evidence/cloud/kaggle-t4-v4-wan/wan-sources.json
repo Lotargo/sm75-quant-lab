@@ -1,0 +1,58 @@
+[
+  {
+    "file": "Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf",
+    "sha256": "8fc5f726ccf1214e43c6a599bdef1e63daf7fab06e71fb74081416c4b9ce200b",
+    "size": 8748151296,
+    "repo": "QuantStack/Wan2.2-I2V-A14B-GGUF",
+    "revision": "6c6717459277b9cd1f72579d78a0fd62a79e57dc"
+  },
+  {
+    "file": "Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf",
+    "sha256": "54e2313ef7fbb169e72ab1d7cecdc90a04db01097c86f9f39097b8caacea50fb",
+    "size": 8748151296,
+    "repo": "QuantStack/Wan2.2-I2V-A14B-GGUF",
+    "revision": "6c6717459277b9cd1f72579d78a0fd62a79e57dc"
+  },
+  {
+    "file": "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+    "sha256": "d176c808d6fc461999b68e321efcb7501b20b8c3797523ed0df14f7d1deff11e",
+    "size": 1226977424,
+    "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+    "revision": "5df3a4a3ed0628002308022198249dbbbd045d09"
+  },
+  {
+    "file": "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+    "sha256": "024f21de095bc8fad9809ded3e9e49a2e170dcf27075da8145ba7d60d8aab7f9",
+    "size": 1226977424,
+    "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+    "revision": "5df3a4a3ed0628002308022198249dbbbd045d09"
+  },
+  {
+    "file": "wan_2.1_vae.safetensors",
+    "sha256": "2fc39d31359a4b0a64f55876d8ff7fa8d780956ae2cb13463b0223e15148976b",
+    "size": 253815318,
+    "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+    "revision": "5df3a4a3ed0628002308022198249dbbbd045d09"
+  },
+  {
+    "file": "umt5-xxl-encoder-Q5_K_M.gguf",
+    "sha256": "eaea358bb438c5d211721a4feecc162000e3636e9cb96f51e216f1f44ebd12ce",
+    "size": 4145878880,
+    "repo": "city96/umt5-xxl-encoder-gguf",
+    "revision": "b535255bee98c2b0a59ea7c0ae2dcd0c6657b3b7"
+  },
+  {
+    "file": "Wan2_2-TI2V-5B-Turbo_fp8_e5m2.safetensors",
+    "sha256": "fb220023cde3c44c9dd0a1c3df3e28a5b9c736634beb44df84e65f1e4b0f4696",
+    "size": 4999875352,
+    "repo": "patientxtr/wan22ti2v5bturbofp8e5m2",
+    "revision": "a76d42c92102b53e407f423f2408804e86afc248"
+  },
+  {
+    "file": "wan2.2_vae.safetensors",
+    "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156",
+    "size": 1409400960,
+    "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+    "revision": "5df3a4a3ed0628002308022198249dbbbd045d09"
+  }
+]

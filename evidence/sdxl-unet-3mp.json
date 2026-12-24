@@ -1,0 +1,28 @@
+{
+  "runs": [
+    {
+      "mode": "FP16",
+      "seed": 26011,
+      "unet_calls": 18,
+      "job_seconds": 196.771,
+      "sampler_seconds": 186.837,
+      "pixel_sha256": "a1635c99650e38046e8d8b5679064a5cfd22fdcf6f4cf3689755a0016b601ffc"
+    },
+    {
+      "mode": "INT8",
+      "seed": 26011,
+      "unet_calls": 18,
+      "job_seconds": 121.873,
+      "sampler_seconds": 117.996,
+      "pixel_sha256": "cbba874fb3d604f122557035dfa31863b895c2e4b4a1d966e53238aadcf3f6a3"
+    },
+    {
+      "mode": "W4A4",
+      "seed": 26011,
+      "unet_calls": 18,
+      "job_seconds": 113.004,
+      "sampler_seconds": 109.072,
+      "pixel_sha256": "3374c051c43a8d2beb1b550a6ae8c90b10825576b9ac4b87941c6f28cd900a24"
+    }
+  ]
+}

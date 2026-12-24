@@ -1,0 +1,159 @@
+{
+  "workflow_sha256": "57c19ecdc4557a96377c75fd0a2fd7b8fb3c58ab70245de217567934e601eb31",
+  "baseline": {
+    "server": "0.47.3",
+    "pytorch": "2.13.0+cu130",
+    "device": "cuda:0 NVIDIA GeForce RTX 2070 Super : cudaMallocAsync",
+    "fast_fp16_accumulation": false,
+    "runs": [
+      {
+        "seed": 22000,
+        "prompt_id": "227d1bb2-83e7-4609-8844-2b0d3e334030",
+        "sampler_seconds": 41.456,
+        "job_seconds": 46.221,
+        "cached_nodes": [],
+        "image": "baseline-22000_00001_.png",
+        "warmup": true
+      },
+      {
+        "seed": 22001,
+        "prompt_id": "e4cc52b9-74bf-400e-be81-53d93c69d0e9",
+        "sampler_seconds": 38.226,
+        "job_seconds": 38.837,
+        "cached_nodes": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "image": "baseline-22001_00001_.png",
+        "warmup": false
+      },
+      {
+        "seed": 22002,
+        "prompt_id": "195d7d54-60b3-4d5d-affe-3c07833b5881",
+        "sampler_seconds": 38.535,
+        "job_seconds": 39.159,
+        "cached_nodes": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "image": "baseline-22002_00001_.png",
+        "warmup": false
+      },
+      {
+        "seed": 22003,
+        "prompt_id": "894cf4ff-ceba-4ed7-961c-0d94f12f980a",
+        "sampler_seconds": 38.87,
+        "job_seconds": 39.481,
+        "cached_nodes": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "image": "baseline-22003_00001_.png",
+        "warmup": false
+      }
+    ]
+  },
+  "fp16": {
+    "server": "0.47.3",
+    "pytorch": "2.13.0+cu130",
+    "device": "cuda:0 NVIDIA GeForce RTX 2070 Super : cudaMallocAsync",
+    "fast_fp16_accumulation": true,
+    "runs": [
+      {
+        "seed": 22000,
+        "prompt_id": "ca8d00b8-816f-413d-976c-793486d1ffef",
+        "sampler_seconds": 34.182,
+        "job_seconds": 38.974,
+        "cached_nodes": [],
+        "image": "fp16-22000_00001_.png",
+        "warmup": true
+      },
+      {
+        "seed": 22001,
+        "prompt_id": "2415f71a-8614-4322-a0e5-3d7f93b33737",
+        "sampler_seconds": 30.251,
+        "job_seconds": 30.86,
+        "cached_nodes": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "image": "fp16-22001_00001_.png",
+        "warmup": false
+      },
+      {
+        "seed": 22002,
+        "prompt_id": "0edcd9b8-77e4-4975-90f4-eba96ecee246",
+        "sampler_seconds": 30.402,
+        "job_seconds": 31.011,
+        "cached_nodes": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "image": "fp16-22002_00001_.png",
+        "warmup": false
+      },
+      {
+        "seed": 22003,
+        "prompt_id": "2ff05288-145f-41e1-a6ae-bed775539b54",
+        "sampler_seconds": 30.545,
+        "job_seconds": 31.164,
+        "cached_nodes": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "image": "fp16-22003_00001_.png",
+        "warmup": false
+      }
+    ]
+  },
+  "summary": {
+    "sampler_seconds": {
+      "baseline": 38.535,
+      "fp16": 30.402,
+      "speed_ratio": 1.2675
+    },
+    "job_seconds": {
+      "baseline": 39.159,
+      "fp16": 31.011,
+      "speed_ratio": 1.2627
+    }
+  },
+  "image_comparison": [
+    {
+      "seed": 22001,
+      "mean_abs_rgb_difference": 4.6011
+    },
+    {
+      "seed": 22002,
+      "mean_abs_rgb_difference": 3.754
+    },
+    {
+      "seed": 22003,
+      "mean_abs_rgb_difference": 4.5907
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "runs": [
+    {
+      "mode": "W4A4",
+      "stage": "cold",
+      "scene": "portrait",
+      "seed": 26000,
+      "steps": 8,
+      "warmup": true,
+      "job_seconds": 23.356,
+      "sampler_seconds": 17.126,
+      "cached_nodes": []
+    },
+    {
+      "mode": "W4A4",
+      "stage": "warm",
+      "scene": "portrait",
+      "seed": 26001,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 16.868,
+      "sampler_seconds": 16.268,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "W4A4",
+      "stage": "changed",
+      "scene": "station",
+      "seed": 26003,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 19.754,
+      "sampler_seconds": 16.39,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "W4A4",
+      "stage": "warm",
+      "scene": "station",
+      "seed": 26004,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 17.245,
+      "sampler_seconds": 16.619,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "INT8",
+      "stage": "cold",
+      "scene": "portrait",
+      "seed": 26000,
+      "steps": 8,
+      "warmup": true,
+      "job_seconds": 34.415,
+      "sampler_seconds": 29.503,
+      "cached_nodes": []
+    },
+    {
+      "mode": "INT8",
+      "stage": "warm",
+      "scene": "portrait",
+      "seed": 26001,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 25.538,
+      "sampler_seconds": 24.892,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "INT8",
+      "stage": "changed",
+      "scene": "station",
+      "seed": 26003,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 27.743,
+      "sampler_seconds": 24.38,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "INT8",
+      "stage": "warm",
+      "scene": "station",
+      "seed": 26004,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 24.348,
+      "sampler_seconds": 23.717,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "F32",
+      "stage": "cold",
+      "scene": "portrait",
+      "seed": 26000,
+      "steps": 8,
+      "warmup": true,
+      "job_seconds": 140.724,
+      "sampler_seconds": 135.995,
+      "cached_nodes": []
+    }
+  ]
+}

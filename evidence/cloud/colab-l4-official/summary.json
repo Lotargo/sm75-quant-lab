@@ -1,0 +1,90 @@
+{
+  "errors": {},
+  "cases": {
+    "bf16-stock-1mp": {
+      "times": [
+        82.0523,
+        21.2121,
+        21.0947,
+        21.12
+      ],
+      "first_s": 82.0523,
+      "warm_median_s": 21.12,
+      "rgb_sha256": [
+        "1b43f23ea4dd08fdd2a9b085deb0584a748c04ccb74392e6521d469e87a3c490",
+        "767b0cc458e927cf9b3f2c61f3590c6b7322d6e6735d1181ba4f54e3a5956a19",
+        "6de7689341f1f7c078417470a857a4302c96e8cf04e60dc031bfd47afc1800de",
+        "5a1894d31dd59d9effac7a0fe92881d2cfc192007b00cb86fe925a3d304c29c4"
+      ]
+    },
+    "fp8-stock-1mp": {
+      "times": [
+        64.7907,
+        16.8385,
+        16.8043,
+        16.7033
+      ],
+      "first_s": 64.7907,
+      "warm_median_s": 16.8043,
+      "rgb_sha256": [
+        "036e2709ca5cd85fd7f7e363d034330b0b74af7f936b8390a139abde64187201",
+        "f3306de8bfdc7240dd070dc1fd0d1a08a92781bec4961574b9ac168f918565f4",
+        "f5ce0648369dc06a9b493498b4229d7b4b03d5d2577460bc85eff4270079cdbb",
+        "7a8d37cc585068b4f5ae235bde5687e4ace005e6b7c08a2f7b78af507700e804"
+      ]
+    },
+    "int8-stock-1mp": {
+      "times": [
+        30.9672,
+        13.3951,
+        13.465,
+        13.4311
+      ],
+      "first_s": 30.9672,
+      "warm_median_s": 13.4311,
+      "rgb_sha256": [
+        "7e9fab10b8210fae655a2e683252f56d992af7476001327876b6a658dc90f041",
+        "0a8749bcd909fc3e4dcb5ef00ac3e8ae093302832e07563e83467f3119b00dad",
+        "d11774841b0b9f57124f22b0fabeb58cb22dca3236aa69a3f2836729106f881b",
+        "3f9d4632291e6f1811a1cffd03712e870ff56fb401915aa4511c305606a67689"
+      ]
+    },
+    "w4a4-stock-1mp": {
+      "times": [
+        28.9715,
+        9.8046,
+        9.8001,
+        9.8126
+      ],
+      "first_s": 28.9715,
+      "warm_median_s": 9.8046,
+      "rgb_sha256": [
+        "f7da6d64ce207183d957b6df6ffafe0deac60a99ca77d742da47982280f3a983",
+        "559f404470d7020b3e65c0e858cd061aa59f298dc3fe1b5b03ddb24752d92b25",
+        "5ba660c9aa7d56eaac4aef4704de4e26d437f6c39c681b172fd17c2e115d690d",
+        "2082bf55b65312ced9b830d4ef4fb18b17e8709ee7170fc05ea1992de79df93b"
+      ]
+    },
+    "w4a4-stock-2mp": {
+      "times": [
+        23.3937
+      ],
+      "first_s": 23.3937,
+      "warm_median_s": null,
+      "rgb_sha256": [
+        "2155789cd47979d78a787bb2336ac021201b40f0a0055d63324cbe6b70e1462a"
+      ]
+    },
+    "w4a4-stock-3mp": {
+      "times": [
+        39.7315
+      ],
+      "first_s": 39.7315,
+      "warm_median_s": null,
+      "rgb_sha256": [
+        "ad368c0e733179fc813956ec89e7dcca2e6ec499715d7a3d4ef6d35b44a26df9"
+      ]
+    }
+  },
+  "kernel_pairs": {}
+}

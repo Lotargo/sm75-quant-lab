@@ -1,0 +1,417 @@
+{
+  "acceptance": {
+    "mode": "EXACT",
+    "reference_sha256": "db522fff443ac37fd105db0f0c74bd35ddcdd429e089283b680d24994f52ad4e",
+    "results": {
+      "warmup": {
+        "base": {
+          "seed": 27000,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 22.439,
+          "sampler_s": 17.627,
+          "pixel_sha256": "6673e0d89793d12c25579ae703a2a27f6c50b37d94d6c6415292981dd07858da",
+          "graph_sha256": "b5dfe03bb5678a262628c7016dddc0ba68f3dcd58f38c2aca43d90e28ee0e23e",
+          "dit_sha256": [
+            "0c2e21e362c528cbdc07fe01416d4d06e3992b96a3dd4d8934f4f1f5cf5603db",
+            "04cbb30557c55a42390350ff872ce51437512ce94a6a01dc9be9f65592afab1b",
+            "40c6c08f0b03122f5d8b6fe283d5db36e6c4cc92af115b629d3ebc83ce7570fc",
+            "abec08c6ac7bfb9f60d86d8eb15a2e307ac43096b44b8965983945d11195d383",
+            "5042d3112545cffab4fe7a2faf6cb9c7aae37b595daafe4758d6fc543f8e5379",
+            "ff02c33db42c0af2ec4cd6bde339d7941a094753675d1bcd5a9ff8b4dc3ca244",
+            "638139af3095aca343100be6a9df846b3b0d071d53568389e985fa6903bca829",
+            "891f97d3c210182e3937406bc62a6d4156e1c638b306ceb77a2ffe54b044a869"
+          ],
+          "attention_s": 9.4155
+        },
+        "optimized": {
+          "seed": 27000,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 26.155,
+          "sampler_s": 19.371,
+          "pixel_sha256": "6673e0d89793d12c25579ae703a2a27f6c50b37d94d6c6415292981dd07858da",
+          "graph_sha256": "b5dfe03bb5678a262628c7016dddc0ba68f3dcd58f38c2aca43d90e28ee0e23e",
+          "dit_sha256": [
+            "0c2e21e362c528cbdc07fe01416d4d06e3992b96a3dd4d8934f4f1f5cf5603db",
+            "04cbb30557c55a42390350ff872ce51437512ce94a6a01dc9be9f65592afab1b",
+            "40c6c08f0b03122f5d8b6fe283d5db36e6c4cc92af115b629d3ebc83ce7570fc",
+            "abec08c6ac7bfb9f60d86d8eb15a2e307ac43096b44b8965983945d11195d383",
+            "5042d3112545cffab4fe7a2faf6cb9c7aae37b595daafe4758d6fc543f8e5379",
+            "ff02c33db42c0af2ec4cd6bde339d7941a094753675d1bcd5a9ff8b4dc3ca244",
+            "638139af3095aca343100be6a9df846b3b0d071d53568389e985fa6903bca829",
+            "891f97d3c210182e3937406bc62a6d4156e1c638b306ceb77a2ffe54b044a869"
+          ],
+          "attention_s": 9.9064
+        },
+        "time_cut_pct": -16.56,
+        "calls": 224
+      },
+      "plain": {
+        "base": {
+          "seed": 27001,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 16.447,
+          "sampler_s": 15.81,
+          "pixel_sha256": "71d5dc9cbc4a3205127cf02a9da51957541c8437e93e6cef8f220ea50e5ebfd0",
+          "graph_sha256": "3fba750eea15572eeeb4a19055701d94f7b03ac839e9d443e39f6bc88667b961",
+          "dit_sha256": [
+            "737e817d80e915d73cfb0cda98d859b1e392dd61041bcc141f2650b0bf4600ee",
+            "466618310a8eb2420e45ab85b730676d08f130ba26c61fdbe326ed4c5d77318a",
+            "ade398656bff704f242d90ebdc5fd3c1e100f6d0e8765f72dc38213bbe4ed613",
+            "838b5698725def6142ed09b20dd597c2446914ae8e47db87f4772f3073cf37db",
+            "40f1391e5bd4d774de010941b4dfa369f01af678932f1953e354902edbf7289b",
+            "c7ae8aabcf77821de994a89ce704e240262638f17c6e0197a82ebdad9ee11b07",
+            "0b40cb70bfe32315c7a2a3dc244329b591ec2680e8991a0d91b1d5ad13318735",
+            "98be352ee577a9cedc03b68ef860afcd4bcb5ad965c0df09ca34e52df820e36f"
+          ],
+          "attention_s": 9.2827
+        },
+        "optimized": {
+          "seed": 27001,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 15.701,
+          "sampler_s": 15.103,
+          "pixel_sha256": "71d5dc9cbc4a3205127cf02a9da51957541c8437e93e6cef8f220ea50e5ebfd0",
+          "graph_sha256": "3fba750eea15572eeeb4a19055701d94f7b03ac839e9d443e39f6bc88667b961",
+          "dit_sha256": [
+            "737e817d80e915d73cfb0cda98d859b1e392dd61041bcc141f2650b0bf4600ee",
+            "466618310a8eb2420e45ab85b730676d08f130ba26c61fdbe326ed4c5d77318a",
+            "ade398656bff704f242d90ebdc5fd3c1e100f6d0e8765f72dc38213bbe4ed613",
+            "838b5698725def6142ed09b20dd597c2446914ae8e47db87f4772f3073cf37db",
+            "40f1391e5bd4d774de010941b4dfa369f01af678932f1953e354902edbf7289b",
+            "c7ae8aabcf77821de994a89ce704e240262638f17c6e0197a82ebdad9ee11b07",
+            "0b40cb70bfe32315c7a2a3dc244329b591ec2680e8991a0d91b1d5ad13318735",
+            "98be352ee577a9cedc03b68ef860afcd4bcb5ad965c0df09ca34e52df820e36f"
+          ],
+          "attention_s": 8.3436
+        },
+        "time_cut_pct": 4.54,
+        "calls": 224
+      },
+      "stack": {
+        "base": {
+          "seed": 27001,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 23.801,
+          "sampler_s": 22.993,
+          "pixel_sha256": "86e222229ca9a93b952a651eae207ce90c6fa5fce495183ae3c72629a9ad43b2",
+          "graph_sha256": "d8cd259c0a04a7b1f495289938a2e26c0878f592dc9ee6f16bf81406ca979fc8",
+          "dit_sha256": [
+            "51c9e9566c2da03382261cd08a28a25e23381ed792af58071a3324c8f415e2b9",
+            "6985ceed52577e37743a4cbec510732192f0755e01270b5b50d37f7fc6cd1ce0",
+            "c137786033689ff5932586a3f1b5191e60e1eccdc82d8583ffd7d602f8095c33",
+            "9d66e4c04899015f456eeaa2a4a66e718d1b35e5efc88572d417e3edadf8249e",
+            "04d00ff658d3b97e5fc88a183770c4c824f1b1bdb18f254c0313f49aab82944c",
+            "d847aeaaad2374bda6ad6e72503ffc14590cd9824bad0ea4acb367a787b49bdd",
+            "6a2ee1e36c885d4414e670e8025a9444c0ed3897d9ed4dfc358be1d023cac689",
+            "bfd683906ab8a76d0f9289cd367a663540eb09ab2e1059a8f21be75a0a8edfb9"
+          ],
+          "attention_s": 12.6348
+        },
+        "optimized": {
+          "seed": 27001,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 22.152,
+          "sampler_s": 21.333,
+          "pixel_sha256": "86e222229ca9a93b952a651eae207ce90c6fa5fce495183ae3c72629a9ad43b2",
+          "graph_sha256": "d8cd259c0a04a7b1f495289938a2e26c0878f592dc9ee6f16bf81406ca979fc8",
+          "dit_sha256": [
+            "51c9e9566c2da03382261cd08a28a25e23381ed792af58071a3324c8f415e2b9",
+            "6985ceed52577e37743a4cbec510732192f0755e01270b5b50d37f7fc6cd1ce0",
+            "c137786033689ff5932586a3f1b5191e60e1eccdc82d8583ffd7d602f8095c33",
+            "9d66e4c04899015f456eeaa2a4a66e718d1b35e5efc88572d417e3edadf8249e",
+            "04d00ff658d3b97e5fc88a183770c4c824f1b1bdb18f254c0313f49aab82944c",
+            "d847aeaaad2374bda6ad6e72503ffc14590cd9824bad0ea4acb367a787b49bdd",
+            "6a2ee1e36c885d4414e670e8025a9444c0ed3897d9ed4dfc358be1d023cac689",
+            "bfd683906ab8a76d0f9289cd367a663540eb09ab2e1059a8f21be75a0a8edfb9"
+          ],
+          "attention_s": 11.3727
+        },
+        "time_cut_pct": 6.93,
+        "calls": 224
+      },
+      "stack2": {
+        "base": {
+          "seed": 27003,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 23.448,
+          "sampler_s": 22.831,
+          "pixel_sha256": "76fa591532f0855ccfe320cdafc08a02d8dc8eb64c037b6ecf8fee6a00f4a279",
+          "graph_sha256": "c3c3ce7adcd254a9c70fa012a0c295e56394ea18cd68cf764232929cb5cae26f",
+          "dit_sha256": [
+            "c902b9c26e8ddbb7e01f1caf317a579e1fb5ed1a7ac13e1b587170af6b29d3c8",
+            "874c8cc4294f59c8e9e77d6bbf29c5423ef12470e338903a4090517a03182667",
+            "b13fda926f74d82630c6205a1113298c90baed388071e659889d84cfffd5859b",
+            "1702d0a4a09b6fd2d75086fc0366ba4ae78e44bce675b5c5b8e0080242f3b894",
+            "6ad9c867064c8efeb9728204bb61dfe88987da1eb1a9ccd91afce6456908c520",
+            "aeef0c47fcfcc89ed0e3ca14190913650171e41c656084fe277b0e4c970c844a",
+            "a2b6a4cac17445cc612cb30ed5a3737f1d1272cf8130cec4ac4d67f6de400fad",
+            "835fef5dc9d08bcef77a629be595e4b83665f942a8bf4c72dd071ce460228914"
+          ],
+          "attention_s": 13.4961
+        },
+        "optimized": {
+          "seed": 27003,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 20.601,
+          "sampler_s": 20.002,
+          "pixel_sha256": "76fa591532f0855ccfe320cdafc08a02d8dc8eb64c037b6ecf8fee6a00f4a279",
+          "graph_sha256": "c3c3ce7adcd254a9c70fa012a0c295e56394ea18cd68cf764232929cb5cae26f",
+          "dit_sha256": [
+            "c902b9c26e8ddbb7e01f1caf317a579e1fb5ed1a7ac13e1b587170af6b29d3c8",
+            "874c8cc4294f59c8e9e77d6bbf29c5423ef12470e338903a4090517a03182667",
+            "b13fda926f74d82630c6205a1113298c90baed388071e659889d84cfffd5859b",
+            "1702d0a4a09b6fd2d75086fc0366ba4ae78e44bce675b5c5b8e0080242f3b894",
+            "6ad9c867064c8efeb9728204bb61dfe88987da1eb1a9ccd91afce6456908c520",
+            "aeef0c47fcfcc89ed0e3ca14190913650171e41c656084fe277b0e4c970c844a",
+            "a2b6a4cac17445cc612cb30ed5a3737f1d1272cf8130cec4ac4d67f6de400fad",
+            "835fef5dc9d08bcef77a629be595e4b83665f942a8bf4c72dd071ce460228914"
+          ],
+          "attention_s": 11.7066
+        },
+        "time_cut_pct": 12.14,
+        "calls": 224
+      },
+      "edit": {
+        "base": {
+          "seed": 27004,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 70.512,
+          "sampler_s": 62.606,
+          "pixel_sha256": "c3c3a7ef0ebbbab9d4fb237666f422b1fb70d3f60f8437d321286dd5ace44dc9",
+          "graph_sha256": "d9813c64a4f21eb77ba50ba516dc39c8f79e27e8327764250551f9b2ed12b45f",
+          "dit_sha256": [
+            "2b7e72308abe2ecc9a4c5cc3d58e29937fd8fe52efb33ed70c6373bc86aaed8f",
+            "ee53383c09c7cad9f7bdd875d875b2c1b35ec15023ee7c25143242b0d6035f12",
+            "7c6e2e30a788af89ff695bcf0bd8f3949f0a010b61031f0be026326cfb3333f2",
+            "f982e42c1fd454fc8db167355a0f3b85ceabd97dfcacd8e8a3f12de4156e0216",
+            "7d6f7774106aa99eacdc37e4fd082b7d7249e03bfe910d365bf04c5eaac593e0",
+            "f2416e4af2937db4b3a0ae5f969dc735d845a0e442e65e51bb093d5129b343ff",
+            "945f59bd1affd733281e91a8dcf7a7aa9979b93831d3a4f71568db332ac66d44",
+            "8ba62ec42f9cee6e56c6a1c171808745d48529fd5d4cdefad93aa483e3ec8f99"
+          ],
+          "attention_s": 43.1801
+        },
+        "optimized": {
+          "seed": 27004,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 60.652,
+          "sampler_s": 54.491,
+          "pixel_sha256": "c3c3a7ef0ebbbab9d4fb237666f422b1fb70d3f60f8437d321286dd5ace44dc9",
+          "graph_sha256": "d9813c64a4f21eb77ba50ba516dc39c8f79e27e8327764250551f9b2ed12b45f",
+          "dit_sha256": [
+            "2b7e72308abe2ecc9a4c5cc3d58e29937fd8fe52efb33ed70c6373bc86aaed8f",
+            "ee53383c09c7cad9f7bdd875d875b2c1b35ec15023ee7c25143242b0d6035f12",
+            "7c6e2e30a788af89ff695bcf0bd8f3949f0a010b61031f0be026326cfb3333f2",
+            "f982e42c1fd454fc8db167355a0f3b85ceabd97dfcacd8e8a3f12de4156e0216",
+            "7d6f7774106aa99eacdc37e4fd082b7d7249e03bfe910d365bf04c5eaac593e0",
+            "f2416e4af2937db4b3a0ae5f969dc735d845a0e442e65e51bb093d5129b343ff",
+            "945f59bd1affd733281e91a8dcf7a7aa9979b93831d3a4f71568db332ac66d44",
+            "8ba62ec42f9cee6e56c6a1c171808745d48529fd5d4cdefad93aa483e3ec8f99"
+          ],
+          "attention_s": 36.422
+        },
+        "time_cut_pct": 13.98,
+        "calls": 224
+      },
+      "int8": {
+        "base": {
+          "seed": 27001,
+          "model": "moodyKrea2Mix_v40-INT8-ConvRot.safetensors",
+          "job_s": 33.73,
+          "sampler_s": 29.043,
+          "pixel_sha256": "3b008f1838053572ba3e9bb149e77799ebac64275a9ad22c38460f4386cb5062",
+          "graph_sha256": "7ef39905a4ff772ca364304a3dacbdd61ff672853a15313c526d4092bc54fffc",
+          "dit_sha256": [
+            "af057993e583f79ef725b437c7226802cf5316ef1719e7e5de4626ce952fa351",
+            "b110198c7c9280626bba8f915c5cd4792ef13ea43ea440745df08c0d383b728b",
+            "177201aa4a260aa2361aadc616c80e687817a636f473b51e3f08d06c35ad810a",
+            "eb87f550105e76d9c2d24cccb6eadaaec06862a6188bd5c205222740ebf69c15",
+            "a09c2a0f31b6f18358f6b53a0c2e2d7c82674fce6cf8443f0599a5bfdc5671ad",
+            "537bf45d967b7cc959f38a3e55f0d6b2bb50f8d5fc1984bbbf0b5aa1fef99bb3",
+            "1f5251fa0d2829d5e26bc9b68bbf67b516ea65ab4c3bdec432ae6712082c9726",
+            "306f2bd278d31249c2761a17dca13302e9e02ea961f26d773a0d42a4ee7f6c27"
+          ],
+          "attention_s": 13.8338
+        },
+        "optimized": {
+          "seed": 27001,
+          "model": "moodyKrea2Mix_v40-INT8-ConvRot.safetensors",
+          "job_s": 31.414,
+          "sampler_s": 27.057,
+          "pixel_sha256": "3b008f1838053572ba3e9bb149e77799ebac64275a9ad22c38460f4386cb5062",
+          "graph_sha256": "7ef39905a4ff772ca364304a3dacbdd61ff672853a15313c526d4092bc54fffc",
+          "dit_sha256": [
+            "af057993e583f79ef725b437c7226802cf5316ef1719e7e5de4626ce952fa351",
+            "b110198c7c9280626bba8f915c5cd4792ef13ea43ea440745df08c0d383b728b",
+            "177201aa4a260aa2361aadc616c80e687817a636f473b51e3f08d06c35ad810a",
+            "eb87f550105e76d9c2d24cccb6eadaaec06862a6188bd5c205222740ebf69c15",
+            "a09c2a0f31b6f18358f6b53a0c2e2d7c82674fce6cf8443f0599a5bfdc5671ad",
+            "537bf45d967b7cc959f38a3e55f0d6b2bb50f8d5fc1984bbbf0b5aa1fef99bb3",
+            "1f5251fa0d2829d5e26bc9b68bbf67b516ea65ab4c3bdec432ae6712082c9726",
+            "306f2bd278d31249c2761a17dca13302e9e02ea961f26d773a0d42a4ee7f6c27"
+          ],
+          "attention_s": 12.1534
+        },
+        "time_cut_pct": 6.87,
+        "calls": 224
+      },
+      "int8stack": {
+        "base": {
+          "seed": 27001,
+          "model": "moodyKrea2Mix_v40-INT8-ConvRot.safetensors",
+          "job_s": 36.495,
+          "sampler_s": 35.644,
+          "pixel_sha256": "4043da1fee1a017e79a3eb210fecd1f05b7a2a1c6f9c3f9c3dde199f5e6c95cd",
+          "graph_sha256": "585214d779da7cb2f84ce8f4c456b602e1d127164ee44bc37181d4530ec9c665",
+          "dit_sha256": [
+            "2912bbee074923131c44c3e7db3442d8a4328354774a33782b04029694fa62e8",
+            "48915ceee8804cc7475737bd5207c6974aac316228b0f428d78a015402051427",
+            "f2a480ab57c46af61b6299aec1a93662b9521af8604b657f8a4fcf73398bed05",
+            "8d3c32de01de2b9a345b01ff2afe051727caf78b692dafa578d9c6018944d9f6",
+            "5ff5a9f58fc62f618a2acfdd38e7e557a289eeef57ba0dd3e387d8243a2bba82",
+            "62207b63c6f8994ac0b8d3ddb6ea676661d5f14ec0491c1bbd9a931630721776",
+            "c763bd35b1f17c4bb4a5a0eca10f1455cebc8d13ab0423b7fa54b1be30534cea",
+            "958472e30eeae394167363cc3c2d241ca7dc2b4c369dfd23c8cdf5a251b28741"
+          ],
+          "attention_s": 16.6262
+        },
+        "optimized": {
+          "seed": 27001,
+          "model": "moodyKrea2Mix_v40-INT8-ConvRot.safetensors",
+          "job_s": 32.557,
+          "sampler_s": 31.71,
+          "pixel_sha256": "4043da1fee1a017e79a3eb210fecd1f05b7a2a1c6f9c3f9c3dde199f5e6c95cd",
+          "graph_sha256": "585214d779da7cb2f84ce8f4c456b602e1d127164ee44bc37181d4530ec9c665",
+          "dit_sha256": [
+            "2912bbee074923131c44c3e7db3442d8a4328354774a33782b04029694fa62e8",
+            "48915ceee8804cc7475737bd5207c6974aac316228b0f428d78a015402051427",
+            "f2a480ab57c46af61b6299aec1a93662b9521af8604b657f8a4fcf73398bed05",
+            "8d3c32de01de2b9a345b01ff2afe051727caf78b692dafa578d9c6018944d9f6",
+            "5ff5a9f58fc62f618a2acfdd38e7e557a289eeef57ba0dd3e387d8243a2bba82",
+            "62207b63c6f8994ac0b8d3ddb6ea676661d5f14ec0491c1bbd9a931630721776",
+            "c763bd35b1f17c4bb4a5a0eca10f1455cebc8d13ab0423b7fa54b1be30534cea",
+            "958472e30eeae394167363cc3c2d241ca7dc2b4c369dfd23c8cdf5a251b28741"
+          ],
+          "attention_s": 14.306
+        },
+        "time_cut_pct": 10.79,
+        "calls": 224
+      },
+      "backedit": {
+        "base": {
+          "seed": 27007,
+          "model": "moodyAmateurMixFreeKrea2_1BackTo2K-INT8-ConvRot.safetensors",
+          "job_s": 92.415,
+          "sampler_s": 83.354,
+          "pixel_sha256": "29e396267582ebeb6508bd9744bb77f1c0760ea05df1594305dfedfa4499a9ae",
+          "graph_sha256": "20dabeb6131d441ae3f768ab6ddc1c149de0c0dfcd082e74d7d189272ddc79e1",
+          "dit_sha256": [
+            "fcfdfc9b80ce01d71e9b3d1227670df57c6149115c37dd15fb35e2692296dde2",
+            "b65536a9164ae5ebf09cf83df0a85d5d11bb95d20df921ed512dd4fcbba5ac07",
+            "4d0246dcc71a24b1f8a8cdb5f5f52035b9c0344f34b664c35da1bf19fc600f0c",
+            "44ebc1369eea946944f557f49b3226a64defc5d9ebd9224883c06e407f97ba3d",
+            "1d284704f844801d0fc54290bfce8ece4cfd7e2419dd9be0899da1eb7276ee72",
+            "281c676b8aeb58e90c4a441009cdac25352c1eb4d1b7973a6c4145c804f92029",
+            "1f8da2c0b336a7d38b14f21721b515c82ca2bb3ecc7311d9a4d8e40347fb5f9b",
+            "77122b3b3a4f4cc33526503d32587cceaa799b768198494bcbf173affff5a241"
+          ],
+          "attention_s": 50.2147
+        },
+        "optimized": {
+          "seed": 27007,
+          "model": "moodyAmateurMixFreeKrea2_1BackTo2K-INT8-ConvRot.safetensors",
+          "job_s": 83.365,
+          "sampler_s": 74.255,
+          "pixel_sha256": "29e396267582ebeb6508bd9744bb77f1c0760ea05df1594305dfedfa4499a9ae",
+          "graph_sha256": "20dabeb6131d441ae3f768ab6ddc1c149de0c0dfcd082e74d7d189272ddc79e1",
+          "dit_sha256": [
+            "fcfdfc9b80ce01d71e9b3d1227670df57c6149115c37dd15fb35e2692296dde2",
+            "b65536a9164ae5ebf09cf83df0a85d5d11bb95d20df921ed512dd4fcbba5ac07",
+            "4d0246dcc71a24b1f8a8cdb5f5f52035b9c0344f34b664c35da1bf19fc600f0c",
+            "44ebc1369eea946944f557f49b3226a64defc5d9ebd9224883c06e407f97ba3d",
+            "1d284704f844801d0fc54290bfce8ece4cfd7e2419dd9be0899da1eb7276ee72",
+            "281c676b8aeb58e90c4a441009cdac25352c1eb4d1b7973a6c4145c804f92029",
+            "1f8da2c0b336a7d38b14f21721b515c82ca2bb3ecc7311d9a4d8e40347fb5f9b",
+            "77122b3b3a4f4cc33526503d32587cceaa799b768198494bcbf173affff5a241"
+          ],
+          "attention_s": 42.5433
+        },
+        "time_cut_pct": 9.79,
+        "calls": 224
+      }
+    }
+  },
+  "installed_check": {
+    "mode": "LIVE",
+    "reference_sha256": "db522fff443ac37fd105db0f0c74bd35ddcdd429e089283b680d24994f52ad4e",
+    "results": {
+      "stack": {
+        "base": {
+          "seed": 27001,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 23.801,
+          "sampler_s": 22.993,
+          "pixel_sha256": "86e222229ca9a93b952a651eae207ce90c6fa5fce495183ae3c72629a9ad43b2",
+          "graph_sha256": "d8cd259c0a04a7b1f495289938a2e26c0878f592dc9ee6f16bf81406ca979fc8",
+          "dit_sha256": [
+            "51c9e9566c2da03382261cd08a28a25e23381ed792af58071a3324c8f415e2b9",
+            "6985ceed52577e37743a4cbec510732192f0755e01270b5b50d37f7fc6cd1ce0",
+            "c137786033689ff5932586a3f1b5191e60e1eccdc82d8583ffd7d602f8095c33",
+            "9d66e4c04899015f456eeaa2a4a66e718d1b35e5efc88572d417e3edadf8249e",
+            "04d00ff658d3b97e5fc88a183770c4c824f1b1bdb18f254c0313f49aab82944c",
+            "d847aeaaad2374bda6ad6e72503ffc14590cd9824bad0ea4acb367a787b49bdd",
+            "6a2ee1e36c885d4414e670e8025a9444c0ed3897d9ed4dfc358be1d023cac689",
+            "bfd683906ab8a76d0f9289cd367a663540eb09ab2e1059a8f21be75a0a8edfb9"
+          ],
+          "attention_s": 12.6348
+        },
+        "optimized": {
+          "seed": 27001,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 30.003,
+          "sampler_s": 23.624,
+          "pixel_sha256": "86e222229ca9a93b952a651eae207ce90c6fa5fce495183ae3c72629a9ad43b2",
+          "graph_sha256": "d8cd259c0a04a7b1f495289938a2e26c0878f592dc9ee6f16bf81406ca979fc8"
+        },
+        "calls": 224
+      },
+      "edit": {
+        "base": {
+          "seed": 27004,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 70.512,
+          "sampler_s": 62.606,
+          "pixel_sha256": "c3c3a7ef0ebbbab9d4fb237666f422b1fb70d3f60f8437d321286dd5ace44dc9",
+          "graph_sha256": "d9813c64a4f21eb77ba50ba516dc39c8f79e27e8327764250551f9b2ed12b45f",
+          "dit_sha256": [
+            "2b7e72308abe2ecc9a4c5cc3d58e29937fd8fe52efb33ed70c6373bc86aaed8f",
+            "ee53383c09c7cad9f7bdd875d875b2c1b35ec15023ee7c25143242b0d6035f12",
+            "7c6e2e30a788af89ff695bcf0bd8f3949f0a010b61031f0be026326cfb3333f2",
+            "f982e42c1fd454fc8db167355a0f3b85ceabd97dfcacd8e8a3f12de4156e0216",
+            "7d6f7774106aa99eacdc37e4fd082b7d7249e03bfe910d365bf04c5eaac593e0",
+            "f2416e4af2937db4b3a0ae5f969dc735d845a0e442e65e51bb093d5129b343ff",
+            "945f59bd1affd733281e91a8dcf7a7aa9979b93831d3a4f71568db332ac66d44",
+            "8ba62ec42f9cee6e56c6a1c171808745d48529fd5d4cdefad93aa483e3ec8f99"
+          ],
+          "attention_s": 43.1801
+        },
+        "optimized": {
+          "seed": 27004,
+          "model": "moodyKrea2Mix_v40-W4A4-ConvRot-from-BF16.safetensors",
+          "job_s": 59.862,
+          "sampler_s": 54.004,
+          "pixel_sha256": "c3c3a7ef0ebbbab9d4fb237666f422b1fb70d3f60f8437d321286dd5ace44dc9",
+          "graph_sha256": "d9813c64a4f21eb77ba50ba516dc39c8f79e27e8327764250551f9b2ed12b45f"
+        },
+        "calls": 224
+      }
+    }
+  },
+  "files_sha256": {
+    "__init__.py": "93a030990b6e9f157ec570bea3bfa6fe5f2e47e6ea932690cce450d137349909",
+    "edge_ops.py": "317edba176cbbe636849da1b8481349135c0fd9a0941e811149604a538ec34d9",
+    "grouped.py": "bb1caa5f345a3222b3c7faf3b591709a75a8b4952270dd0d42c01dac1ac93d24",
+    "grouped.dll": "f950a5a0f4bc158bc1e95ecffbe5967a6274c7c99854036447b717b8faeafea0",
+    "edge.dll": "e6fc0d8f833d89baea75afb16af720737f394b85db74b5ce9852e8e4ac07bfac"
+  }
+}

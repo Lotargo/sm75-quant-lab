@@ -1,0 +1,148 @@
+{
+  "gpu": "RTX 2070 Super mobile, 8 GiB",
+  "previous_run": "krea2-exact-attention-sm75-20261221",
+  "weights": "Krea2Turbo18plusv4-W4A4-ConvRot-from-F32.safetensors",
+  "cases": {
+    "1mp": {
+      "seeds": [
+        26000,
+        26011,
+        26012,
+        26013
+      ],
+      "stock": {
+        "times_s": [
+          24.663,
+          15.179,
+          15.32,
+          15.249
+        ],
+        "sampler_s": [
+          17.799,
+          14.576,
+          14.723,
+          14.638
+        ],
+        "rgb_hashes": [
+          "51fb407fbdcbba5473d8352ae76bcf282f9fae2be5bb7751e2e4b6d41dc4dfcf",
+          "0718e33d6a001ee0b381fcd1a09cf08d07963b6432257a3676701545c976f777",
+          "2856cdf19ee6dbb2151d8215a0bdd9d2872439f12650f9c1e0e9d753f65e2ad6",
+          "38c4b1c038998c541211be9b2d427bb4e292042013b49d625f7500a548efadd6"
+        ],
+        "width": 896,
+        "height": 1152,
+        "time_s": 15.249
+      },
+      "sm75": {
+        "times_s": [
+          18.802,
+          13.844,
+          14.009,
+          13.975
+        ],
+        "sampler_s": [
+          14.289,
+          13.26,
+          13.395,
+          13.359
+        ],
+        "rgb_hashes": [
+          "51fb407fbdcbba5473d8352ae76bcf282f9fae2be5bb7751e2e4b6d41dc4dfcf",
+          "0718e33d6a001ee0b381fcd1a09cf08d07963b6432257a3676701545c976f777",
+          "2856cdf19ee6dbb2151d8215a0bdd9d2872439f12650f9c1e0e9d753f65e2ad6",
+          "38c4b1c038998c541211be9b2d427bb4e292042013b49d625f7500a548efadd6"
+        ],
+        "width": 896,
+        "height": 1152,
+        "time_s": 13.975
+      },
+      "rgb_exact": true
+    },
+    "2mp": {
+      "seeds": [
+        26001
+      ],
+      "stock": {
+        "times_s": [
+          39.107
+        ],
+        "sampler_s": [
+          37.937
+        ],
+        "rgb_hashes": [
+          "fbf4c0b8ee93d06fcd6fc2cd1a47bc0d95dcd5848f40a06756ccad444c311d04"
+        ],
+        "width": 1248,
+        "height": 1600,
+        "time_s": 39.107
+      },
+      "sm75": {
+        "times_s": [
+          35.1
+        ],
+        "sampler_s": [
+          33.906
+        ],
+        "rgb_hashes": [
+          "fbf4c0b8ee93d06fcd6fc2cd1a47bc0d95dcd5848f40a06756ccad444c311d04"
+        ],
+        "width": 1248,
+        "height": 1600,
+        "time_s": 35.1
+      },
+      "rgb_exact": true
+    },
+    "3mp": {
+      "seeds": [
+        26002
+      ],
+      "stock": {
+        "times_s": [
+          72.84
+        ],
+        "sampler_s": [
+          71.021
+        ],
+        "rgb_hashes": [
+          "2ab176049489db8890b3d6643ae3f7d896069f47f39d11fedbf88194749b8be7"
+        ],
+        "width": 1536,
+        "height": 1952,
+        "time_s": 72.84
+      },
+      "sm75": {
+        "times_s": [
+          64.165
+        ],
+        "sampler_s": [
+          62.385
+        ],
+        "rgb_hashes": [
+          "2ab176049489db8890b3d6643ae3f7d896069f47f39d11fedbf88194749b8be7"
+        ],
+        "width": 1536,
+        "height": 1952,
+        "time_s": 64.165
+      },
+      "rgb_exact": true
+    }
+  },
+  "gpu_telemetry": {
+    "stock": {
+      "sample_count": 386,
+      "active_sample_count": 323,
+      "peak_vram_mib": 7667.0,
+      "peak_temperature_c": 67.0,
+      "active_median_sm_mhz": 1470.0,
+      "active_median_temperature_c": 64.0
+    },
+    "sm75": {
+      "sample_count": 342,
+      "active_sample_count": 286,
+      "peak_vram_mib": 7685.0,
+      "peak_temperature_c": 69.0,
+      "active_median_sm_mhz": 1485.0,
+      "active_median_temperature_c": 66.0
+    }
+  }
+}

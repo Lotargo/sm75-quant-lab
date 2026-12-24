@@ -1,0 +1,9 @@
+{
+  "fp32_values": 12155092992,
+  "lost_in_fp16": 0,
+  "fp8_values": 664980044,
+  "different_from_fp16_file": 0,
+  "layers_with_changes": [],
+  "matrices": 256,
+  "size": 7542884784
+}

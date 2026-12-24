@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "symbol": "_Z18rmsnorm_compatibleILb1ELb1EEvPK6__halfPKfPS0_ifS2_S2_i",
+      "instructions": 712,
+      "prior_instructions": 712,
+      "equal": true
+    },
+    {
+      "symbol": "_Z18rmsnorm_compatibleILb1ELb0EEvPK6__halfPKfPS0_ifS2_S2_i",
+      "instructions": 688,
+      "prior_instructions": 688,
+      "equal": true
+    },
+    {
+      "symbol": "_Z19gated_residual_fp16PK7__half2S1_S1_PS_xii",
+      "instructions": 256,
+      "prior_instructions": 256,
+      "equal": true
+    }
+  ],
+  "blocks_dll_sha256": "4c2019d30fae83d44c56ccb13b0f5a1b75999b63d562c84f419c34ed2286eb86",
+  "previous_verified_dll_sha256": "23173e307d0ab4b834b2c197a1b93c6d8af75cc8d9bde0fa67c55f55f358db30"
+}

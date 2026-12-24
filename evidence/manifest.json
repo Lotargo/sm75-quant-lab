@@ -1,0 +1,1746 @@
+[
+  {
+    "original": "results/2026-12-10-moody-krea-comfy-fp16.json",
+    "original_sha256": "cbbb87061b53f0fec2849b8ecab6aef8bff8e881c3e33515ec8ead299f3bfa32",
+    "export": "fp16-accumulation.json",
+    "filtered": false
+  },
+  {
+    "original": "results/2026-12-10-nvidia-driver-settings.json",
+    "original_sha256": "25884768b3ec63e98030209a64247b89717afed98a6f5e691ee3e1daf050879a",
+    "export": "driver-settings.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-int8-20261220-153536/verify-q4.json",
+    "original_sha256": "f562be0bfe16d0566779933f1aca84b6ed73c83842d3571a09454abf036be570",
+    "export": "q4-verification.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-int8-20261220-153536/conversions.json",
+    "original_sha256": "0f16462573f3448005b3b39df39d5bc49fcfb732d0ad467c442aba8c551d1433",
+    "export": "q8cr-conversion.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/model-q8cr-20261220-163418/results.json",
+    "original_sha256": "d5d2f2ab391dbe8682fbaa7d5d322fd451b9aac83844bd7463634c70091b5b04",
+    "export": "model-conversion.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/native-convrot-20261220-170238/repacked.json",
+    "original_sha256": "1f7f1b1f7e654a71596251b6e2f4a0cafc8fb5c4f89305ac02bfa3800e533893",
+    "export": "native-repack.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/qwen3vl-int8-20261220-171149/result.json",
+    "original_sha256": "5f2d7670802b94ffb4284b83c85ae89140570e1dcb1d8c9f5edf0ad992635f78",
+    "export": "encoder.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/qwen-vae-20261220-171911/measurements.json",
+    "original_sha256": "99a371709e98fb367a206d3de9b757ba9b601a68c7491735eb664cb2c9fbc4cf",
+    "export": "qwen-vae.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/tensorrt-wan-krea-20261220-172822/krea_mlp_results.json",
+    "original_sha256": "056b0ca7d8840767079b530ea78a5f173464b1185baa46fe92a848fb102b6cb2",
+    "export": "tensorrt-mlp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-v40-bf16-20261220/weight_errors.json",
+    "original_sha256": "b95a7bf75eae3251478f113977d78040d2d9272928dc42a3b12475617645846d",
+    "export": "bf16-weight-errors.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-v40-bf16-20261220/block0_errors.json",
+    "original_sha256": "fc2ea8643f880d7e92053be21a72e6ea8252ee77193a33d735e7efaf531fee18",
+    "export": "bf16-mlp-errors.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-turbo-f32-20261220/precision.json",
+    "original_sha256": "4db47ae864c81a3e05594689abb42f674ffe23045bf2b61eb7b1119bbe72592a",
+    "export": "f32-precision.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-w4a4-20261220/probe.json",
+    "original_sha256": "827b3a9542a4ea705271abbd1dffeda7d7b92cd2b15952d908981974f947ea26",
+    "export": "w4a4-mlp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-pre-unlock-20261220/summary.json",
+    "original_sha256": "beae39ab343e936c6a58744af2e9c4e5dbf81d9d001b6fb16761de0b25ed7212",
+    "export": "pre-unlock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-post-unlock-20261220/summary.json",
+    "original_sha256": "09e74baa79a24b1c7cd2e7c8229974d3143ebce6e4941ccb29f09427d1d6b6c3",
+    "export": "post-unlock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-post-unlock-20261220/paired-results.json",
+    "original_sha256": "9fe9ba78e4b46105a112751b92f67841c53ccc9fbef77c88e899289045d53521",
+    "export": "driver-pairs.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-w4a4-fused-20261220/summary.json",
+    "original_sha256": "8e6e51994486a1b99ea9813613ac5603e47c5457a05d3b5e7246ff5b979f3fef",
+    "export": "w4a4-fusion.json",
+    "filtered": false
+  },
+  {
+    "original": "results/krea2-weight-residency-20261220.json",
+    "original_sha256": "bc2e5e054d3a678b2d27290eeb3b4e60dabd606ec8888fb22e1d5acaff9041c8",
+    "export": "weight-residency.json",
+    "filtered": false
+  },
+  {
+    "original": "results/krea2-exact-attention-sm75-20261221.json",
+    "original_sha256": "b38249c34752fa12f4d402fcaac4d113be47e3e4b4e4465d0883555c84daad8a",
+    "export": "krea-attention.json",
+    "filtered": false
+  },
+  {
+    "original": "results/krea2-moody-sm75-20261221.json",
+    "original_sha256": "da91ec1e25b885eb964c374354d16db10f29f704880085f84a74cafa4f52b88b",
+    "export": "moody-attention.json",
+    "filtered": false
+  },
+  {
+    "original": "results/wan22-attention-sm75-20261221.json",
+    "original_sha256": "86b00b50f3e48d187771a02641fafce6d1c8b442578c7abe7a130af5d4a87747",
+    "export": "wan-attention.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/juggernaut-xl-ragnarok-fp16vae-20261220/quality_comparison.json",
+    "original_sha256": "cf458af7dd1c017317dc41dd0e1af31d75f3af28aa3b71a708c0e0b4b877f48f",
+    "export": "sdxl-vae.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/backto2k-w4a4-20261221/weight-validation.json",
+    "original_sha256": "50d3a3a415c92ee755db8cd703f0056ec6354dccafea925bcd02056481ef0b08",
+    "export": "backto2k-weight-errors.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/backto2k-w4a4-20261221/moody-int8-verified.json",
+    "original_sha256": "9d40e86b60d5a61ec6604c3e90f465b36b0be8f5a081ec45b2c082e88d6cfa85",
+    "export": "moody-int8-source-errors.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/backto2k-w4a4-20261221/public-converter-verification.json",
+    "original_sha256": "b0fbf458fd9611424f8885eb653d1845a4310bc07fc79875dbf9eb391583b63c",
+    "export": "backto2k-converter-verification.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/juggernaut-xl-quant-20261220/summary.json",
+    "original_sha256": "6b1fce52981cd3bf6896d1d5e5ab7796d57e620748c07a9cdfbef3ba0e893a8e",
+    "export": "sdxl-unet-1mp.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/juggernaut-xl-quant-20261220/highres/summary.json",
+    "original_sha256": "990fa23d97dbf9686ae17640c3fc9fb178122e6d8ccfa90974926ce2dc7abaf8",
+    "export": "sdxl-unet-3mp.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-int8-20261220-153536/measurements.json",
+    "original_sha256": "1cfd13fbd18b215ca3d70ce0918cf4b7dfc5f20bb6b65978d846ca9719af416c",
+    "export": "gguf-benchmark.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/native-convrot-20261220-170238/observed_ui_runs.json",
+    "original_sha256": "a5cdd82dae1e97466e3ce05c9e59f7d3cce08553ac506af4ec244ee30fe1af27",
+    "export": "ui-observations.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-v40-bf16-20261220/comparison.json",
+    "original_sha256": "b0709ec81e528994726da2d6733b0eb48d9d1c174f7fa6338cda1b529fee51f9",
+    "export": "bf16-renders.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-w4a4-20261220/comparison.json",
+    "original_sha256": "96916a8c48920c0268ae07ada39447a5b010439b63996cb510fc5c5ad1951c8f",
+    "export": "moody-w4a4-via-int8-renders.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-turbo-f32-20261220/comparison.json",
+    "original_sha256": "65e492e7ab42cd6561059fc2d57f2268d86424655a4e0ce2bf5b793699f4b8e8",
+    "export": "f32-renders.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/tensorrt-wan-krea-20261220-172822/integration_v1_results.json",
+    "original_sha256": "62a559884ae99c7bf9294a6bcf172b1e8da7247f47e4a9184a67726ef7dc63ab",
+    "export": "tensorrt-renders.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-v40-bf16-20261220/Moody-v4-W4A4.html",
+    "original_sha256": "3aaf9a466b857fe68e50c6fcff509475c32dfa029e20430d9693d35beb7954c8",
+    "export": null,
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-turbo-f32-20261220/Turbo-compare.html",
+    "original_sha256": "b3502d9de6e6e54b5e2225d43270deebbcd6e26e35774c70c9b4b1fb6cf56b81",
+    "export": null,
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-pre-unlock-20261220/report.md",
+    "original_sha256": "0ba4d4472c841b220e251e6789cd07224ec2cb0076b5e3d86ee07308779bab4d",
+    "export": "krea2-pre-unlock-20261220-report.md",
+    "filtered": true,
+    "export_ru": "krea2-pre-unlock-20261220-report.ru.md"
+  },
+  {
+    "original": "runs/krea2-post-unlock-20261220/paired-report.md",
+    "original_sha256": "3c57b3097919c80aa70e919cd46799805937e7a8958b54b2f7dd7108518b4ff5",
+    "export": "krea2-post-unlock-20261220-paired-report.md",
+    "filtered": true,
+    "export_ru": "krea2-post-unlock-20261220-paired-report.ru.md"
+  },
+  {
+    "original": "runs/krea2-w4a8-20261220/report.md",
+    "original_sha256": "cb120e478bb9f1269dde2bcf761935454d2678661e7d7d361f94f72528cc0030",
+    "export": "krea2-w4a8-20261220-report.md",
+    "filtered": true,
+    "export_ru": "krea2-w4a8-20261220-report.ru.md"
+  },
+  {
+    "original": "runs/krea2-w4a16-20261220/report.md",
+    "original_sha256": "326ae6742ff012997f74f43612e6a25fe1e98624ceb1a5e97b70504adbb7b8bb",
+    "export": "krea2-w4a16-20261220-report.md",
+    "filtered": true,
+    "export_ru": "krea2-w4a16-20261220-report.ru.md"
+  },
+  {
+    "original": "runs/krea2-w4a4-fused-20261220/report.md",
+    "original_sha256": "50a418d356573c4025d82ac2052ad26b557699946df5e2d70879df1c28884126",
+    "export": "krea2-w4a4-fused-20261220-report.md",
+    "filtered": true,
+    "export_ru": "krea2-w4a4-fused-20261220-report.ru.md"
+  },
+  {
+    "original": "runs/juggernaut-xl-quant-20261220/report.md",
+    "original_sha256": "e403fa8e4bab92f0b47194ac7a1d95a1fe5388751fcdb5428b14b854491e911b",
+    "export": "juggernaut-xl-quant-20261220-report.md",
+    "filtered": true,
+    "export_ru": "juggernaut-xl-quant-20261220-report.ru.md"
+  },
+  {
+    "original": "runs/wan22-post-unlock-20261220/comparison.md",
+    "original_sha256": "9c9965a5e78cd6f1e8a8bfa6cd1e4e5e2131968619ab6c8042b8194b20e01338",
+    "export": "wan22-post-unlock-20261220-comparison.md",
+    "filtered": true,
+    "export_ru": "wan22-post-unlock-20261220-comparison.ru.md"
+  },
+  {
+    "original_sha256": "c7da7a6eaf2d37bc16163929c7d997354bc3981bb87b093dcd029656fdc92755",
+    "export": "krea2-custom-kernels-20261220-report.md",
+    "filtered": true,
+    "source_id": "krea2-custom-kernels-20261220",
+    "export_ru": "krea2-custom-kernels-20261220-report.ru.md"
+  },
+  {
+    "original_sha256": "460b9c56817039c97009563baf93613e348ff1d4c0dd847372f70d50b717e2bb",
+    "export": "krea2-resident-arena-sm75-20261220-report.md",
+    "filtered": true,
+    "source_id": "krea2-resident-arena-sm75-20261220",
+    "export_ru": "krea2-resident-arena-sm75-20261220-report.ru.md"
+  },
+  {
+    "original": "runs/krea2-weight-residency-20261220/report.md",
+    "original_sha256": "5dd2100bc723e2c3e6d68ef71154ac13c64b96cd82e6455afc0a8424b67eef2c",
+    "export": "krea2-weight-residency-20261220-report.md",
+    "filtered": true,
+    "export_ru": "krea2-weight-residency-20261220-report.ru.md"
+  },
+  {
+    "original": "results/2026-12-20-rtx2070-super-comfy-summary.md",
+    "original_sha256": "e7b71f6f0d0ed4f98d937df5099da71687c2c8c460b258aa53654bfd19082fab",
+    "export": "2026-12-20-rtx2070-super-comfy-summary.md",
+    "filtered": true,
+    "export_ru": "2026-12-20-rtx2070-super-comfy-summary.ru.md"
+  },
+  {
+    "original": "results/krea2-exact-attention-sm75-20261221.md",
+    "original_sha256": "8b24a74cdeb8c68ed65247d7f31c0ba08da174beed159ae9aceda060028aac9a",
+    "export": "krea2-exact-attention-sm75-20261221.md",
+    "filtered": true,
+    "export_ru": "krea2-exact-attention-sm75-20261221.ru.md"
+  },
+  {
+    "original": "results/krea2-moody-sm75-20261221.md",
+    "original_sha256": "ce20e772e5201689d175c7eb6551f5874282a46631249c82c36f40885ae90bdd",
+    "export": "krea2-moody-sm75-20261221.md",
+    "filtered": true,
+    "export_ru": "krea2-moody-sm75-20261221.ru.md"
+  },
+  {
+    "original": "results/wan22-attention-sm75-20261221.md",
+    "original_sha256": "3a81cb318fd255734e18870c1c1abd18bccc7772fe8329d7972a4f1a25f8e52b",
+    "export": "wan22-attention-sm75-20261221.md",
+    "filtered": true,
+    "export_ru": "wan22-attention-sm75-20261221.ru.md"
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/bf16-stock-1mp-graph.json",
+    "original_sha256": "bda16b221415e54dac11ba470232d30609ad80b9c7297f3ce7fd279e485ce746",
+    "export": "cloud/colab-t4-official/bf16-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/bf16-stock-1mp.json",
+    "original_sha256": "a6006b7976ecc1c144459f58ad8c9c6176d87c2c4a8e8c535330528954f0abb0",
+    "export": "cloud/colab-t4-official/bf16-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/converted.json",
+    "original_sha256": "7dfc98925b84b70d3e5a4b46fcace560a7572c20914041b5b02af4388e20ce22",
+    "export": "cloud/colab-t4-official/converted.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/environment.json",
+    "original_sha256": "3a02ec3d5f506c0ea4517034df61e8fd42aea24c8ddf5f4944f87520dc425448",
+    "export": "cloud/colab-t4-official/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/fp8-stock-1mp-graph.json",
+    "original_sha256": "1b43748ab69cd550bcb083ecd50833819aef29f056f249d84bcdbc080de59e6f",
+    "export": "cloud/colab-t4-official/fp8-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/fp8-stock-1mp.json",
+    "original_sha256": "55f72d2e71f694089d0a73d8c4e4d543a1e3b5057e3df646ffd1473004f6df66",
+    "export": "cloud/colab-t4-official/fp8-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/int8-sm75-1mp-graph.json",
+    "original_sha256": "12314250dd17b19b6676486fb5b014dc17cc28ff68ccd43853992b2f73b05287",
+    "export": "cloud/colab-t4-official/int8-sm75-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/int8-sm75-1mp.json",
+    "original_sha256": "bb8add1037386ee549a096d89162c67d617470a63bcda8ee40502e7359df8e25",
+    "export": "cloud/colab-t4-official/int8-sm75-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/int8-stock-1mp-graph.json",
+    "original_sha256": "12314250dd17b19b6676486fb5b014dc17cc28ff68ccd43853992b2f73b05287",
+    "export": "cloud/colab-t4-official/int8-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/int8-stock-1mp.json",
+    "original_sha256": "2887c86f9698e489fcc2591300eae67a6ba684acbba5e5d6605fd8798a2fb9d6",
+    "export": "cloud/colab-t4-official/int8-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/linux-extension.json",
+    "original_sha256": "4a95c5ccb9db4b630d448e8c19fa2d9020fdf9d272625b8f6280b6e530105255",
+    "export": "cloud/colab-t4-official/linux-extension.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/sources.json",
+    "original_sha256": "97d659f77b6dcd3fc3874cc568ca0d460fce4427f5889324620278ba4884127e",
+    "export": "cloud/colab-t4-official/sources.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/summary-before-linux-loader-fix.json",
+    "original_sha256": "e8ebcc8426b2b5104eeb2b16ed13536cca5ca9c1a46397f300d50dd73d624042",
+    "export": "cloud/colab-t4-official/summary-before-linux-loader-fix.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/summary.json",
+    "original_sha256": "d70123328eef97965145ae2c2174a8008d9739896b93a30d3933ca42cbd50a35",
+    "export": "cloud/colab-t4-official/summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-sm75-1mp-graph.json",
+    "original_sha256": "f088c83d18e63c510607fecc65d0afc241acf13e7a7333b791d294aa1642bba1",
+    "export": "cloud/colab-t4-official/w4a4-sm75-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-sm75-1mp.json",
+    "original_sha256": "5bbe040c1e811299bcd412fed97ea5007d38f74cd27e50f8b9f86c53cf459194",
+    "export": "cloud/colab-t4-official/w4a4-sm75-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-sm75-2mp-graph.json",
+    "original_sha256": "c032c6b9a2ffed646e78f5aa281275a90720c712f1cb150208e7e704067e849d",
+    "export": "cloud/colab-t4-official/w4a4-sm75-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-sm75-2mp.json",
+    "original_sha256": "8edb29ad166dcea3f5e432ef6932c967aa5a6b5f399e1134e43440cfb7138aed",
+    "export": "cloud/colab-t4-official/w4a4-sm75-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-sm75-3mp-graph.json",
+    "original_sha256": "23ec94c0a48af24d763c9fea5a29b1b71eb6dd80016139bf687e77a64290e3de",
+    "export": "cloud/colab-t4-official/w4a4-sm75-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-sm75-3mp.json",
+    "original_sha256": "cc8b16eb55abe971c25cad518e325cb68c4506c49c3b72e0c3a8e314530106a3",
+    "export": "cloud/colab-t4-official/w4a4-sm75-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-stock-1mp-graph.json",
+    "original_sha256": "f088c83d18e63c510607fecc65d0afc241acf13e7a7333b791d294aa1642bba1",
+    "export": "cloud/colab-t4-official/w4a4-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-stock-1mp.json",
+    "original_sha256": "a574021e3d2cd089b1172b6bfd4888ad938e3301b721eac6910df81028ca394d",
+    "export": "cloud/colab-t4-official/w4a4-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-stock-2mp-graph.json",
+    "original_sha256": "c032c6b9a2ffed646e78f5aa281275a90720c712f1cb150208e7e704067e849d",
+    "export": "cloud/colab-t4-official/w4a4-stock-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-stock-2mp.json",
+    "original_sha256": "2f19203bcaedcbe70ccedd1807b96d1a7a58a210f81b9828e8b3d7b69c47b790",
+    "export": "cloud/colab-t4-official/w4a4-stock-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-stock-3mp-graph.json",
+    "original_sha256": "23ec94c0a48af24d763c9fea5a29b1b71eb6dd80016139bf687e77a64290e3de",
+    "export": "cloud/colab-t4-official/w4a4-stock-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-base/w4a4-stock-3mp.json",
+    "original_sha256": "a85ededaf4b28bff0a8134803e347e077c09b01c431eb09bc867994f5cd53ebf",
+    "export": "cloud/colab-t4-official/w4a4-stock-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/bf16-stock-1mp-graph.json",
+    "original_sha256": "bda16b221415e54dac11ba470232d30609ad80b9c7297f3ce7fd279e485ce746",
+    "export": "cloud/kaggle-t4-official/bf16-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/bf16-stock-1mp.json",
+    "original_sha256": "1001728774aeb85bd943cc7e785e38b774e65e2c46740f20a419e771b3b32f8a",
+    "export": "cloud/kaggle-t4-official/bf16-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/converted.json",
+    "original_sha256": "7dfc98925b84b70d3e5a4b46fcace560a7572c20914041b5b02af4388e20ce22",
+    "export": "cloud/kaggle-t4-official/converted.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/environment.json",
+    "original_sha256": "c5818823e31c0970e3f54a8e35d59401a47662d6a7377dc12af2247277ba704f",
+    "export": "cloud/kaggle-t4-official/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/fp8-stock-1mp-graph.json",
+    "original_sha256": "1b43748ab69cd550bcb083ecd50833819aef29f056f249d84bcdbc080de59e6f",
+    "export": "cloud/kaggle-t4-official/fp8-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/fp8-stock-1mp.json",
+    "original_sha256": "e05e59eacbfc1cca66943e671dd682b134e538cc5d1876db3f420334cc337bc9",
+    "export": "cloud/kaggle-t4-official/fp8-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/int8-stock-1mp-graph.json",
+    "original_sha256": "12314250dd17b19b6676486fb5b014dc17cc28ff68ccd43853992b2f73b05287",
+    "export": "cloud/kaggle-t4-official/int8-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/int8-stock-1mp.json",
+    "original_sha256": "8c2239b998b2f59dcfb1905c2e0ac3352dd0e8d8fe0ee40f3f4e1c042da2bb60",
+    "export": "cloud/kaggle-t4-official/int8-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/linux-extension.json",
+    "original_sha256": "1c61ba0b2235930508b848616b1eed3e3355f3dee65f5aac7ac6be8c21e133aa",
+    "export": "cloud/kaggle-t4-official/linux-extension.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/sources.json",
+    "original_sha256": "97d659f77b6dcd3fc3874cc568ca0d460fce4427f5889324620278ba4884127e",
+    "export": "cloud/kaggle-t4-official/sources.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/summary.json",
+    "original_sha256": "060df8f73f3945be250ef138246c0b6ce863420d827877790dc7849d2734a811",
+    "export": "cloud/kaggle-t4-official/summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/w4a4-stock-1mp-graph.json",
+    "original_sha256": "f088c83d18e63c510607fecc65d0afc241acf13e7a7333b791d294aa1642bba1",
+    "export": "cloud/kaggle-t4-official/w4a4-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/w4a4-stock-1mp.json",
+    "original_sha256": "241d3c3fe9a374e72490b017e9e45cef4acd868416be1bf6e61cfbf0bc0de184",
+    "export": "cloud/kaggle-t4-official/w4a4-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/w4a4-stock-2mp-graph.json",
+    "original_sha256": "c032c6b9a2ffed646e78f5aa281275a90720c712f1cb150208e7e704067e849d",
+    "export": "cloud/kaggle-t4-official/w4a4-stock-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/w4a4-stock-2mp.json",
+    "original_sha256": "2ee6b349de7d5d541ae6bacbb63be7b554af6aeb374173bb670c7810d87f0d47",
+    "export": "cloud/kaggle-t4-official/w4a4-stock-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/w4a4-stock-3mp-graph.json",
+    "original_sha256": "23ec94c0a48af24d763c9fea5a29b1b71eb6dd80016139bf687e77a64290e3de",
+    "export": "cloud/kaggle-t4-official/w4a4-stock-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-base-results/cloud_results/w4a4-stock-3mp.json",
+    "original_sha256": "0401810779c0694cfada579f6887dfc05688672c2d3dc8b7df80029b156e3609",
+    "export": "cloud/kaggle-t4-official/w4a4-stock-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/converted.json",
+    "original_sha256": "7dfc98925b84b70d3e5a4b46fcace560a7572c20914041b5b02af4388e20ce22",
+    "export": "cloud/kaggle-t4-recheck/converted.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/environment.json",
+    "original_sha256": "8275adf2af288fe1b9cfe4a502732712c589686f0ea3eb7dcfb630b90314e21c",
+    "export": "cloud/kaggle-t4-recheck/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/int8-sm75-1mp-graph.json",
+    "original_sha256": "12314250dd17b19b6676486fb5b014dc17cc28ff68ccd43853992b2f73b05287",
+    "export": "cloud/kaggle-t4-recheck/int8-sm75-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/int8-sm75-1mp.json",
+    "original_sha256": "7b61b99a2316a9e59e6aac0a2f9749cd6c5e9c95bffc5867e9867b6da37f2a69",
+    "export": "cloud/kaggle-t4-recheck/int8-sm75-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/int8-stock-1mp-graph.json",
+    "original_sha256": "12314250dd17b19b6676486fb5b014dc17cc28ff68ccd43853992b2f73b05287",
+    "export": "cloud/kaggle-t4-recheck/int8-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/int8-stock-1mp.json",
+    "original_sha256": "1ad544adc5e83736cc38d95bfc111566fd9bcd8e75da2460035ebcb6c21d7367",
+    "export": "cloud/kaggle-t4-recheck/int8-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/linux-extension.json",
+    "original_sha256": "ad8cd561e1b533f61a650e96d7e1b1768e519cb8f65ce9019e4eddfb4af23bb7",
+    "export": "cloud/kaggle-t4-recheck/linux-extension.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/sources.json",
+    "original_sha256": "3ae9121450c2dd8e01752f054f791698d8bcef7e0f72335a9fc79641ff0d3b64",
+    "export": "cloud/kaggle-t4-recheck/sources.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/summary.json",
+    "original_sha256": "5edbfb9f395ec774794fc2a1e49bb3dc49da263fea326fecd1a31556d354664c",
+    "export": "cloud/kaggle-t4-recheck/summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-sm75-1mp-graph.json",
+    "original_sha256": "f088c83d18e63c510607fecc65d0afc241acf13e7a7333b791d294aa1642bba1",
+    "export": "cloud/kaggle-t4-recheck/w4a4-sm75-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-sm75-1mp.json",
+    "original_sha256": "19290cf059ad469a033e6d1e772bd89acdd65ff7143055bf918784a496c2a7ab",
+    "export": "cloud/kaggle-t4-recheck/w4a4-sm75-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-sm75-2mp-graph.json",
+    "original_sha256": "c032c6b9a2ffed646e78f5aa281275a90720c712f1cb150208e7e704067e849d",
+    "export": "cloud/kaggle-t4-recheck/w4a4-sm75-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-sm75-2mp.json",
+    "original_sha256": "a8dd897c42013b59bd6fc19f7e98d9e8aac2a4a1b6f165a5708caa914752800e",
+    "export": "cloud/kaggle-t4-recheck/w4a4-sm75-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-sm75-3mp-graph.json",
+    "original_sha256": "23ec94c0a48af24d763c9fea5a29b1b71eb6dd80016139bf687e77a64290e3de",
+    "export": "cloud/kaggle-t4-recheck/w4a4-sm75-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-sm75-3mp.json",
+    "original_sha256": "dc8a0e289a11ec483dcb9e4775e6712b2ff4ebca3344988e5af538a5579c521c",
+    "export": "cloud/kaggle-t4-recheck/w4a4-sm75-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-stock-1mp-graph.json",
+    "original_sha256": "f088c83d18e63c510607fecc65d0afc241acf13e7a7333b791d294aa1642bba1",
+    "export": "cloud/kaggle-t4-recheck/w4a4-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-stock-1mp.json",
+    "original_sha256": "0e1a90faead5c18f5dc5ce73fc2e56692706785fac9095987f3efa95740ebb35",
+    "export": "cloud/kaggle-t4-recheck/w4a4-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-stock-2mp-graph.json",
+    "original_sha256": "c032c6b9a2ffed646e78f5aa281275a90720c712f1cb150208e7e704067e849d",
+    "export": "cloud/kaggle-t4-recheck/w4a4-stock-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-stock-2mp.json",
+    "original_sha256": "2d6b857ca1a6244747ac1452c4c6b7bee0c7c48498c0687872e11a2dfab269f6",
+    "export": "cloud/kaggle-t4-recheck/w4a4-stock-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-stock-3mp-graph.json",
+    "original_sha256": "23ec94c0a48af24d763c9fea5a29b1b71eb6dd80016139bf687e77a64290e3de",
+    "export": "cloud/kaggle-t4-recheck/w4a4-stock-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-recheck-results/cloud_results/w4a4-stock-3mp.json",
+    "original_sha256": "5e2f1179ad2db55aeb9430c1503c432b4faddafce6dd8ad2930afbd0a1aebb08",
+    "export": "cloud/kaggle-t4-recheck/w4a4-stock-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/environment.json",
+    "original_sha256": "b0ac52e22d40c3b675c97f37671c92c7c20ad40827474dc0c3f79ed296cda235",
+    "export": "cloud/colab-t4-wan/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/extra-status.json",
+    "original_sha256": "afe1ea34d4ebc469d159be45ed493e54ae00c1d15f405353c1f3afc6fba02322",
+    "export": "cloud/colab-t4-wan/extra-status.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-fp8-sm75-graph.json",
+    "original_sha256": "45eba515ab5ddf6b4a1b850a12f94d5328505e68e71f7c12749d189e345904ae",
+    "export": "cloud/colab-t4-wan/wan-5b-fp8-sm75-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-fp8-sm75-luma.json",
+    "original_sha256": "29cca5bb2bd8938fba33963a21702587536af5b49ccbcb48a3747e838cb8d01a",
+    "export": "cloud/colab-t4-wan/wan-5b-fp8-sm75-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-fp8-sm75.json",
+    "original_sha256": "8067b5ea34fd0578e570f7101f68c7beb57efd027bc3bc858dc6be3f86f0ee41",
+    "export": "cloud/colab-t4-wan/wan-5b-fp8-sm75.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-fp8-stock-graph.json",
+    "original_sha256": "b3287ab59e64635f06adc702079d45a2d893c5eb2362bcdf3be656406ce1355c",
+    "export": "cloud/colab-t4-wan/wan-5b-fp8-stock-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-fp8-stock-luma.json",
+    "original_sha256": "1bb4e3ba4b96ec8aee962e3314c0a64e56050ba45df181eb83930a5086538c02",
+    "export": "cloud/colab-t4-wan/wan-5b-fp8-stock-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-fp8-stock.json",
+    "original_sha256": "77b2bbf298ddbb476c2df34cc539628c347d54c459f468645cf5b16c9f0d4805",
+    "export": "cloud/colab-t4-wan/wan-5b-fp8-stock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-int8-sm75-graph.json",
+    "original_sha256": "9b3c87d80b78f1d0ecc88a7f0a23ca3ac627dc3fc9de5d7cc4208ba2a7601ca4",
+    "export": "cloud/colab-t4-wan/wan-5b-int8-sm75-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-int8-sm75-luma.json",
+    "original_sha256": "38fe6dabedb4dd647b420ac8b92dcd6100cf325764443430e9d753b0ac56f157",
+    "export": "cloud/colab-t4-wan/wan-5b-int8-sm75-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-int8-sm75.json",
+    "original_sha256": "660355771243c2869eff80252868f6eda8af5939aefaba7881f868863470ce21",
+    "export": "cloud/colab-t4-wan/wan-5b-int8-sm75.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-int8-stock-graph.json",
+    "original_sha256": "6a107d017e56222485e6531ef4862167ae43675976365ea3a3154267025054e3",
+    "export": "cloud/colab-t4-wan/wan-5b-int8-stock-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-int8-stock-luma.json",
+    "original_sha256": "cd10a3af27a139fc41577fc6fabbe60b95cbdef7421f527eed56cfd87dfc8709",
+    "export": "cloud/colab-t4-wan/wan-5b-int8-stock-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-5b-int8-stock.json",
+    "original_sha256": "87f9beb7cbdb3e23091f7421b2b11adc8a44d996d4cbd3c1a3ad465673c6929b",
+    "export": "cloud/colab-t4-wan/wan-5b-int8-stock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-a14b-sm75-graph.json",
+    "original_sha256": "00b520b8f31a186a2522f6635f9892585c8ace032e93e8b03916377440506c88",
+    "export": "cloud/colab-t4-wan/wan-a14b-sm75-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-a14b-sm75-luma.json",
+    "original_sha256": "801866904afebfbfd2553c89afec1c319fc83ff2eefb0c92de02ce1a9af5797c",
+    "export": "cloud/colab-t4-wan/wan-a14b-sm75-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-a14b-sm75.json",
+    "original_sha256": "35e6719628afca487232b90b993efda000ef5dfe24b59a00a7650c48fee126f0",
+    "export": "cloud/colab-t4-wan/wan-a14b-sm75.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-a14b-stock-graph.json",
+    "original_sha256": "6c961db892b08f80d0396f49675b2f327a859dbfb7358f99df13277726fd054d",
+    "export": "cloud/colab-t4-wan/wan-a14b-stock-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-a14b-stock-luma.json",
+    "original_sha256": "5438699cef5f439632d507f277440d74a3dc40b1a68e2022c587f66a09d2a646",
+    "export": "cloud/colab-t4-wan/wan-a14b-stock-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-a14b-stock.json",
+    "original_sha256": "370c0aa0999aefc3ee2d0ba53fe450ca96339c03f7c3bee2bf2fa9c696057e5e",
+    "export": "cloud/colab-t4-wan/wan-a14b-stock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-int8-conversion.json",
+    "original_sha256": "f6029d2aaa3929a5cfc228594ccf76d7b1105bb1a3948cd650d39f266a10b7a3",
+    "export": "cloud/colab-t4-wan/wan-int8-conversion.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-sources.json",
+    "original_sha256": "4e7508e0ad17fa89938d594d1a79e377b0357442d6bd22b38a2b994c13c96b96",
+    "export": "cloud/colab-t4-wan/wan-sources.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan/wan-summary.json",
+    "original_sha256": "e979061abca4a6feec393d899f49e412f71066ccdbacc6e0a292b2c249a4731c",
+    "export": "cloud/colab-t4-wan/wan-summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/environment.json",
+    "original_sha256": "37fd9af067ac34ac808c90ada85778f58dd17af8c4decd584943a41126415102",
+    "export": "cloud/colab-t4-v4/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/exact-turbo-weights.json",
+    "original_sha256": "82ad07c2224e7d67329758cd9c41e3de2582047421d6d1802d9d1c6b9682498a",
+    "export": "cloud/colab-t4-v4/exact-turbo-weights.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/extra-status.json",
+    "original_sha256": "afe1ea34d4ebc469d159be45ed493e54ae00c1d15f405353c1f3afc6fba02322",
+    "export": "cloud/colab-t4-v4/extra-status.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/summary.json",
+    "original_sha256": "9884d034abcec3e1ad60c4b2eaedad13a0e52bdc513575d851e6e073bad00b6e",
+    "export": "cloud/colab-t4-v4/summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-encoder-tensor-hashes.json",
+    "original_sha256": "9d62a1c82ee87db8900e63a7171cde5d88192e4869b9a3b00a1b54a6c89b23de",
+    "export": "cloud/colab-t4-v4/turbo-encoder-tensor-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-encoder.json",
+    "original_sha256": "ffa809b62b48af9e20583667849c79e755f1f208a98b5845e5a1e4b43bde7375",
+    "export": "cloud/colab-t4-v4/turbo-encoder.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-int8-sm75-1mp-graph.json",
+    "original_sha256": "cca2819688115a2ee702a65d60a34ba614e96727b6c3ec93b3417e45de5d1023",
+    "export": "cloud/colab-t4-v4/turbo-int8-sm75-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-int8-sm75-1mp.json",
+    "original_sha256": "f49a882a2e584a431ccc6008a51e0e43289c3cf56992c54f2e32ea40440ca9f3",
+    "export": "cloud/colab-t4-v4/turbo-int8-sm75-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-int8-stock-1mp-graph.json",
+    "original_sha256": "cca2819688115a2ee702a65d60a34ba614e96727b6c3ec93b3417e45de5d1023",
+    "export": "cloud/colab-t4-v4/turbo-int8-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-int8-stock-1mp.json",
+    "original_sha256": "318e9d99eeefe9cec57fc3eae19769df424baf292fe4ec1cc674e71cd590964b",
+    "export": "cloud/colab-t4-v4/turbo-int8-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-sm75-1mp-graph.json",
+    "original_sha256": "aeb4fcb0044c21135071094f0a56f9837627a8e604368125bdabf1b404ed5e6b",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-sm75-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-sm75-1mp.json",
+    "original_sha256": "a8a3fbe59a0e03f20a120ec7974fcdfe75ba3b0053c70b1afd0fb0c4639f6348",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-sm75-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-sm75-2mp-graph.json",
+    "original_sha256": "310304f61dfbccab62538f0eca67f3a2c4fe3aaf3b0ca399b01f141bffae471c",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-sm75-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-sm75-2mp.json",
+    "original_sha256": "6c74bbb0057d56a1570ab0929f4d8694c4921706dfbc173824105e39f2734eab",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-sm75-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-sm75-3mp-graph.json",
+    "original_sha256": "85f26ccee8d3e2f081f06125f3630a55f042176afaa530e34a89d1ceea1b6d75",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-sm75-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-sm75-3mp.json",
+    "original_sha256": "41200119a23f121c35b01ee40b40dcdfd5fa3a7990ee232cb2b381700041e89b",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-sm75-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-stock-1mp-graph.json",
+    "original_sha256": "aeb4fcb0044c21135071094f0a56f9837627a8e604368125bdabf1b404ed5e6b",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-stock-1mp.json",
+    "original_sha256": "673252368d9675c82438166b6621d50d3658b16e02fb37ee6e8cda68628f8cbc",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-stock-2mp-graph.json",
+    "original_sha256": "310304f61dfbccab62538f0eca67f3a2c4fe3aaf3b0ca399b01f141bffae471c",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-stock-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-stock-2mp.json",
+    "original_sha256": "0d82c036b28193135619b1f7cc4b6850b0a712f2182e40afbe534bbfbbab17d0",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-stock-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-stock-3mp-graph.json",
+    "original_sha256": "85f26ccee8d3e2f081f06125f3630a55f042176afaa530e34a89d1ceea1b6d75",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-stock-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-turbo/turbo-w4a4-stock-3mp.json",
+    "original_sha256": "1f95e47d201212abab0c10cdb86ce44d3deadff4428871a110cac3019dcfbfab",
+    "export": "cloud/colab-t4-v4/turbo-w4a4-stock-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/environment.json",
+    "original_sha256": "eb078ddb63dd2ab7dd05834e81d945ba2b3f07e0e78a1bc07b4113dc1032a1d1",
+    "export": "cloud/kaggle-t4-v4-wan/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/exact-turbo-weights.json",
+    "original_sha256": "82ad07c2224e7d67329758cd9c41e3de2582047421d6d1802d9d1c6b9682498a",
+    "export": "cloud/kaggle-t4-v4-wan/exact-turbo-weights.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/extra-status.json",
+    "original_sha256": "afe1ea34d4ebc469d159be45ed493e54ae00c1d15f405353c1f3afc6fba02322",
+    "export": "cloud/kaggle-t4-v4-wan/extra-status.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/linux-extension.json",
+    "original_sha256": "592e6905f818ed298de03e621b0e3f7a575dc8f1cb0460d05378f19e1ecbb0c9",
+    "export": "cloud/kaggle-t4-v4-wan/linux-extension.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/summary.json",
+    "original_sha256": "d926a3a38ac5c5b70e9e3d3ef43534e6057ea0098e06f91a6883aa85ec36cf03",
+    "export": "cloud/kaggle-t4-v4-wan/summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-encoder-tensor-hashes.json",
+    "original_sha256": "9d62a1c82ee87db8900e63a7171cde5d88192e4869b9a3b00a1b54a6c89b23de",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-encoder-tensor-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-encoder.json",
+    "original_sha256": "ffa809b62b48af9e20583667849c79e755f1f208a98b5845e5a1e4b43bde7375",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-encoder.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-int8-sm75-1mp-graph.json",
+    "original_sha256": "cca2819688115a2ee702a65d60a34ba614e96727b6c3ec93b3417e45de5d1023",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-int8-sm75-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-int8-sm75-1mp.json",
+    "original_sha256": "6ef8d635a2e97daf6db2e08aa55f21a1872e64cc6eb6a895863e470fd8ea2003",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-int8-sm75-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-int8-stock-1mp-graph.json",
+    "original_sha256": "cca2819688115a2ee702a65d60a34ba614e96727b6c3ec93b3417e45de5d1023",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-int8-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-int8-stock-1mp.json",
+    "original_sha256": "41ed17dfa99613a19e8a57b7273c2b112fd4d28a4e4bb47a889c5727774401bb",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-int8-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-sm75-1mp-graph.json",
+    "original_sha256": "aeb4fcb0044c21135071094f0a56f9837627a8e604368125bdabf1b404ed5e6b",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-sm75-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-sm75-1mp.json",
+    "original_sha256": "f11f6e81932ff1adbd178d11d77f279c48059f70b59b52380073354e62cd6b09",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-sm75-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-sm75-2mp-graph.json",
+    "original_sha256": "310304f61dfbccab62538f0eca67f3a2c4fe3aaf3b0ca399b01f141bffae471c",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-sm75-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-sm75-2mp.json",
+    "original_sha256": "376613081ae960c8896542c07494b8ab328ce4b45fec0dbfbf32ad189c2f3f2c",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-sm75-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-sm75-3mp-graph.json",
+    "original_sha256": "85f26ccee8d3e2f081f06125f3630a55f042176afaa530e34a89d1ceea1b6d75",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-sm75-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-sm75-3mp.json",
+    "original_sha256": "771122e0192bb55627010bb76dbbba6bb03068ffd33248dfcccd25d014c3a8c2",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-sm75-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-stock-1mp-graph.json",
+    "original_sha256": "aeb4fcb0044c21135071094f0a56f9837627a8e604368125bdabf1b404ed5e6b",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-stock-1mp.json",
+    "original_sha256": "d8d58b3d674df6981cb07b91c893e9df13202439616d8ecb2e0be7aa605e3aad",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-stock-2mp-graph.json",
+    "original_sha256": "310304f61dfbccab62538f0eca67f3a2c4fe3aaf3b0ca399b01f141bffae471c",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-stock-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-stock-2mp.json",
+    "original_sha256": "94687d2debab7dca4e8d0e369b447f7d9e6a57b779c4706fe93b17d5b3cbad2b",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-stock-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-stock-3mp-graph.json",
+    "original_sha256": "85f26ccee8d3e2f081f06125f3630a55f042176afaa530e34a89d1ceea1b6d75",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-stock-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/turbo-w4a4-stock-3mp.json",
+    "original_sha256": "a7860b6b6b279cb9a5da34d6d447e81d4cac06d3434efc62ae6d3b6cebfb75cb",
+    "export": "cloud/kaggle-t4-v4-wan/turbo-w4a4-stock-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-fp8-sm75-graph.json",
+    "original_sha256": "45eba515ab5ddf6b4a1b850a12f94d5328505e68e71f7c12749d189e345904ae",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-fp8-sm75-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-fp8-sm75-luma.json",
+    "original_sha256": "ad86bf32f0b2faab9865c65f6af3f1e1dda1a930b1307eb062268b53a519f0c9",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-fp8-sm75-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-fp8-sm75.json",
+    "original_sha256": "c8b418af7eb7e293f789c1671380c8f1318af6807aa5aa11a4e264098bc8f944",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-fp8-sm75.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-fp8-stock-graph.json",
+    "original_sha256": "b3287ab59e64635f06adc702079d45a2d893c5eb2362bcdf3be656406ce1355c",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-fp8-stock-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-fp8-stock-luma.json",
+    "original_sha256": "fc88903e51c8ec006373cb16e21323ab9e666f508f2c3dbc0fd5bab96062765f",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-fp8-stock-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-fp8-stock.json",
+    "original_sha256": "0e4fa2030a367e0be9274feadd08c0e8a9b0202e8dc13bd1a86f22657e66375d",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-fp8-stock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-int8-sm75-graph.json",
+    "original_sha256": "9b3c87d80b78f1d0ecc88a7f0a23ca3ac627dc3fc9de5d7cc4208ba2a7601ca4",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-int8-sm75-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-int8-sm75-luma.json",
+    "original_sha256": "f1623cfe2870b22d31c76727be4d65cda48d0842d38d72a3d12317d410814091",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-int8-sm75-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-int8-sm75.json",
+    "original_sha256": "f53a0c7d4422875170592f9860189e7e56ab6421d9a0121d817ba5146d34367f",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-int8-sm75.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-int8-stock-graph.json",
+    "original_sha256": "6a107d017e56222485e6531ef4862167ae43675976365ea3a3154267025054e3",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-int8-stock-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-int8-stock-luma.json",
+    "original_sha256": "473c0efc6e80afa75577c17e976575d2825b517e6a659b3c0e8de56f9c5ea69b",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-int8-stock-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-5b-int8-stock.json",
+    "original_sha256": "96f75ef854c2df77ba9816ec53f8566c56228c6d3aaccc3917a68e816de44e0e",
+    "export": "cloud/kaggle-t4-v4-wan/wan-5b-int8-stock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-a14b-sm75-graph.json",
+    "original_sha256": "00b520b8f31a186a2522f6635f9892585c8ace032e93e8b03916377440506c88",
+    "export": "cloud/kaggle-t4-v4-wan/wan-a14b-sm75-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-a14b-sm75-luma.json",
+    "original_sha256": "6657866e5840bd7eff12a522486af1a1800a3360d8328dce42b1b6b129443423",
+    "export": "cloud/kaggle-t4-v4-wan/wan-a14b-sm75-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-a14b-sm75.json",
+    "original_sha256": "965d536cb6876f87379a3da28fd0c6d7176571f524bc6bb66dbdc8c719f36b85",
+    "export": "cloud/kaggle-t4-v4-wan/wan-a14b-sm75.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-a14b-stock-graph.json",
+    "original_sha256": "6c961db892b08f80d0396f49675b2f327a859dbfb7358f99df13277726fd054d",
+    "export": "cloud/kaggle-t4-v4-wan/wan-a14b-stock-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-a14b-stock-luma.json",
+    "original_sha256": "f6abd8369e13d76e8795d9bcb55de3b88ae25deeb5e1547db02d8618c88edc4f",
+    "export": "cloud/kaggle-t4-v4-wan/wan-a14b-stock-luma.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-a14b-stock.json",
+    "original_sha256": "ad51d90fe7c2c256814b7caa746cef1bf8ef46519ea2ed3f67a89af6bb896b56",
+    "export": "cloud/kaggle-t4-v4-wan/wan-a14b-stock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-int8-conversion.json",
+    "original_sha256": "f6029d2aaa3929a5cfc228594ccf76d7b1105bb1a3948cd650d39f266a10b7a3",
+    "export": "cloud/kaggle-t4-v4-wan/wan-int8-conversion.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-sources.json",
+    "original_sha256": "4e7508e0ad17fa89938d594d1a79e377b0357442d6bd22b38a2b994c13c96b96",
+    "export": "cloud/kaggle-t4-v4-wan/wan-sources.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-extra-results/cloud_extra/wan-summary.json",
+    "original_sha256": "20233b43893bf88eeb253b2681e65508ef4e6f145e26645081306bc2d1bf4ebf",
+    "export": "cloud/kaggle-t4-v4-wan/wan-summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/bf16-stock-1mp-graph.json",
+    "original_sha256": "bda16b221415e54dac11ba470232d30609ad80b9c7297f3ce7fd279e485ce746",
+    "export": "cloud/colab-l4-official/bf16-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/bf16-stock-1mp.json",
+    "original_sha256": "3d0fda7a654cab26b256e9564e8013103ffaa7a6d14772e14dc5616697f0a2e6",
+    "export": "cloud/colab-l4-official/bf16-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/converted.json",
+    "original_sha256": "9471b5d106690d99d3d5887274bf0e56cf194c14c44ff48e82df47b126ca704c",
+    "export": "cloud/colab-l4-official/converted.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/environment.json",
+    "original_sha256": "16f8fe437b7d526470a748721e75df24f9f89102125b9357d0093d9a823f834f",
+    "export": "cloud/colab-l4-official/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/extra-status.json",
+    "original_sha256": "afe1ea34d4ebc469d159be45ed493e54ae00c1d15f405353c1f3afc6fba02322",
+    "export": "cloud/colab-l4-official/extra-status.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/fp8-stock-1mp-graph.json",
+    "original_sha256": "1b43748ab69cd550bcb083ecd50833819aef29f056f249d84bcdbc080de59e6f",
+    "export": "cloud/colab-l4-official/fp8-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/fp8-stock-1mp.json",
+    "original_sha256": "39b23c7fb05529d07c9a461160d085ff947e0a11b79c1ef54f6a5a3b63bbbb73",
+    "export": "cloud/colab-l4-official/fp8-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/int8-stock-1mp-graph.json",
+    "original_sha256": "12314250dd17b19b6676486fb5b014dc17cc28ff68ccd43853992b2f73b05287",
+    "export": "cloud/colab-l4-official/int8-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/int8-stock-1mp.json",
+    "original_sha256": "3a8fa510525466d6ed70c285562ce078f04b48174b4028fced518cf3de50313c",
+    "export": "cloud/colab-l4-official/int8-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/sources.json",
+    "original_sha256": "97d659f77b6dcd3fc3874cc568ca0d460fce4427f5889324620278ba4884127e",
+    "export": "cloud/colab-l4-official/sources.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/summary.json",
+    "original_sha256": "eae9f96b334e167ff4c167fe192068c23ebb701e3b3ade426074c7ff28adc88f",
+    "export": "cloud/colab-l4-official/summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/w4a4-stock-1mp-graph.json",
+    "original_sha256": "f088c83d18e63c510607fecc65d0afc241acf13e7a7333b791d294aa1642bba1",
+    "export": "cloud/colab-l4-official/w4a4-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/w4a4-stock-1mp.json",
+    "original_sha256": "76ca825f03d3f16b8bbc50da48e3ffa907b784e205b981a4d3cf4bc185cd09bc",
+    "export": "cloud/colab-l4-official/w4a4-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/w4a4-stock-2mp-graph.json",
+    "original_sha256": "c032c6b9a2ffed646e78f5aa281275a90720c712f1cb150208e7e704067e849d",
+    "export": "cloud/colab-l4-official/w4a4-stock-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/w4a4-stock-2mp.json",
+    "original_sha256": "d1f234b535acb7d1eff3a84e17657d9b383e46062ed124aaa7db58e50d2c55b0",
+    "export": "cloud/colab-l4-official/w4a4-stock-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/w4a4-stock-3mp-graph.json",
+    "original_sha256": "23ec94c0a48af24d763c9fea5a29b1b71eb6dd80016139bf687e77a64290e3de",
+    "export": "cloud/colab-l4-official/w4a4-stock-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-base/w4a4-stock-3mp.json",
+    "original_sha256": "4276d028bcd5ec08f70a5460877c150fa479e979a6d40bb1eeb4d491bc1ed6f7",
+    "export": "cloud/colab-l4-official/w4a4-stock-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/environment.json",
+    "original_sha256": "0fe4427dfcb2728b5bc3fc5469c2c645ec8079f335824db55810f064a80e3a4f",
+    "export": "cloud/kaggle-t4-local-encoder/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/exact-encoder-manifest.json",
+    "original_sha256": "b3edaa51bb45a408a9fe511f348628cc557a1953463f83bea362248c3f631ab2",
+    "export": "cloud/kaggle-t4-local-encoder/exact-encoder-manifest.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/exact-turbo-weights.json",
+    "original_sha256": "82ad07c2224e7d67329758cd9c41e3de2582047421d6d1802d9d1c6b9682498a",
+    "export": "cloud/kaggle-t4-local-encoder/exact-turbo-weights.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/extra-status.json",
+    "original_sha256": "afe1ea34d4ebc469d159be45ed493e54ae00c1d15f405353c1f3afc6fba02322",
+    "export": "cloud/kaggle-t4-local-encoder/extra-status.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/linux-extension.json",
+    "original_sha256": "a47844d71ffa6da7c22e391ec2f1ed0eb811fbbdf4e9cd0259c52e3177a446d2",
+    "export": "cloud/kaggle-t4-local-encoder/linux-extension.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/summary.json",
+    "original_sha256": "c4e6ca3f296ad5162a9f54aae7e408ee7cffb8d4033f49d4473038bd4bbf9956",
+    "export": "cloud/kaggle-t4-local-encoder/summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/turbo-encoder-tensor-hashes.json",
+    "original_sha256": "9d62a1c82ee87db8900e63a7171cde5d88192e4869b9a3b00a1b54a6c89b23de",
+    "export": "cloud/kaggle-t4-local-encoder/turbo-encoder-tensor-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/turbo-encoder.json",
+    "original_sha256": "ffa809b62b48af9e20583667849c79e755f1f208a98b5845e5a1e4b43bde7375",
+    "export": "cloud/kaggle-t4-local-encoder/turbo-encoder.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/turbo-w4a4-sm75-1mp-graph.json",
+    "original_sha256": "c942236c458845241ad7d37e06d181be2a48d9b6909702e04ec904323657ed9a",
+    "export": "cloud/kaggle-t4-local-encoder/turbo-w4a4-sm75-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/turbo-w4a4-sm75-1mp.json",
+    "original_sha256": "cb5c3bf06f678228ec809a0fb21fc73d345a2407e98a9294cf6e3aa3660ecb5f",
+    "export": "cloud/kaggle-t4-local-encoder/turbo-w4a4-sm75-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/turbo-w4a4-stock-1mp-graph.json",
+    "original_sha256": "c942236c458845241ad7d37e06d181be2a48d9b6909702e04ec904323657ed9a",
+    "export": "cloud/kaggle-t4-local-encoder/turbo-w4a4-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-local-encoder-results/cloud_turbo_local_encoder/turbo-w4a4-stock-1mp.json",
+    "original_sha256": "d476504c953e971911379f2a2a9308b0e62221e43d9a1cd97e669002a8d91937",
+    "export": "cloud/kaggle-t4-local-encoder/turbo-w4a4-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/environment.json",
+    "original_sha256": "16f8fe437b7d526470a748721e75df24f9f89102125b9357d0093d9a823f834f",
+    "export": "cloud/colab-l4-v4/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/exact-turbo-weights.json",
+    "original_sha256": "82ad07c2224e7d67329758cd9c41e3de2582047421d6d1802d9d1c6b9682498a",
+    "export": "cloud/colab-l4-v4/exact-turbo-weights.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/extra-status.json",
+    "original_sha256": "afe1ea34d4ebc469d159be45ed493e54ae00c1d15f405353c1f3afc6fba02322",
+    "export": "cloud/colab-l4-v4/extra-status.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/summary.json",
+    "original_sha256": "ea09c9ae2c295b6f15e45d9c83bea7d74f29adacff58c61148332996cd2e8db0",
+    "export": "cloud/colab-l4-v4/summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/turbo-encoder-tensor-hashes.json",
+    "original_sha256": "9d62a1c82ee87db8900e63a7171cde5d88192e4869b9a3b00a1b54a6c89b23de",
+    "export": "cloud/colab-l4-v4/turbo-encoder-tensor-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/turbo-encoder.json",
+    "original_sha256": "ffa809b62b48af9e20583667849c79e755f1f208a98b5845e5a1e4b43bde7375",
+    "export": "cloud/colab-l4-v4/turbo-encoder.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/turbo-int8-stock-1mp-graph.json",
+    "original_sha256": "cca2819688115a2ee702a65d60a34ba614e96727b6c3ec93b3417e45de5d1023",
+    "export": "cloud/colab-l4-v4/turbo-int8-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/turbo-int8-stock-1mp.json",
+    "original_sha256": "eb7d8ed072fe2745e64c03446b0f6ccd9d58685f6ce4d029a94404f6f533ffda",
+    "export": "cloud/colab-l4-v4/turbo-int8-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/turbo-w4a4-stock-1mp-graph.json",
+    "original_sha256": "aeb4fcb0044c21135071094f0a56f9837627a8e604368125bdabf1b404ed5e6b",
+    "export": "cloud/colab-l4-v4/turbo-w4a4-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/turbo-w4a4-stock-1mp.json",
+    "original_sha256": "e14fd5e44bbd53daf059c96e40933d8509b45ac22a020f6f9ee421069b64b5c9",
+    "export": "cloud/colab-l4-v4/turbo-w4a4-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/turbo-w4a4-stock-2mp-graph.json",
+    "original_sha256": "310304f61dfbccab62538f0eca67f3a2c4fe3aaf3b0ca399b01f141bffae471c",
+    "export": "cloud/colab-l4-v4/turbo-w4a4-stock-2mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/turbo-w4a4-stock-2mp.json",
+    "original_sha256": "3ff1b3d7946e3ecef490f66d1cb7d624ee2e7f24ca9c8bc2c80d0b15f7a911d9",
+    "export": "cloud/colab-l4-v4/turbo-w4a4-stock-2mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/turbo-w4a4-stock-3mp-graph.json",
+    "original_sha256": "85f26ccee8d3e2f081f06125f3630a55f042176afaa530e34a89d1ceea1b6d75",
+    "export": "cloud/colab-l4-v4/turbo-w4a4-stock-3mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-turbo/turbo-w4a4-stock-3mp.json",
+    "original_sha256": "621f4ffc040f0d72b227f4ff39ab6ef5bff95d35688088ea993f902b557f06c3",
+    "export": "cloud/colab-l4-v4/turbo-w4a4-stock-3mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-native-bf16/bf16-native-stock-1mp-graph.json",
+    "original_sha256": "bda16b221415e54dac11ba470232d30609ad80b9c7297f3ce7fd279e485ce746",
+    "export": "cloud/colab-l4-native-bf16/bf16-native-stock-1mp-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-native-bf16/bf16-native-stock-1mp.json",
+    "original_sha256": "edd6de79870cbb48f904d5a699c3d49f793c97daa058fcdf45c6b79346608ba7",
+    "export": "cloud/colab-l4-native-bf16/bf16-native-stock-1mp.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-native-bf16/environment.json",
+    "original_sha256": "932f4ba0cd792a178276f1584fd19023f63e3114000428d618673cb46fd5536f",
+    "export": "cloud/colab-l4-native-bf16/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-native-bf16/extra-status.json",
+    "original_sha256": "afe1ea34d4ebc469d159be45ed493e54ae00c1d15f405353c1f3afc6fba02322",
+    "export": "cloud/colab-l4-native-bf16/extra-status.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-l4-native-bf16/summary.json",
+    "original_sha256": "1b965501ac48f6f5084834a92092ec81a6f28176fe011659eb5a991ced1aaccc",
+    "export": "cloud/colab-l4-native-bf16/summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/environment.json",
+    "original_sha256": "5a5f73530d31f28e4e11b1e97293896602a4c01b7a1afebd632a6d7c9f040ed1",
+    "export": "cloud/kaggle-t4-wan-raw/environment.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/raw-validation-summary.json",
+    "original_sha256": "11c187feaa314045bd0809c2afd57af9f5ce257ad909f2498812d539dff023da",
+    "export": "cloud/kaggle-t4-wan-raw/raw-validation-summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-fp8-sm75-graph.json",
+    "original_sha256": "45eba515ab5ddf6b4a1b850a12f94d5328505e68e71f7c12749d189e345904ae",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-fp8-sm75-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-fp8-sm75-hashes.json",
+    "original_sha256": "f5dc4c0c25f17d83b577c8384faa2d97449d63f833589708f5200637ea8e8c2b",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-fp8-sm75-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-fp8-sm75-tensors.jsonl",
+    "original_sha256": "b4f716eec567d2d15a23598af3a613a5d248390ae1ed6d02e511d1b00c6599a9",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-fp8-sm75-tensors.jsonl",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-fp8-sm75.json",
+    "original_sha256": "946cd098293933d0c66c430f72da71b5151dd6c8eaeb064668333a44ef9bf59d",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-fp8-sm75.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-fp8-stock-graph.json",
+    "original_sha256": "b3287ab59e64635f06adc702079d45a2d893c5eb2362bcdf3be656406ce1355c",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-fp8-stock-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-fp8-stock-hashes.json",
+    "original_sha256": "adfe88f79520f557a77584d0e06418176e1735692746b25427ba83c7df388d44",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-fp8-stock-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-fp8-stock-tensors.jsonl",
+    "original_sha256": "b4f716eec567d2d15a23598af3a613a5d248390ae1ed6d02e511d1b00c6599a9",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-fp8-stock-tensors.jsonl",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-fp8-stock.json",
+    "original_sha256": "e9b1be6f5da9de78ee434558aee5f97749ea2587d7ea3e2608ebcf782fe86f51",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-fp8-stock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-int8-sm75-graph.json",
+    "original_sha256": "9b3c87d80b78f1d0ecc88a7f0a23ca3ac627dc3fc9de5d7cc4208ba2a7601ca4",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-int8-sm75-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-int8-sm75-hashes.json",
+    "original_sha256": "25c246a843f9e660c47a7da8defc83ee53245841548c28f4e538afe4af22f1c9",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-int8-sm75-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-int8-sm75-tensors.jsonl",
+    "original_sha256": "d010d21172e315a2109fa61ff994fc4ef5e8942bf9c5381a90a40ff1041aa705",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-int8-sm75-tensors.jsonl",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-int8-sm75.json",
+    "original_sha256": "c3be8b818fd02ec2d05c707f5e2babadb1dba667a0559452cdfb6a14a00b9a42",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-int8-sm75.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-int8-stock-graph.json",
+    "original_sha256": "6a107d017e56222485e6531ef4862167ae43675976365ea3a3154267025054e3",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-int8-stock-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-int8-stock-hashes.json",
+    "original_sha256": "25c246a843f9e660c47a7da8defc83ee53245841548c28f4e538afe4af22f1c9",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-int8-stock-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-int8-stock-tensors.jsonl",
+    "original_sha256": "d010d21172e315a2109fa61ff994fc4ef5e8942bf9c5381a90a40ff1041aa705",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-int8-stock-tensors.jsonl",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-5b-int8-stock.json",
+    "original_sha256": "af63dffa1495bd3f596a8a3becf79c888a7462ea6b02bc03570c3277fd7e55f1",
+    "export": "cloud/kaggle-t4-wan-raw/wan-5b-int8-stock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-a14b-sm75-graph.json",
+    "original_sha256": "00b520b8f31a186a2522f6635f9892585c8ace032e93e8b03916377440506c88",
+    "export": "cloud/kaggle-t4-wan-raw/wan-a14b-sm75-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-a14b-sm75-hashes.json",
+    "original_sha256": "60992245165f48fd60e7cb30c1c6eaac9731916afeee4fdb015c68248e999691",
+    "export": "cloud/kaggle-t4-wan-raw/wan-a14b-sm75-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-a14b-sm75-tensors.jsonl",
+    "original_sha256": "334e236b9a6a8102816773aa0b3e11a15dc70a4c7782750929389b0e01deba92",
+    "export": "cloud/kaggle-t4-wan-raw/wan-a14b-sm75-tensors.jsonl",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-a14b-sm75.json",
+    "original_sha256": "de408edd8a4634405b9fd14b9fcec9b9d65e724f3d378f5c8cf045beb524ae4c",
+    "export": "cloud/kaggle-t4-wan-raw/wan-a14b-sm75.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-a14b-stock-graph.json",
+    "original_sha256": "6c961db892b08f80d0396f49675b2f327a859dbfb7358f99df13277726fd054d",
+    "export": "cloud/kaggle-t4-wan-raw/wan-a14b-stock-graph.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-a14b-stock-hashes.json",
+    "original_sha256": "faeca794f41bbfcad4ca99b2ed18495c12be788708a2ee8eee1b6ce4b56b5277",
+    "export": "cloud/kaggle-t4-wan-raw/wan-a14b-stock-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-a14b-stock-tensors.jsonl",
+    "original_sha256": "334e236b9a6a8102816773aa0b3e11a15dc70a4c7782750929389b0e01deba92",
+    "export": "cloud/kaggle-t4-wan-raw/wan-a14b-stock-tensors.jsonl",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-a14b-stock.json",
+    "original_sha256": "b6b4a37c6505bb9611ffd8226a743c8d1a755794d0e7d2b6959d05fa01bab133",
+    "export": "cloud/kaggle-t4-wan-raw/wan-a14b-stock.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-int8-conversion.json",
+    "original_sha256": "f6029d2aaa3929a5cfc228594ccf76d7b1105bb1a3948cd650d39f266a10b7a3",
+    "export": "cloud/kaggle-t4-wan-raw/wan-int8-conversion.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/kaggle-wan-raw-results/cloud_wan_raw/wan-sources.json",
+    "original_sha256": "4e7508e0ad17fa89938d594d1a79e377b0357442d6bd22b38a2b994c13c96b96",
+    "export": "cloud/kaggle-t4-wan-raw/wan-sources.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/local-reference.json",
+    "original_sha256": "0b3ce65ef497f933348798fc1b68b9235e72b60bb617414098483f4870fca67b",
+    "export": "cloud/local-reference.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/local-kaggle-exact-pipeline.json",
+    "original_sha256": "db5984cb6db735f164f1bf43e6d4d86de31ad2fe6e883542a9a773c523a9e642",
+    "export": "cloud/local-kaggle-exact-pipeline.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/wan-media-verification.json",
+    "original_sha256": "560e8827ff11302aef79bfecf8915b58bbf1d423d877b6ff30fb3180cc7bad3f",
+    "export": "cloud/wan-media-verification.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/artifact-verification.json",
+    "original_sha256": "4719e947f1c8b49e77cdd3fea199720e02e9e2be69652a847c984c94524c6976",
+    "export": "cloud/artifact-verification.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/linux-portability-verification.json",
+    "original_sha256": "3ee1ed5920c7204541f3f6f0cac594cdde1e65d2c47c2bc998cc6a711649b23e",
+    "export": "cloud/linux-portability-verification.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan-diagnostic-partial.json",
+    "original_sha256": "e5cf821c51f66cf80a2f66c0c331569b356e46bb25db92d016d7d13c65265ccc",
+    "export": "cloud/colab-t4-wan-diagnostic/summary.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/colab-t4-wan-stock-a-hashes.json",
+    "original_sha256": "2a4cd6ebc110e95bfdc8bfe0d229661830ff73aeb3b5045e60fe3c9a44e63737",
+    "export": "cloud/colab-t4-wan-diagnostic/stock-a-hashes.json",
+    "filtered": false
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/cloud-measurements.json",
+    "original_sha256": "31e2949615de434215607f8cec876072db3b7754f88dbf9b7ae13c548a5d6379",
+    "export": "cloud-validation.json",
+    "filtered": true
+  },
+  {
+    "original": "runs/krea2-cloud-20261221/REPORT.en.md",
+    "original_sha256": "3dbd3339cf48447ad7873be2c4f68178d6d653b98111174e76508af9b70c12eb",
+    "export": "cloud-validation-20261221.md",
+    "filtered": true,
+    "export_ru": "cloud-validation-20261221.ru.md"
+  },
+  {
+    "source_id": "krea2-fast-sm75-20261224",
+    "original_sha256": "5319c2647e27b098d57d7fa45b1c0f0202dd5bfee938f3be812808b4a7a2f9a1",
+    "export": "krea2-fast-sm75-20261224.md",
+    "filtered": true,
+    "export_ru": "krea2-fast-sm75-20261224.ru.md"
+  }
+]

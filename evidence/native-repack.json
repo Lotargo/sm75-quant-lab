@@ -1,0 +1,46 @@
+[
+  {
+    "source": "moodyKrea2Mix_v40-Q8_CR.gguf",
+    "output": "moodyKrea2Mix_v40-INT8-ConvRot.safetensors",
+    "architecture": "krea2",
+    "int8_convrot_matrices": 256,
+    "tensors": 942,
+    "bytes": 13792143216,
+    "payload_sha256": "96918a2420c097a604e994a022ca4a899df1d4c18168934ff599428cdf855d2c",
+    "packing_seconds": 48.28,
+    "verification_seconds": 40.38
+  },
+  {
+    "source": "moodyAmateurMixFreeKrea2_1BackTo2K_fp8-Q8_CR.gguf",
+    "output": "moodyAmateurMixFreeKrea2_1BackTo2K-INT8-ConvRot.safetensors",
+    "architecture": "krea2",
+    "int8_convrot_matrices": 256,
+    "tensors": 942,
+    "bytes": 13792143216,
+    "payload_sha256": "d30fce79b0d5cde29307c116a2a829a12c5221954861f6b39816ed7cc605d450",
+    "packing_seconds": 48.0,
+    "verification_seconds": 41.01
+  },
+  {
+    "source": "Wan2_2-TI2V-5B-Turbo_fp8_e5m2-Q8_CR.gguf",
+    "output": "Wan2_2-TI2V-5B-Turbo-INT8-ConvRot.safetensors",
+    "architecture": "wan",
+    "int8_convrot_matrices": 306,
+    "tensors": 1438,
+    "bytes": 5012934896,
+    "payload_sha256": "8eac6a4685028bf65119e899841182d3c340b1dce5fc946f8b61b0d0b56a1a68",
+    "packing_seconds": 17.95,
+    "verification_seconds": 14.57
+  },
+  {
+    "source": "Krea2Turbo18plusv4-Q8_CR.gguf",
+    "output": "Krea2Turbo18plusv4-INT8-ConvRot.safetensors",
+    "architecture": "krea2",
+    "int8_convrot_matrices": 256,
+    "tensors": 942,
+    "bytes": 13792143216,
+    "payload_sha256": "4e57b19ab835dbe247365c2a0d4f26147500a4eaacbb2d66501cc590561df89f",
+    "packing_seconds": 48.01,
+    "verification_seconds": 44.78
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "BASE": {
+    "file": "Krea2Turbo18plusv4-W4A4-ConvRot-from-F32.safetensors",
+    "cold_s": 25.456,
+    "warm_samples": 4,
+    "median_s": 16.7545,
+    "sampler_median_s": 16.1695,
+    "min_s": 16.7,
+    "max_s": 16.834,
+    "max_C": 65.0,
+    "peak_MiB": 7649.0
+  },
+  "FUSED": {
+    "file": "Krea2Turbo18plusv4-W4A4-ConvRot-from-F32.safetensors",
+    "cold_s": 21.133,
+    "warm_samples": 4,
+    "median_s": 16.491,
+    "sampler_median_s": 15.8765,
+    "min_s": 16.391,
+    "max_s": 16.693,
+    "max_C": 68.0,
+    "peak_MiB": 7522.0
+  },
+  "ROTATE": {
+    "file": "Krea2Turbo18plusv4-W4A4-ConvRot-from-F32.safetensors",
+    "cold_s": 20.087,
+    "warm_samples": 4,
+    "median_s": 15.724,
+    "sampler_median_s": 15.1245,
+    "min_s": 15.576,
+    "max_s": 15.961,
+    "max_C": 68.0,
+    "peak_MiB": 7537.0
+  }
+}

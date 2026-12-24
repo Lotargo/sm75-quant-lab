@@ -1,0 +1,203 @@
+{
+  "device": "NVIDIA GeForce RTX 2070 Super",
+  "torch": "2.13.0+cu130",
+  "model": "qwen_image_vae.safetensors",
+  "dtype": "torch.float16",
+  "image": "FP16-22001_00001_.png",
+  "shape": [
+    896,
+    1152
+  ],
+  "cudnn_benchmark": false,
+  "methods": {
+    "baseline": {
+      "setup_seconds": 0.00091,
+      "first_encode_seconds": 0.23818,
+      "first_decode_seconds": 0.37626,
+      "encode": {
+        "runs_seconds": [
+          0.24103,
+          0.24133,
+          0.24076
+        ],
+        "median_seconds": 0.24103,
+        "peak_allocated_MiB": 1198.24
+      },
+      "decode": {
+        "runs_seconds": [
+          0.37755,
+          0.37326,
+          0.37332
+        ],
+        "median_seconds": 0.37332,
+        "peak_allocated_MiB": 1493.73
+      },
+      "latent_diff": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "max_abs": 0.0,
+        "psnr_db": null,
+        "relative_rmse": 0.0
+      },
+      "pixel_diff": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "max_abs": 0.0,
+        "psnr_db": null,
+        "relative_rmse": 0.0
+      }
+    },
+    "conv3d_channels_last": {
+      "setup_seconds": 0.00445,
+      "first_encode_seconds": 0.27556,
+      "first_decode_seconds": 0.38694,
+      "encode": {
+        "runs_seconds": [
+          0.26927,
+          0.27237,
+          0.2715
+        ],
+        "median_seconds": 0.2715,
+        "peak_allocated_MiB": 1007.95
+      },
+      "decode": {
+        "runs_seconds": [
+          0.38971,
+          0.38806,
+          0.38151
+        ],
+        "median_seconds": 0.38806,
+        "peak_allocated_MiB": 1302.75
+      },
+      "latent_diff": {
+        "mae": 0.00018535951676312834,
+        "rmse": 0.0004123773269853744,
+        "max_abs": 0.00390625,
+        "psnr_db": null,
+        "relative_rmse": 0.0003788188814351856
+      },
+      "pixel_diff": {
+        "mae": 4.255733801983297e-05,
+        "rmse": 0.00012055603021241237,
+        "max_abs": 0.01153564453125,
+        "psnr_db": 78.37622122668022,
+        "relative_rmse": 0.0002383673406609353
+      }
+    },
+    "conv2d_contiguous": {
+      "setup_seconds": 0.00875,
+      "first_encode_seconds": 0.23661,
+      "first_decode_seconds": 0.37876,
+      "encode": {
+        "runs_seconds": [
+          0.23576,
+          0.23797,
+          0.23536
+        ],
+        "median_seconds": 0.23576,
+        "peak_allocated_MiB": 1276.4
+      },
+      "decode": {
+        "runs_seconds": [
+          0.38026,
+          0.38043,
+          0.37921
+        ],
+        "median_seconds": 0.38026,
+        "peak_allocated_MiB": 1572.04
+      },
+      "latent_diff": {
+        "mae": 0.00021022128930781037,
+        "rmse": 0.0004412970431901938,
+        "max_abs": 0.00390625,
+        "psnr_db": null,
+        "relative_rmse": 0.0004053851687338112
+      },
+      "pixel_diff": {
+        "mae": 7.853902206989005e-05,
+        "rmse": 0.00023842205849731272,
+        "max_abs": 0.020721435546875,
+        "psnr_db": 72.4530713342997,
+        "relative_rmse": 0.00047141592120092054
+      }
+    },
+    "conv2d_channels_last": {
+      "setup_seconds": 0.00581,
+      "first_encode_seconds": 0.2696,
+      "first_decode_seconds": 0.39325,
+      "encode": {
+        "runs_seconds": [
+          0.26091,
+          0.26698,
+          0.26742
+        ],
+        "median_seconds": 0.26698,
+        "peak_allocated_MiB": 1085.84
+      },
+      "decode": {
+        "runs_seconds": [
+          0.37601,
+          0.38001,
+          0.38242
+        ],
+        "median_seconds": 0.38001,
+        "peak_allocated_MiB": 1381.64
+      },
+      "latent_diff": {
+        "mae": 0.00021012754586990923,
+        "rmse": 0.00044288157092186106,
+        "max_abs": 0.00390625,
+        "psnr_db": null,
+        "relative_rmse": 0.0004068407507545329
+      },
+      "pixel_diff": {
+        "mae": 7.918087067082524e-05,
+        "rmse": 0.00024516627237378716,
+        "max_abs": 0.0269775390625,
+        "psnr_db": 72.21078552234262,
+        "relative_rmse": 0.00048475080228278176
+      }
+    },
+    "baseline_repeat": {
+      "setup_seconds": 0.00147,
+      "first_encode_seconds": 0.23911,
+      "first_decode_seconds": 0.37606,
+      "encode": {
+        "runs_seconds": [
+          0.2434,
+          0.24105,
+          0.24367
+        ],
+        "median_seconds": 0.2434,
+        "peak_allocated_MiB": 1198.03
+      },
+      "decode": {
+        "runs_seconds": [
+          0.37616,
+          0.37387,
+          0.38112
+        ],
+        "median_seconds": 0.37616,
+        "peak_allocated_MiB": 1493.11
+      },
+      "latent_diff": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "max_abs": 0.0,
+        "psnr_db": null,
+        "relative_rmse": 0.0
+      },
+      "pixel_diff": {
+        "mae": 0.0,
+        "rmse": 0.0,
+        "max_abs": 0.0,
+        "psnr_db": null,
+        "relative_rmse": 0.0
+      }
+    }
+  },
+  "initial_baseline": {
+    "encode_seconds": 0.81603,
+    "decode_seconds": 0.39625
+  }
+}

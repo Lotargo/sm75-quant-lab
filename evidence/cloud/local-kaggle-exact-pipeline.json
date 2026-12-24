@@ -1,0 +1,75 @@
+{
+  "diffusion_sha256": "604ccdfc6fd287daffb3b5c19aa8ba88505b6e579196be2d22aa3d36d6fe5841",
+  "encoder_sha256": "f47bfb87df4a36ef2ab8cf635e1121bdd6b5c24c3ef80054d5b77cceb667c084",
+  "vae_sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+  "pairs": {
+    "stock": [
+      {
+        "seed": 26000,
+        "local_rgb_sha256": "51fb407fbdcbba5473d8352ae76bcf282f9fae2be5bb7751e2e4b6d41dc4dfcf",
+        "kaggle_rgb_sha256": "51a8fa94002073c4d63a894439b80bdee27929ddaa96bd0ed8cb4900b9fad93b",
+        "rgb_exact": false,
+        "mean_abs_rgb_0_255": 6.96612064422123,
+        "max_abs_rgb_0_255": 194
+      },
+      {
+        "seed": 26011,
+        "local_rgb_sha256": "0718e33d6a001ee0b381fcd1a09cf08d07963b6432257a3676701545c976f777",
+        "kaggle_rgb_sha256": "2968ec742d6aa6085af866e8e2c8ef4c41e98b21b65ce8c2dec2ad4dc9c208f7",
+        "rgb_exact": false,
+        "mean_abs_rgb_0_255": 18.84216792999752,
+        "max_abs_rgb_0_255": 234
+      },
+      {
+        "seed": 26012,
+        "local_rgb_sha256": "2856cdf19ee6dbb2151d8215a0bdd9d2872439f12650f9c1e0e9d753f65e2ad6",
+        "kaggle_rgb_sha256": "7e020f48e0246aa90214007edfcf13f27c05f1332ef5733e17d64c5e5526ffc7",
+        "rgb_exact": false,
+        "mean_abs_rgb_0_255": 17.155732008515212,
+        "max_abs_rgb_0_255": 228
+      },
+      {
+        "seed": 26013,
+        "local_rgb_sha256": "38c4b1c038998c541211be9b2d427bb4e292042013b49d625f7500a548efadd6",
+        "kaggle_rgb_sha256": "4265cb25b7fe06168cf21eb3cd509ff6a0c7194161aaa656c8ef16e71e429881",
+        "rgb_exact": false,
+        "mean_abs_rgb_0_255": 13.577610237888559,
+        "max_abs_rgb_0_255": 226
+      }
+    ],
+    "sm75": [
+      {
+        "seed": 26000,
+        "local_rgb_sha256": "51fb407fbdcbba5473d8352ae76bcf282f9fae2be5bb7751e2e4b6d41dc4dfcf",
+        "kaggle_rgb_sha256": "51a8fa94002073c4d63a894439b80bdee27929ddaa96bd0ed8cb4900b9fad93b",
+        "rgb_exact": false,
+        "mean_abs_rgb_0_255": 6.96612064422123,
+        "max_abs_rgb_0_255": 194
+      },
+      {
+        "seed": 26011,
+        "local_rgb_sha256": "0718e33d6a001ee0b381fcd1a09cf08d07963b6432257a3676701545c976f777",
+        "kaggle_rgb_sha256": "2968ec742d6aa6085af866e8e2c8ef4c41e98b21b65ce8c2dec2ad4dc9c208f7",
+        "rgb_exact": false,
+        "mean_abs_rgb_0_255": 18.84216792999752,
+        "max_abs_rgb_0_255": 234
+      },
+      {
+        "seed": 26012,
+        "local_rgb_sha256": "2856cdf19ee6dbb2151d8215a0bdd9d2872439f12650f9c1e0e9d753f65e2ad6",
+        "kaggle_rgb_sha256": "7e020f48e0246aa90214007edfcf13f27c05f1332ef5733e17d64c5e5526ffc7",
+        "rgb_exact": false,
+        "mean_abs_rgb_0_255": 17.155732008515212,
+        "max_abs_rgb_0_255": 228
+      },
+      {
+        "seed": 26013,
+        "local_rgb_sha256": "38c4b1c038998c541211be9b2d427bb4e292042013b49d625f7500a548efadd6",
+        "kaggle_rgb_sha256": "4265cb25b7fe06168cf21eb3cd509ff6a0c7194161aaa656c8ef16e71e429881",
+        "rgb_exact": false,
+        "mean_abs_rgb_0_255": 13.577610237888559,
+        "max_abs_rgb_0_255": 226
+      }
+    ]
+  }
+}

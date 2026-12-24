@@ -1,0 +1,69 @@
+[
+  {
+    "source_tensors": 942,
+    "model_tensors": 430,
+    "gguf_tensors": 686,
+    "architecture": "krea2",
+    "native_int8_matrices": 256,
+    "payload_types": {
+      "F32": 174,
+      "I8": 256
+    },
+    "scaled_fp8_matrices_checked": 256,
+    "max_sample_code_delta": 1,
+    "max_sample_scale_relative_error": 3.693128576287563e-07,
+    "source": "moodyKrea2Mix_v40.safetensors",
+    "output": "moodyKrea2Mix_v40-Q8_CR.gguf",
+    "bytes": 13792111776,
+    "conversion_seconds": 181.76,
+    "verification_seconds": 4.4,
+    "device": "cpu",
+    "wan_preserve_nd_shapes": false,
+    "found_in_dynamic_loader": true
+  },
+  {
+    "source_tensors": 878,
+    "model_tensors": 430,
+    "gguf_tensors": 686,
+    "architecture": "krea2",
+    "native_int8_matrices": 256,
+    "payload_types": {
+      "F32": 174,
+      "I8": 256
+    },
+    "scaled_fp8_matrices_checked": 224,
+    "max_sample_code_delta": 1,
+    "max_sample_scale_relative_error": 5.776697662440711e-07,
+    "source": "moodyAmateurMixFreeKrea2_1BackTo2K_fp8.safetensors",
+    "output": "moodyAmateurMixFreeKrea2_1BackTo2K_fp8-Q8_CR.gguf",
+    "bytes": 13792111776,
+    "conversion_seconds": 172.63,
+    "verification_seconds": 1.37,
+    "device": "cpu",
+    "wan_preserve_nd_shapes": false,
+    "found_in_dynamic_loader": true
+  },
+  {
+    "source_tensors": 826,
+    "model_tensors": 826,
+    "gguf_tensors": 1132,
+    "architecture": "wan",
+    "native_int8_matrices": 306,
+    "payload_types": {
+      "F32": 519,
+      "I8": 306,
+      "F16": 1
+    },
+    "scaled_fp8_matrices_checked": 0,
+    "max_sample_code_delta": 0,
+    "max_sample_scale_relative_error": 0.0,
+    "source": "Wan2_2-TI2V-5B-Turbo_fp8_e5m2.safetensors",
+    "output": "Wan2_2-TI2V-5B-Turbo_fp8_e5m2-Q8_CR.gguf",
+    "bytes": 5012887616,
+    "conversion_seconds": 62.24,
+    "verification_seconds": 0.94,
+    "device": "cpu",
+    "wan_preserve_nd_shapes": true,
+    "found_in_dynamic_loader": true
+  }
+]

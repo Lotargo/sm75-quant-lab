@@ -1,0 +1,12 @@
+{
+  "turbo-w4a4": {
+    "name": "Krea2Turbo18plusv4-W4A4-ConvRot-from-F32.safetensors",
+    "size": 7542884784,
+    "sha256": "604ccdfc6fd287daffb3b5c19aa8ba88505b6e579196be2d22aa3d36d6fe5841"
+  },
+  "turbo-int8": {
+    "name": "Krea2Turbo18plusv4-INT8-ConvRot.safetensors",
+    "size": 13792143216,
+    "sha256": "9d5e522fe84e20ffcad4aed8a9a950055611674bafa2f522738a9ac1faba1930"
+  }
+}

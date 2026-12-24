@@ -1,0 +1,323 @@
+{
+  "colab-t4-base": {
+    "bf16-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "fp8-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "int8-sm75": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "int8-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "w4a4-sm75": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    },
+    "w4a4-stock": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    }
+  },
+  "kaggle-base-results\\cloud_results": {
+    "bf16-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "fp8-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "int8-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "w4a4-stock": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    }
+  },
+  "kaggle-recheck-results\\cloud_results": {
+    "int8-sm75": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "int8-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "w4a4-sm75": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    },
+    "w4a4-stock": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    }
+  },
+  "colab-t4-wan": {
+    "wan-5b-fp8-sm75": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    },
+    "wan-5b-fp8-stock": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    },
+    "wan-5b-int8-sm75": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    },
+    "wan-5b-int8-stock": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    },
+    "wan-a14b-sm75": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    },
+    "wan-a14b-stock": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    }
+  },
+  "kaggle-extra-results\\cloud_extra": {
+    "turbo-int8-sm75": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "turbo-int8-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "turbo-w4a4-sm75": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    },
+    "turbo-w4a4-stock": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    },
+    "wan-5b-fp8-sm75": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    },
+    "wan-5b-fp8-stock": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    },
+    "wan-5b-int8-sm75": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    },
+    "wan-5b-int8-stock": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    },
+    "wan-a14b-sm75": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    },
+    "wan-a14b-stock": {
+      "media_type": "videos",
+      "expected": 2,
+      "present": 2,
+      "decoded_exact": 2,
+      "complete_match": true
+    }
+  },
+  "colab-t4-turbo": {
+    "turbo-int8-sm75": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "turbo-int8-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "turbo-w4a4-sm75": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    },
+    "turbo-w4a4-stock": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    }
+  },
+  "colab-l4-base": {
+    "bf16-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "fp8-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "int8-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "w4a4-stock": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    }
+  },
+  "kaggle-local-encoder-results\\cloud_turbo_local_encoder": {
+    "turbo-w4a4-sm75": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "turbo-w4a4-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    }
+  },
+  "colab-l4-turbo": {
+    "turbo-int8-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    },
+    "turbo-w4a4-stock": {
+      "media_type": "images",
+      "expected": 6,
+      "present": 6,
+      "decoded_exact": 6,
+      "complete_match": true
+    }
+  },
+  "colab-l4-native-bf16": {
+    "bf16-native-stock": {
+      "media_type": "images",
+      "expected": 4,
+      "present": 4,
+      "decoded_exact": 4,
+      "complete_match": true
+    }
+  }
+}

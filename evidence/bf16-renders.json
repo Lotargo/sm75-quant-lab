@@ -1,0 +1,86 @@
+{
+  "runs": [
+    {
+      "mode": "BF16",
+      "stage": "cold",
+      "scene": "portrait",
+      "seed": 26000,
+      "steps": 8,
+      "warmup": true,
+      "job_seconds": 26.224,
+      "sampler_seconds": 19.334,
+      "cached_nodes": []
+    },
+    {
+      "mode": "BF16",
+      "stage": "warm",
+      "scene": "portrait",
+      "seed": 26001,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 16.837,
+      "sampler_seconds": 16.232,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "BF16",
+      "stage": "warm",
+      "scene": "portrait",
+      "seed": 26002,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 17.53,
+      "sampler_seconds": 16.937,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "BF16",
+      "stage": "changed",
+      "scene": "station",
+      "seed": 26003,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 19.912,
+      "sampler_seconds": 16.508,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "mode": "BF16",
+      "stage": "warm",
+      "scene": "station",
+      "seed": 26004,
+      "steps": 8,
+      "warmup": false,
+      "job_seconds": 17.336,
+      "sampler_seconds": 16.72,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  ]
+}

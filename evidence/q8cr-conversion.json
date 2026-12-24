@@ -1,0 +1,31 @@
+[
+  {
+    "quant": "Q8_CR",
+    "file": "Krea2Turbo18plusv4-Q8_CR.gguf",
+    "bytes": 13792111776,
+    "seconds": 104.34,
+    "tensor_types": {
+      "I8": 256,
+      "F32": 430
+    },
+    "quant_metadata": {
+      "int8_tensorwise": 256
+    }
+  },
+  {
+    "quant": "Q4_CR_L",
+    "file": "Krea2Turbo18plusv4-Q4_CR_L.gguf",
+    "bytes": 7539252992,
+    "seconds": 416.57,
+    "seconds_source": "conversion log timestamps (CPU retry)",
+    "tensor_types": {
+      "I8": 256,
+      "F16": 256,
+      "F32": 174
+    },
+    "quant_metadata": {
+      "('int4_cr', 'w4a8')": 256
+    },
+    "device": "cpu"
+  }
+]

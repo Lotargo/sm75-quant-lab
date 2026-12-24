@@ -1,0 +1,12 @@
+{
+  "source": "qwen3vl_4b_fp8_scaled.safetensors",
+  "output": "qwen3vl_4b-INT8-ConvRot.safetensors",
+  "bytes": 5246903200,
+  "native_int8_matrices": 252,
+  "unchanged_tensors": 461,
+  "vision_tensors_copied_exactly": 315,
+  "max_sample_code_delta": 0,
+  "max_sample_scale_relative_error": 3.8534250279553817e-07,
+  "all_tensor_payloads_sha256_verified": true,
+  "elapsed_seconds": 67.96
+}

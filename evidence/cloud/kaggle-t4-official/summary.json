@@ -1,0 +1,94 @@
+{
+  "errors": {
+    "w4a4-sm75": "SM75 extension did not initialize",
+    "int8-sm75": "SM75 extension did not initialize"
+  },
+  "cases": {
+    "bf16-stock-1mp": {
+      "times": [
+        173.3678,
+        54.5324,
+        54.2948,
+        54.6241
+      ],
+      "first_s": 173.3678,
+      "warm_median_s": 54.5324,
+      "rgb_sha256": [
+        "0b859ba15b3ce365d806489e61fc2a0069a47e72934856bc98cdd5767f249893",
+        "50d0639301b79ca30a6ad014ab119d7bc3b84b200c510a962312fb90f367a14a",
+        "b2fb9e67ef1b89ca746ddf0ee4d015346758d854fa056c9bda1215d4cf1bcd39",
+        "884d26c5b316060f6c24acdb2bc740278815fc7be7d38303207406ea40f0d392"
+      ]
+    },
+    "fp8-stock-1mp": {
+      "times": [
+        110.72,
+        54.7361,
+        54.9938,
+        55.214
+      ],
+      "first_s": 110.72,
+      "warm_median_s": 54.9938,
+      "rgb_sha256": [
+        "80fc1e028159262bf156616d7acbed1b4b1025052acf29d498e6d12ba81c5ecf",
+        "a03456fe9d1a2d0372a5b885f9a0f68bf6cca35985b022b2a67fc2c8da09776d",
+        "6a022ee32e1770f6776cf4b4c64d00bde7cd2e3c71a397cda259466ac3419ea1",
+        "aef7e18e97b9481e01e4cbcb4b360a8c8b5632ef058ad52ac19cc0aa2219d83f"
+      ]
+    },
+    "int8-stock-1mp": {
+      "times": [
+        89.0843,
+        40.4528,
+        41.7251,
+        41.0069
+      ],
+      "first_s": 89.0843,
+      "warm_median_s": 41.0069,
+      "rgb_sha256": [
+        "ea867464d8d5e0778aaa52a4099e20f411866867c30a82008ba3d7f1e8326a7b",
+        "50dc3be64994cade88602e0f62a8812cbabffbd0c7c1108839cc67608c8b82d4",
+        "faef75490ac3b7c0269767f652b51f98dc9a6e7e5bffffc18fc8cf031e549153",
+        "7746256e1ab8b0916041dde9c266d797745b1392148fed4b647a6a562b8fef85"
+      ]
+    },
+    "w4a4-stock-1mp": {
+      "times": [
+        61.2691,
+        24.9176,
+        27.0808,
+        27.5667
+      ],
+      "first_s": 61.2691,
+      "warm_median_s": 27.0808,
+      "rgb_sha256": [
+        "5e3dde87de3234dd77080e9f35541c3f06e031054f19a0ec7501376c992a6c69",
+        "9d0e1100ac74619d26323d674b6cad71bfc23ec903c9e52ebc56608e0303c600",
+        "fdde7b370eb6162020827fdad34df3a3b4cac1d185846ab94943fe7a9e75fd9c",
+        "d080da4abf07282d72b8039260bc00439f8cb456f50973796029525707c6a7df"
+      ]
+    },
+    "w4a4-stock-2mp": {
+      "times": [
+        66.58
+      ],
+      "first_s": 66.58,
+      "warm_median_s": null,
+      "rgb_sha256": [
+        "2d443873487c6ef82847ca625c54537ead857f9a40e307fc6902ec28e38232d3"
+      ]
+    },
+    "w4a4-stock-3mp": {
+      "times": [
+        121.7084
+      ],
+      "first_s": 121.7084,
+      "warm_median_s": null,
+      "rgb_sha256": [
+        "e7d34817edd1d271597930ef26718c96a5b7840d47828f6400f98cf241d802eb"
+      ]
+    }
+  },
+  "kernel_pairs": {},
+  "complete": true
+}

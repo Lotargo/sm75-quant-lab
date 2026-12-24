@@ -1,0 +1,220 @@
+{
+  "parameters": {
+    "width": 896,
+    "height": 1152,
+    "steps": 8,
+    "warmup_steps": 4,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "seeds": [
+      22001,
+      22002
+    ],
+    "lora": false
+  },
+  "variants": {
+    "FP16": {
+      "file": "Krea2Turbo18plusv4-FP16.safetensors",
+      "loader": "UNETLoader",
+      "median_sampler_seconds": 46.821,
+      "median_step_seconds": 5.853,
+      "median_job_seconds": 47.552,
+      "runs": [
+        {
+          "seed": 22000,
+          "steps": 4,
+          "warmup": true,
+          "job_seconds": 41.002,
+          "sampler_seconds": 34.736,
+          "cached_nodes": []
+        },
+        {
+          "seed": 22001,
+          "steps": 8,
+          "warmup": false,
+          "job_seconds": 47.4,
+          "sampler_seconds": 46.661,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "seed": 22002,
+          "steps": 8,
+          "warmup": false,
+          "job_seconds": 47.704,
+          "sampler_seconds": 46.981,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      ]
+    },
+    "Q8_0": {
+      "file": "Krea2Turbo18plusv4-q8_0.gguf",
+      "loader": "UnetLoaderGGUFDynamicVRAM",
+      "median_sampler_seconds": 44.46,
+      "median_step_seconds": 5.558,
+      "median_job_seconds": 45.206,
+      "runs": [
+        {
+          "seed": 22000,
+          "steps": 4,
+          "warmup": true,
+          "job_seconds": 34.668,
+          "sampler_seconds": 28.61,
+          "cached_nodes": []
+        },
+        {
+          "seed": 22001,
+          "steps": 8,
+          "warmup": false,
+          "job_seconds": 44.544,
+          "sampler_seconds": 43.885,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "seed": 22002,
+          "steps": 8,
+          "warmup": false,
+          "job_seconds": 45.868,
+          "sampler_seconds": 45.036,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      ]
+    },
+    "Q2_K": {
+      "file": "Krea2Turbo18plusv4-q2_k.gguf",
+      "loader": "UnetLoaderGGUFDynamicVRAM",
+      "median_sampler_seconds": 45.111,
+      "median_step_seconds": 5.639,
+      "median_job_seconds": 45.797,
+      "runs": [
+        {
+          "seed": 22000,
+          "steps": 4,
+          "warmup": true,
+          "job_seconds": 29.992,
+          "sampler_seconds": 24.011,
+          "cached_nodes": []
+        },
+        {
+          "seed": 22001,
+          "steps": 8,
+          "warmup": false,
+          "job_seconds": 45.654,
+          "sampler_seconds": 44.967,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "seed": 22002,
+          "steps": 8,
+          "warmup": false,
+          "job_seconds": 45.939,
+          "sampler_seconds": 45.256,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      ]
+    },
+    "Q8_CR": {
+      "file": "Krea2Turbo18plusv4-Q8_CR.gguf",
+      "loader": "UnetLoaderGGUFDynamicVRAM",
+      "median_sampler_seconds": 24.49,
+      "median_step_seconds": 3.061,
+      "median_job_seconds": 25.279,
+      "runs": [
+        {
+          "seed": 22000,
+          "steps": 4,
+          "warmup": true,
+          "job_seconds": 24.274,
+          "sampler_seconds": 19.389,
+          "cached_nodes": []
+        },
+        {
+          "seed": 22001,
+          "steps": 8,
+          "warmup": false,
+          "job_seconds": 25.54,
+          "sampler_seconds": 24.796,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "seed": 22002,
+          "steps": 8,
+          "warmup": false,
+          "job_seconds": 25.019,
+          "sampler_seconds": 24.184,
+          "cached_nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      ]
+    },
+    "Q4_CR_L": {
+      "file": "Krea2Turbo18plusv4-Q4_CR_L.gguf",
+      "loader": "UnetLoaderGGUFDynamicVRAM",
+      "runs": [
+        {
+          "seed": 22000,
+          "steps": 4,
+          "warmup": true,
+          "job_seconds": 636.552,
+          "sampler_seconds": 601.362,
+          "cached_nodes": []
+        }
+      ]
+    }
+  }
+}
